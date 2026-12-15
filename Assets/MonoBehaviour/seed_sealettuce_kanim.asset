@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: seed_sealettuce_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: f2b803f71c5e46141b49b4ca45154b3d, type: 3}
+  buildFile: {fileID: 4900000, guid: 3e83fdacb521a2f43b7e08d5b4426491, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 4c6cb181494e66040b19a3f9ba471229, type: 3}
+  homedirectory: Assets/anim/base/seeds/seed_sealettuce

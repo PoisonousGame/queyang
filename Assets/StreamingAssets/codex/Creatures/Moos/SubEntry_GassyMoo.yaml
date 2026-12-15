@@ -1,0 +1,18 @@
+id: "Moo"
+title: STRINGS.CODEX.MOO.TITLE
+parentEntryID: "MooSpecies"
+layoutPriority: 1
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    showBeforeGeneratedContent: true
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.GASSYMOO.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.GASSYMOO.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1

@@ -1,0 +1,41 @@
+id: "GoldbellyCrown"
+title: STRINGS.CODEX.VARIANT_GOLD.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+  
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.VARIANT_GOLD.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.VARIANT_GOLD.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: GOLDBELLYCROWN
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.VARIANT_GOLD.BODY.CONTAINER1
+          style: Body
+
+      #- ImageExample:
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+
+contentMadeAndUsed:
+  - tag: Goldbellycrown

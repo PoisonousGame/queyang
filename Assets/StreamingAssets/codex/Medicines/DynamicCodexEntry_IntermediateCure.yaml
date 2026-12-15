@@ -1,0 +1,28 @@
+id: "IntermediateCure"
+title: STRINGS.CODEX.INTERMEDIATECURE.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INTERMEDIATECURE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INTERMEDIATECURE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INTERMEDIATECURE.BODY.CONTAINER1
+          style: Body
+
+contentMadeAndUsed:
+  - tag: IntermediateCure

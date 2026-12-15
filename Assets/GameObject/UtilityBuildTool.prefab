@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  m_Layer: 0
+  m_Name: UtilityBuildTool
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9ffb53bcb54ed24fef516a548f7aca7, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  visualizer: {fileID: 0}
+  visualizerLayer: 0
+  placeSound: '*'
+  cursor: {fileID: 2800000, guid: 8336ffcb63acb9d48a29295ed9e65f94, type: 3}
+  cursorOffset: {x: 16, y: 16}
+  hover: {fileID: 0}
+  boxCursor: {fileID: 0}
+  areaVisualizer: {fileID: 0}
+  areaVisualizerTextPrefab: {fileID: 1709254077376921, guid: 85b41341c2a05814e90d41c2eabf9fb3, type: 2}
+  areaColour:
+    serializedVersion: 2
+    rgba: 2147483647
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a2422fe5bed4506e6552a4f20e01f29, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  HoverTextStyleSettings:
+  - {fileID: 11400000, guid: 1eaf3c0bd908be0489473c2c09d63596, type: 2}
+  - {fileID: 11400000, guid: e2c8142c76c4a7646814f709c547f2e5, type: 2}
+  ToolNameStringKey: STRINGS.UI.TOOLS.BUILD.TOOLNAME
+  ActionStringKey:
+  ActionName: Drag to Build
+  ToolName:
+  ToolTitleTextStyle: {fileID: 0}
+  Styles_Title:
+    Standard: {fileID: 0}
+    Selected: {fileID: 0}
+  Styles_BodyText:
+    Standard: {fileID: 11400000, guid: 1eaf3c0bd908be0489473c2c09d63596, type: 2}
+    Selected: {fileID: 0}
+  Styles_Instruction:
+    Standard: {fileID: 11400000, guid: 1eaf3c0bd908be0489473c2c09d63596, type: 2}
+    Selected: {fileID: 0}
+  Styles_Warning:
+    Standard: {fileID: 0}
+    Selected: {fileID: 0}
+  Styles_Values:
+    Property:
+      Standard: {fileID: 0}
+      Selected: {fileID: 0}
+    Property_Decimal:
+      Standard: {fileID: 0}
+      Selected: {fileID: 0}
+    Property_Unit:
+      Standard: {fileID: 0}
+      Selected: {fileID: 0}
+  currentDef: {fileID: 0}

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: gravitas_jar2_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: bd32575b2c7fbfe4084acdb4f86c26d0, type: 3}
+  buildFile: {fileID: 4900000, guid: 708c6ca1d8666124ea7fea1f22f01a7b, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 0baad00ec0f922c499c6e12125fdfdb7, type: 3}
+  homedirectory: Assets/anim/expansion1/buildings/gravitas_jar2

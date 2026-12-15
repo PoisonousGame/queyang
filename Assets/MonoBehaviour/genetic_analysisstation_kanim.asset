@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: genetic_analysisstation_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 931f00975a716814b89f0dc853c60d92, type: 3}
+  buildFile: {fileID: 4900000, guid: 0ae3d7a567d765747a8f2d7b9e08a574, type: 3}
+  textures:
+  - {fileID: 2800000, guid: b962b2504e8af194e9d0060b9e5d0b3b, type: 3}
+  homedirectory: Assets/anim/expansion1/buildings/genetic_analysisstation

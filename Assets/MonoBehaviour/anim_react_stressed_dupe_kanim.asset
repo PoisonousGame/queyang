@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: anim_react_stressed_dupe_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: fa50585b0b2ae774e8cad92314fa2e69, type: 3}
+  buildFile: {fileID: 4900000, guid: 21f63f4c026d2524d89cefa4c262ef30, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 577fd91805df0eb4bbe76df833c536cd, type: 3}
+  homedirectory: Assets/anim/base/human/anim_react_stressed_dupe

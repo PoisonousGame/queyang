@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: monument_mid_f_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 9dfe6c3fe7ced3f47ad3a458a11bd2b0, type: 3}
+  buildFile: {fileID: 4900000, guid: 2f1c81efe3340604682feac283cac9a8, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 1b6392ebc4f077f40a9fe0aa54f26f47, type: 3}
+  homedirectory: Assets/anim/base/buildings/monument_mid_f

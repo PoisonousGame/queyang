@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_pastel_blue_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 9929f5610b5acf64796c42de296eb385, type: 3}
+  buildFile: {fileID: 4900000, guid: f91409a3783ab9d42b3ed6c3f0d0b757, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 761e92fe11a3f7a429865faae683c897, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_pastel_blue

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: logic_xor_lemon_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: c0c62828ad79bfc42a66b0346b039db7, type: 3}
+  buildFile: {fileID: 4900000, guid: 9db2e3957f545c145ae7840baac1ba41, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c007ad4721aaf5c499dbafcd39937441, type: 3}
+  homedirectory: Assets/anim/dlc3/skins/logic_xor_lemon

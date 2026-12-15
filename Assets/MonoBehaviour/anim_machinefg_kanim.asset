@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: anim_machinefg_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: d1984b51735a6224ca6261ba653d5a46, type: 3}
+  buildFile: {fileID: 4900000, guid: 1e6b7b35391e77f4bbb6451812a88a91, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 0e2badbc64a9c9e4cae1195bbdf53bfe, type: 3}
+  homedirectory: Assets/anim/base/startMenu/anim_machinefg

@@ -1,0 +1,23 @@
+id: "FoundObject"
+title: STRINGS.CODEX.FOUNDOBJECT.TITLE
+parentEntryID: "OrnamentType"
+layoutPriority: 2
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FOUNDOBJECT.TITLE
+          style: Title
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FOUNDOBJECT.BODY.CONTAINER1
+          style: Body

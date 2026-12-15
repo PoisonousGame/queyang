@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_balm_lily_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 3783d4784df9e1e49b52b7d8cf6da0b2, type: 3}
+  buildFile: {fileID: 4900000, guid: 28bedc04b7b2c99438c2ea8b2139a1fb, type: 3}
+  textures:
+  - {fileID: 2800000, guid: f65369dffa59a2c41908587c42627af1, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_balm_lily

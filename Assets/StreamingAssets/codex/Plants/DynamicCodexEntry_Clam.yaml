@@ -1,0 +1,29 @@
+id: "Clam"
+title: STRINGS.CODEX.CLAM.TITLE
+
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CLAM.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.CLAM.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CLAM.BODY.CONTAINER1
+          style: Body
+          

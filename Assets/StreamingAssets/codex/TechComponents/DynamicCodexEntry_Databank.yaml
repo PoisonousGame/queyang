@@ -1,0 +1,39 @@
+id: "Databank"
+title: STRINGS.CODEX.DATABANK.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DATABANK.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.DATABANK.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: OrbitalResearchDatabank
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DATABANK.BODY.CONTAINER1
+          style: Body
+
+      #- ImageExample:
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+
+contentMadeAndUsed:
+  - tag: OrbitalResearchDatabank

@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Stars_Orbit
+  m_Shader: {fileID: 4800000, guid: e38d3b3583943594f8b2689478cf8abc, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - ENABLE_STAR_TRAVELLING
+  m_InvalidKeywords:
+  - _KLEI_GAS
+  - _NORMALMAP
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2501
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Tex0:
+        m_Texture: {fileID: 2800000, guid: f2f59dcd7cb26b84283592f86f77d77f, type: 3}
+        m_Scale: {x: 12, y: 25}
+        m_Offset: {x: 0, y: 0}
+      _Tex1:
+        m_Texture: {fileID: 2800000, guid: de257b2d4c0b52f4b8d1ed4015e36300, type: 3}
+        m_Scale: {x: 10, y: 20}
+        m_Offset: {x: 0, y: 0}
+      _Tex2:
+        m_Texture: {fileID: 2800000, guid: 15445af90f674f64aa2e48ed6b4ddbd0, type: 3}
+        m_Scale: {x: 12, y: 25}
+        m_Offset: {x: 0, y: 0}
+      _TexDay0:
+        m_Texture: {fileID: 2800000, guid: 4f98d52b63ef4f643b31a42d3791f5e1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _TexDay1:
+        m_Texture: {fileID: 2800000, guid: 27cb4855e7c3e3541932dce8b865e07b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _TexDay2:
+        m_Texture: {fileID: 2800000, guid: 79823be1d99089148a0c18865a6bb39c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _TravelStars:
+        m_Texture: {fileID: 2800000, guid: c32b12996c72df44d95df8254edf5cbc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AssetType: 4
+      _BlendTextures: 0
+      _BuildingOn: 1
+      _BuildingPowerButtonOn: 1
+      _BumpScale: 1
+      _Cutoff: 0.5
+      _DetailNormalMapScale: 1
+      _DiffuseEmissionCutoff: 0
+      _DiffuseEmissionIntensity: 0
+      _DisableFarClipPlane: 0
+      _DstBlend: 0
+      _EmissionIntensity: 0
+      _EmissionScaleUI: 0
+      _EnableStarTravelling: 1
+      _Glossiness: 0
+      _Highlight: 0
+      _Metallic: 0
+      _Mode: 0
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _Parallax0: 0.01
+      _Parallax1: 0.02
+      _RimLight: 0
+      _SpecularMode: 0
+      _SrcBlend: 1
+      _StarTravelAcceleration: 1
+      _StarTravelLoadDuration: 2
+      _StarTravelMaxSpeed: 2
+      _StarTravelTravelSpeed: 1
+      _StatusStrength: 0
+      _Substance: 0
+      _TimeOfDayMultiplier: 1
+      _TimeOfDayOverride: -1
+      _UVSec: 0
+      _WorldUVScale: 5
+      _ZBias: 0
+      _ZWrite: 1
+    m_Colors:
+      _BGUVScaleOffset: {r: 20, g: 20, b: 0, a: 0}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _CrackedColor: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColorUI: {r: 1, g: 1, b: 1, a: 1}
+      _FGUVScaleOffset: {r: 25, g: 25, b: 0, a: 0}
+      _Layer0Parameters: {r: 1, g: 1, b: 0, a: 0}
+      _Layer1Parameters: {r: 1, g: 1, b: 0, a: 0}
+      _OverlayColor: {r: 1, g: 1, b: 1, a: 1}
+      _SpecColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+      _StatusColor: {r: 0, g: 0, b: 0, a: 0}
+      _Tint0: {r: 1, g: 1, b: 1, a: 1}
+      _Tint1: {r: 1, g: 1, b: 1, a: 1}
+      _Tint2: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

@@ -1,0 +1,60 @@
+id: "Booster"
+title: STRINGS.CODEX.BIONICBOOSTER.TITLE
+requiredDlcIds:
+  - "DLC3_ID"
+  
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BIONICBOOSTER.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.BIONICBOOSTER.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: Booster_Pilot1
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BIONICBOOSTER.BODY.CONTAINER1
+          style: Body
+
+      #- ImageExample: 
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+
+contentMadeAndUsed:
+  - tag: Booster_Pilot1
+  - tag: Booster_Medicine1
+  - tag: Booster_Dig1
+  - tag: Booster_Construct1
+  - tag: Booster_Dig2
+  - tag: Booster_Farm1
+  - tag: Booster_Ranch1
+  - tag: Booster_Cook1
+  - tag: Booster_Art1
+  - tag: Booster_Research1
+  - tag: Booster_Research2
+  - tag: Booster_Research3
+  - tag: Booster_Pilot1
+  - tag: Booster_PilotVanilla1
+  - tag: Booster_Suits1
+  - tag: Booster_Carry1
+  - tag: Booster_Op1
+  - tag: Booster_Op2
+  - tag: Booster_Medicine1
+  - tag: Booster_Tidy1

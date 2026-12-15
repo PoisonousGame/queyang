@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: rocket_petroleum_engine_bg_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: eb1c66ca1c521234fa0afd5ea18d42c5, type: 3}
+  buildFile: {fileID: 4900000, guid: 7095883e2c300264ab4d87f9e0caae4a, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 2d340874c54c66a49b3c673dbe5f835b, type: 3}
+  homedirectory: Assets/anim/base/buildings/rocket_petroleum_engine_bg

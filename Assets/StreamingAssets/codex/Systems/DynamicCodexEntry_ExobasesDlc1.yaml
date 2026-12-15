@@ -1,0 +1,17 @@
+id: "ExobasesDlc1"
+title: STRINGS.CODEX.EXOBASESDLC1.TITLE
+parentId: SYSTEMSTUTORIALS
+requiredDlcIds:
+  - "EXPANSION1_ID"
+iconAssetName: icon_category_rocketry
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    showBeforeGeneratedContent: true
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASESDLC1.TITLE
+          style: Title
+      - !CodexDividerLine
+          preferredWidth: -1

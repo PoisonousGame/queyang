@@ -1,0 +1,23 @@
+id: "Hoax"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC5_HOAX.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: journal_hoax
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_HOAX.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_HOAX.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: journal_hoax
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_HOAX.BODY.CONTAINER1
+          style: Body

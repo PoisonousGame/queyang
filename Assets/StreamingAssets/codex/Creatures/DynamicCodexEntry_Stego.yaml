@@ -1,0 +1,22 @@
+id: "StegoSpecies"
+title: STRINGS.CODEX.STEGO.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STEGO.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STEGO.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STEGO.BODY.CONTAINER1
+          style: Body

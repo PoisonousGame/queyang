@@ -1,0 +1,340 @@
+using UnityEngine;
+using UnityEngine.EventSystems;
+
+[AddComponentMenu("KMonoBehaviour/Plugins/KScreen")]
+public class KScreen : KMonoBehaviour, IInputHandler, IPointerEnterHandler, IEventSystemHandler, IPointerExitHandler, IBeginDragHandler, IEndDragHandler, IDragHandler
+{
+	public delegate void PointerEnterActions(PointerEventData eventData);
+
+	public delegate void PointerExitActions(PointerEventData eventData);
+
+	[SerializeField]
+	public bool activateOnSpawn;
+
+	private bool _isEditing;
+
+	public const float MODAL_SCREEN_SORT_KEY = 100f;
+
+	public const float EDITING_SCREEN_SORT_KEY = 50f;
+
+	public const float LOCKER_SORT_KEY = 40f;
+
+	public const float PAUSE_MENU_SORT_KEY = 30f;
+
+	public const float FULLSCREEN_SCREEN_SORT_KEY = 20f;
+
+	private Canvas _canvas;
+
+	private RectTransform _rectTransform;
+
+	private bool isActive;
+
+	protected bool mouseOver;
+
+	public WidgetTransition.TransitionType transitionType;
+
+	public bool fadeIn;
+
+	public string displayName;
+
+	public PointerEnterActions pointerEnterActions;
+
+	public PointerExitActions pointerExitActions;
+
+	private KScrollRect[] child_scroll_rects;
+
+	private bool hasFocus;
+
+	public string handlerName => base.gameObject.name;
+
+	public KInputHandler inputHandler { get; set; }
+
+	public virtual bool HasFocus => hasFocus;
+
+	protected bool isEditing
+	{
+		get
+		{
+			return _isEditing;
+		}
+		set
+		{
+			_isEditing = value;
+			KScreenManager.Instance.RefreshStack();
+		}
+	}
+
+	public Canvas canvas => _canvas;
+
+	public string screenName { get; private set; }
+
+	public bool GetMouseOver => mouseOver;
+
+	public bool ConsumeMouseScroll { get; set; }
+
+	public void SetIsEditing(bool state)
+	{
+		isEditing = state;
+	}
+
+	public virtual float GetSortKey()
+	{
+		if (isEditing)
+		{
+			return 50f;
+		}
+		return 0f;
+	}
+
+	public virtual void SetHasFocus(bool has_focus)
+	{
+		hasFocus = has_focus;
+	}
+
+	public virtual bool IsScreenActive()
+	{
+		return base.isActiveAndEnabled;
+	}
+
+	public KScreen()
+	{
+		screenName = GetType().ToString();
+		if (displayName == null || displayName == "")
+		{
+			displayName = screenName;
+		}
+	}
+
+	protected override void OnPrefabInit()
+	{
+		if (fadeIn)
+		{
+			InitWidgetTransition();
+		}
+	}
+
+	public virtual void OnPointerEnter(PointerEventData eventData)
+	{
+		mouseOver = true;
+		if (pointerEnterActions != null)
+		{
+			pointerEnterActions(eventData);
+		}
+	}
+
+	public virtual void OnPointerExit(PointerEventData eventData)
+	{
+		mouseOver = false;
+		if (pointerExitActions != null)
+		{
+			pointerExitActions(eventData);
+		}
+	}
+
+	public virtual void OnDrag(PointerEventData eventData)
+	{
+	}
+
+	public virtual void OnBeginDrag(PointerEventData eventData)
+	{
+	}
+
+	public virtual void OnEndDrag(PointerEventData eventData)
+	{
+	}
+
+	protected override void OnSpawn()
+	{
+		base.OnSpawn();
+		_canvas = GetComponentInParent<Canvas>();
+		if (_canvas != null)
+		{
+			_rectTransform = _canvas.GetComponentInParent<RectTransform>();
+		}
+		if (activateOnSpawn && KScreenManager.Instance != null && !isActive)
+		{
+			Activate();
+		}
+		if (ConsumeMouseScroll && !IsActive())
+		{
+			Debug.LogWarning("ConsumeMouseScroll is true on" + base.gameObject.name + " , but screen has not been activated. Mouse scrolling might not work properly on this screen.");
+		}
+	}
+
+	public virtual void OnKeyDown(KButtonEvent e)
+	{
+		if (isEditing)
+		{
+			e.Consumed = true;
+		}
+		if (!e.Consumed)
+		{
+			child_scroll_rects = GetComponentsInChildren<KScrollRect>();
+		}
+		KScrollRect[] array;
+		if (mouseOver && ConsumeMouseScroll)
+		{
+			if (KInputManager.currentControllerIsGamepad && !e.Consumed)
+			{
+				array = child_scroll_rects;
+				foreach (KScrollRect kScrollRect in array)
+				{
+					Vector2 point = kScrollRect.rectTransform().InverseTransformPoint(KInputManager.GetMousePos());
+					if (kScrollRect.rectTransform().rect.Contains(point))
+					{
+						kScrollRect.mouseIsOver = true;
+					}
+					else
+					{
+						kScrollRect.mouseIsOver = false;
+					}
+					kScrollRect.OnKeyDown(e);
+					if (e.Consumed)
+					{
+						break;
+					}
+				}
+			}
+			if (!e.Consumed && !e.TryConsume(Action.ZoomIn))
+			{
+				e.TryConsume(Action.ZoomOut);
+			}
+		}
+		if (e.Consumed)
+		{
+			return;
+		}
+		array = child_scroll_rects;
+		foreach (KScrollRect kScrollRect2 in array)
+		{
+			Vector2 point2 = kScrollRect2.rectTransform().InverseTransformPoint(KInputManager.GetMousePos());
+			if (kScrollRect2.rectTransform().rect.Contains(point2))
+			{
+				kScrollRect2.mouseIsOver = true;
+			}
+			else
+			{
+				kScrollRect2.mouseIsOver = false;
+			}
+			kScrollRect2.OnKeyDown(e);
+			if (e.Consumed)
+			{
+				break;
+			}
+		}
+	}
+
+	public virtual void OnKeyUp(KButtonEvent e)
+	{
+		if (e.Consumed)
+		{
+			return;
+		}
+		KScrollRect[] componentsInChildren = GetComponentsInChildren<KScrollRect>();
+		for (int i = 0; i < componentsInChildren.Length; i++)
+		{
+			componentsInChildren[i].OnKeyUp(e);
+			if (e.Consumed)
+			{
+				break;
+			}
+		}
+	}
+
+	public virtual bool IsModal()
+	{
+		return false;
+	}
+
+	public virtual void ScreenUpdate(bool topLevel)
+	{
+	}
+
+	public bool IsActive()
+	{
+		return isActive;
+	}
+
+	public void Activate()
+	{
+		base.gameObject.SetActive(value: true);
+		KScreenManager.Instance.PushScreen(this);
+		OnActivate();
+		isActive = true;
+	}
+
+	protected virtual void OnActivate()
+	{
+	}
+
+	public virtual void Deactivate()
+	{
+		if (Application.isPlaying)
+		{
+			OnDeactivate();
+			isActive = false;
+			KScreenManager.Instance.PopScreen(this);
+			if (this != null && base.gameObject != null)
+			{
+				Object.Destroy(base.gameObject);
+			}
+		}
+	}
+
+	protected override void OnCleanUp()
+	{
+		if (isActive)
+		{
+			Deactivate();
+		}
+	}
+
+	protected virtual void OnDeactivate()
+	{
+	}
+
+	public string Name()
+	{
+		return screenName;
+	}
+
+	public Vector3 WorldToScreen(Vector3 pos)
+	{
+		if (_rectTransform == null)
+		{
+			Debug.LogWarning("Hey you are calling this function too early!");
+			return Vector3.zero;
+		}
+		Camera main = Camera.main;
+		Vector3 vector = main.WorldToViewportPoint(pos);
+		vector.y = vector.y * main.rect.height + main.rect.y;
+		return new Vector2((vector.x - 0.5f) * _rectTransform.sizeDelta.x, (vector.y - 0.5f) * _rectTransform.sizeDelta.y);
+	}
+
+	protected virtual void OnShow(bool show)
+	{
+		child_scroll_rects = GetComponentsInChildren<KScrollRect>();
+		if (show && fadeIn)
+		{
+			base.gameObject.FindOrAddUnityComponent<WidgetTransition>().StartTransition();
+		}
+	}
+
+	public virtual void Show(bool show = true)
+	{
+		mouseOver = false;
+		base.gameObject.SetActive(show);
+		OnShow(show);
+	}
+
+	public void SetShouldFadeIn(bool bShouldFade)
+	{
+		fadeIn = bShouldFade;
+		InitWidgetTransition();
+	}
+
+	private void InitWidgetTransition()
+	{
+		base.gameObject.FindOrAddUnityComponent<WidgetTransition>().SetTransitionType(transitionType);
+	}
+}

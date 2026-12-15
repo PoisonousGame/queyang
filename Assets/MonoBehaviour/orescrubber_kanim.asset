@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: orescrubber_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 48acf6ca101b23b46b9e4d17b08fb015, type: 3}
+  buildFile: {fileID: 4900000, guid: 81ce6c589a754c24a911b42dd0b3f035, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 88eb3d4c6e4853d439769c3950727248, type: 3}
+  homedirectory: Assets/anim/base/buildings/orescrubber

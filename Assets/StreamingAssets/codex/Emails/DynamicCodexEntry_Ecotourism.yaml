@@ -1,0 +1,97 @@
+id: "CeresTourism"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.TITLE3
+
+requiredDlcIds:
+  - "DLC2_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_cerestourism2
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.TITLE
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.EMAILHEADER2
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_cerestourism2
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.CONTAINER1
+          style: Body
+      - !CodexText          
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.SIGNATURE2
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_cerestourism2
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.TITLE
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.SUBTITLE
+          style: Subtitle
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_cerestourism2
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.CONTAINER2
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.SIGNATURE1
+          style: Body
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_cerestourism1
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.TITLE2
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.EMAILHEADER2
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_cerestourism1
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.CONTAINER3
+          style: Body
+      - !CodexText          
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.SIGNATURE2
+          style: Body
+          
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_cerestourism1
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.TITLE3
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.SUBTITLE
+          style: Subtitle
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_cerestourism1
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.EMAILHEADER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_cerestourism1
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.CONTAINER4
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_ECOTOURISM.BODY.SIGNATURE1
+          style: Body

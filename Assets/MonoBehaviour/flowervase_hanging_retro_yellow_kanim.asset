@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: flowervase_hanging_retro_yellow_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 42b08841ddeeca6428133468004807e6, type: 3}
+  buildFile: {fileID: 4900000, guid: acb1742632627ce48aa29fa54e0a58a4, type: 3}
+  textures:
+  - {fileID: 2800000, guid: ebc3259fcb4c3804e9d0beac701b6a9a, type: 3}
+  homedirectory: Assets/anim/base/skins/flowervase_hanging_retro_yellow

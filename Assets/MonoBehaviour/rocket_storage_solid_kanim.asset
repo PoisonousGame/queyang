@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: rocket_storage_solid_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: fdaf11f69bfa7404d9df3bb487dcfc1b, type: 3}
+  buildFile: {fileID: 4900000, guid: 959af9e4d8661fe43b9296dc3e0fd64d, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 33aad63010aa58c469a74a356077f7b3, type: 3}
+  homedirectory: Assets/anim/base/buildings/rocket_storage_solid

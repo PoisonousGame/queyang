@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_basic_orange_satsuma_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 715ffe79d08a18349acd99006a74a4f2, type: 3}
+  buildFile: {fileID: 4900000, guid: 3af424c4cd945ad4288c8f81af5350d6, type: 3}
+  textures:
+  - {fileID: 2800000, guid: efe0cee4c90b5d544bf2929a08d84ef9, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_basic_orange_satsuma

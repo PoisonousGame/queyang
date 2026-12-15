@@ -1,0 +1,39 @@
+id: "Cleanup"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC2_CLEANUP.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_cleanup
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_CLEANUP.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_CLEANUP.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_cleanup
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_CLEANUP.BODY.CONTAINER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_cleanup
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_CLEANUP.BODY.CONTAINER2
+          style: Body
+
+#      - Image:
+#        type: Image
+#        properties:
+#          spriteName: ONI_logo
+#
+#          preferredHeight: 128

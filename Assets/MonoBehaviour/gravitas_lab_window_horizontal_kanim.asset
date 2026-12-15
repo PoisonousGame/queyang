@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: gravitas_lab_window_horizontal_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: ad2773995c04b77448ae333c3eb23660, type: 3}
+  buildFile: {fileID: 4900000, guid: ebb09e14541a40d43b54100e07d5d263, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 5de37a1a0bb78e245aa17aaa4d73920d, type: 3}
+  homedirectory: Assets/anim/expansion1/buildings/gravitas_lab_window_horizontal

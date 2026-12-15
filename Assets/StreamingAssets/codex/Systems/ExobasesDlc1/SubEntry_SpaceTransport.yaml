@@ -1,0 +1,21 @@
+id: "SpaceTransport"
+title: STRINGS.CODEX.EXOBASESDLC1.HEADER_4
+parentEntryID: "ExobasesDlc1"
+requiredDlcIds:
+  - "EXPANSION1_ID"
+
+layoutPriority: 4
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+    content:    
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASESDLC1.HEADER_4
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASESDLC1.PARAGRAPH_4
+          style: Body
+      - !CodexDividerLine
+          preferredWidth: -1
+

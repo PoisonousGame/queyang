@@ -1,0 +1,21 @@
+id: "BuildingRockets"
+title: STRINGS.CODEX.EXOBASESDLC1.HEADER_1
+parentEntryID: "ExobasesDlc1"
+requiredDlcIds:
+  - "EXPANSION1_ID"
+
+layoutPriority: 1
+contentContainers:
+#-----------------------------
+
+  - contentLayout: Vertical
+    lockID:
+    content:    
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASESDLC1.HEADER_1
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASESDLC1.PARAGRAPH_1
+          style: Body
+      - !CodexDividerLine
+          preferredWidth: -1

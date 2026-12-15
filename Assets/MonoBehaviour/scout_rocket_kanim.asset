@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: scout_rocket_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 224991ef33371a54d8b4f57a412341c3, type: 3}
+  buildFile: {fileID: 4900000, guid: 269e207adf3b576419e4c8dacbf834ea, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 3dfba612d603ee949b61596384c98b67, type: 3}
+  homedirectory: Assets/anim/expansion1/buildings/scout_rocket

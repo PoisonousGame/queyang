@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: baby_ice_floof_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 77da8e55bc406894790e2d1de9b80e88, type: 3}
+  buildFile: {fileID: 4900000, guid: d035f71f26f44264fa40f5ae07cd1332, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 17f2ada7cc71d1f48b94ab9834d9e6ac, type: 3}
+  homedirectory: Assets/anim/dlc2/creatures/baby_ice_floof

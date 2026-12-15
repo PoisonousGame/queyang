@@ -1,0 +1,2 @@
+@REM removed all entries with content not found in strings_template.pot
+..\..\..\..\tools\gettext0.23\bin\msgmerge --update --backup=none --no-wrap --no-fuzzy-matching --previous %1 strings_template.pot

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: anim_react_fistbump_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 63745ee91b5bc8d4e89b069d0cb0861a, type: 3}
+  buildFile: {fileID: 4900000, guid: f399c12743aeccc4a81d6d58b37ae97f, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c99010908a84e64408cf95f50241d1eb, type: 3}
+  homedirectory: Assets/anim/base/human/anim_react_fistbump

@@ -1,0 +1,32 @@
+id: "AllComingBack"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC4_ALLCOMINGBACK.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_HigbySong
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_ALLCOMINGBACK.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_ALLCOMINGBACK.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_HigbySong
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_ALLCOMINGBACK.BODY.CONTAINER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_HigbySong
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_ALLCOMINGBACK.BODY.CONTAINER2
+          style: Body

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_x_flamingo_white_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: ac901c58ed304a9409c9ba9f3030598c, type: 3}
+  buildFile: {fileID: 4900000, guid: 2d4f0b1e8b93755459f1a78c94eb9f17, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 3f11a507b91fc024dbadc263e67776f7, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_x_flamingo_white

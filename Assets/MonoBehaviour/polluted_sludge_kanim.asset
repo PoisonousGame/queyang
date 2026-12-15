@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: polluted_sludge_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 8e88650a614d354479a996aea15fb219, type: 3}
+  buildFile: {fileID: 4900000, guid: f22aaae0b7f50f44693dc24a4f17c05d, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 8b8bbf1f35e832f4094f1e6bcf1f88a8, type: 3}
+  homedirectory: Assets/anim/base/ore/polluted_sludge

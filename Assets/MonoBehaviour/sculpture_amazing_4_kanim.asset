@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: sculpture_amazing_4_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 518ad7774a6065040b88c3d863050981, type: 3}
+  buildFile: {fileID: 4900000, guid: 2f5daf220d57fa8438e9f916b1ae018b, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 25f2b6c7483ce014ab4e3f85a1661075, type: 3}
+  homedirectory: Assets/anim/base/skins/sculpture_amazing_4

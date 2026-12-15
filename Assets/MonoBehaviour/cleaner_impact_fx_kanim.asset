@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: cleaner_impact_fx_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: eb0af82789bfe084d90a27e8df3a7a2a, type: 3}
+  buildFile: {fileID: 4900000, guid: c1b6622a90273684b86ac90d136a79c5, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 6b265a5f9b949a14290d639dbac78096, type: 3}
+  homedirectory: Assets/anim/base/FX/cleaner_impact_fx

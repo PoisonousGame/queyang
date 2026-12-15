@@ -1,0 +1,25 @@
+id: "PlasticGasket"
+title: STRINGS.ITEMS.INDUSTRIAL_PRODUCTS.PLASTIC_GASKET.NAME
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.INDUSTRIAL_PRODUCTS.PLASTIC_GASKET.NAME
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.ITEMS.INDUSTRIAL_PRODUCTS.PLASTIC_GASKET.DESC
+          style: Body
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: PlasticGasket
+          preferredWidth: 128
+          preferredHeight: 128
+
+contentMadeAndUsed:
+  - tag: PlasticGasket

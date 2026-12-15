@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: atmo_belt_basic_grey_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 0}
+  buildFile: {fileID: 4900000, guid: a274c1f72f8db5048bb30a89a5df9e0d, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 5808b6490037a0e44bf583734cdb25c9, type: 3}
+  homedirectory: Assets/anim/base/skins_atmosuits/atmo_belt_basic_grey

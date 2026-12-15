@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: toiletflush_red_rose_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: c8e823bab96f27142913f664ba9d22bb, type: 3}
+  buildFile: {fileID: 4900000, guid: f3cc70e09f676f84296a78fdc0ee0cf7, type: 3}
+  textures:
+  - {fileID: 2800000, guid: a59167d43ae22d1499df24af7d5bc129, type: 3}
+  homedirectory: Assets/anim/base/skins/toiletflush_red_rose

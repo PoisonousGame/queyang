@@ -1,0 +1,26 @@
+id: "CakeAndTea"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC5_CAKEANDTEA.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: journal_cakeandtea
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_CAKEANDTEA.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_CAKEANDTEA.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: journal_cakeandtea
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_CAKEANDTEA.BODY.CONTAINER1
+          style: Body

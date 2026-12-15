@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: chlorinator_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 9584b1c65e776e34885050dbd7d62926, type: 3}
+  buildFile: {fileID: 4900000, guid: 63c96b512a8430246b8e16a7b4ad2572, type: 3}
+  textures:
+  - {fileID: 2800000, guid: e0ee867a551886f47876dc106ffcb5e9, type: 3}
+  homedirectory: Assets/anim/base/buildings/chlorinator

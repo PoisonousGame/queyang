@@ -1,0 +1,40 @@
+id: "TragicNews3"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC2_RADIOCLIP3.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_tragicnews3
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_RADIOCLIP3.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_RADIOCLIP3.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_tragicnews3
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_RADIOCLIP3.BODY.CONTAINER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_tragicnews3
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_RADIOCLIP3.BODY.CONTAINER2
+          style: Body
+
+
+#      - Image:
+#        type: Image
+#        properties:
+#          spriteName: ONI_logo
+#
+#          preferredHeight: 128

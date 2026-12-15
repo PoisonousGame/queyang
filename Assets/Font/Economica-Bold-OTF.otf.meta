@@ -1,0 +1,28 @@
+fileFormatVersion: 2
+guid: 18ac7ec48ba8c174091620c8173732fb
+timeCreated: 1797344845
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  externalObjects: {}
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Economica
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 44892fe756d35a84ebe4ee7872ef73a3, type: 3}
+  - {fileID: 12800000, guid: 9ab82fbdb9cd3b24aa80c6329bddaa5f, type: 3}
+  - {fileID: 12800000, guid: 6ebbc57d8bb6c304481a7bd006dbb588, type: 3}
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:

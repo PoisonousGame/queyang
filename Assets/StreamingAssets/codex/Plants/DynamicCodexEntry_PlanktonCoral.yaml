@@ -1,0 +1,29 @@
+id: "PlanktonCoral"
+title: STRINGS.CODEX.PLANKTONCORAL.TITLE
+
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.PLANKTONCORAL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.PLANKTONCORAL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.PLANKTONCORAL.BODY.CONTAINER1
+          style: Body
+          

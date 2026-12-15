@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: hematite_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 6843996cbc2024c42bf550b499870f74, type: 3}
+  buildFile: {fileID: 4900000, guid: 56872c28f8a4fbb41bb76c83c541defa, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 8498ad11c542d4045b0d9345c8d84960, type: 3}
+  homedirectory: Assets/anim/base/ore/hematite

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_paint_blots_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 3c50876b6f4a749448c66fbb08685278, type: 3}
+  buildFile: {fileID: 4900000, guid: b42346430e43a004e948ffd90bf744ba, type: 3}
+  textures:
+  - {fileID: 2800000, guid: bcbeebdd9c2424c4c83c3dadb5c3a31e, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_paint_blots

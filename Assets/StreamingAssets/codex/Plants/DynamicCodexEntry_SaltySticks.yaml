@@ -1,0 +1,27 @@
+id: "SaltySticksPlant"
+title: STRINGS.CODEX.SALTYSTICKSPLANT.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SALTYSTICKSPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.SALTYSTICKSPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SALTYSTICKSPLANT.BODY.CONTAINER1
+          style: Body

@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Water
+  m_Shader: {fileID: 4800000, guid: 1645541da784a6b4280421002ba2db67, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - ENABLE_CAUSTIC
+  - ENABLE_WAVE
+  - FREEZING_NON_LINEAR
+  - _SAMPLEFILTERING_BICUBIC_HERMITE
+  m_InvalidKeywords:
+  - _KLEI_NONE
+  - _SAMPLING_POINT
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3500
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BoilingBubblesTex:
+        m_Texture: {fileID: 2800000, guid: 0945b46bfdc96a7488c6d2d201354556, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _NormalNoise:
+        m_Texture: {fileID: 2800000, guid: 0849b1716272076489c5a65a903e1a24, type: 3}
+        m_Scale: {x: 0.4, y: 0.6}
+        m_Offset: {x: 0.03, y: 0.03}
+      _SpecularMapTextures:
+        m_Texture: {fileID: 18700000, guid: 721c91136ab57e648b72d3b49c14c8ad, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Textures:
+        m_Texture: {fileID: 18700000, guid: d78a1cedd51e0b54a943ca1067630bc0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _AirBubbleLargeMinBoilingPointRequired: 0.323
+      _AirBubbleMinBoilingPointRequired: 0.178
+      _AirBubbles_Sample1_MaxOpacity: 0.147
+      _AirBubbles_Sample1_SizeModifier: 0.83333
+      _AirBubbles_Sample1_SpeedModifier: 1.36
+      _AirBubbles_Sample2_MaxOpacity: 0.298
+      _AirBubbles_Sample2_SizeModifier: 1.25
+      _AirBubbles_Sample2_SpeedModifier: 2.54
+      _AssetType: 0
+      _BlendScreen: 0.77
+      _BlendTextures: 0
+      _BoilOverride_DistortionFrequency: 0.84
+      _BoilOverride_DistortionSpeed: 1.002
+      _BoilOverride_DistortionStrength: 0.048
+      _BoilingTreshold: 0.8
+      _BubbleDistortionStrengthModifier: 7
+      _BuildingOn: 1
+      _BuildingPowerButtonOn: 1
+      _CausticCount: 4
+      _CausticFrequency: 1.17
+      _CausticScale: 1.2
+      _CausticSpeed: 1.21
+      _CausticsFrequency: 0.25
+      _Cutoff: 0.5
+      _DebugInspect: 0
+      _DiffuseEmissionCutoff: 0
+      _DiffuseEmissionIntensity: 0
+      _DisableFarClipPlane: 0
+      _DistortionBubblesMinBoilingPointRequired: 0.323
+      _DistortionBubbles_Sample1_SizeModifier: 1
+      _DistortionBubbles_Sample1_SpeedModifier: 0.9
+      _DistortionBubbles_Sample2_SizeModifier: 5
+      _DistortionBubbles_Sample2_SpeedModifier: 0.3
+      _DistortionFrequency: 1
+      _DistortionSpeed: 1
+      _DistortionStrength: 0.018
+      _DstBlend: 0
+      _EmissionIntensity: 0
+      _EnableCaustics: 1
+      _EnableFreezingSqr: 1
+      _EnableHeatHaze: 0
+      _EnableWaves: 1
+      _FreezeOverride_DistortionFrequency: 0
+      _FreezeOverride_DistortionSpeed: 0
+      _FreezeOverride_DistortionStrength: 0
+      _FreezeOverride_OpacityStrength: 0.6
+      _FreezeOverride_SolidColorStrength: 0.4
+      _FreezingTreshold: 0.1
+      _Glossiness: 0.5
+      _HeatColour: 0
+      _HeatFrequency: 0.45
+      _HeatOctaves: 5
+      _HeatScale: 1.02
+      _HeatSpeed: 3.8
+      _Highlight: 0
+      _LiquidSelectRange: 0.04
+      _LiquidSelectRangeFar: 0.09
+      _LiquidSelectRangeFarOrthoSize: 20
+      _LiquidSelectRangeFarZ: 200
+      _LiquidSelectRangeNear: 0.04
+      _LiquidSelectRangeNearOrthoSize: 4
+      _LiquidSelectRangeNearZ: 0
+      _LiquidSelectStart: 0.31
+      _Metallic: 0.5
+      _Mode: 0
+      _Opacity: 0.77
+      _OpaqueLiquidsOpacity: 0.95
+      _RimLight: 0
+      _SampleFiltering: 0
+      _SampleRange: 5
+      _Sampling: 2
+      _Selector: 0
+      _SmoothStep0: 0.15
+      _SmoothStep1: 0.75
+      _SpecularMode: 0
+      _SrcBlend: 1
+      _StatusStrength: 0
+      _TextureColumnSliceCount: 8
+      _WaveCount: 5
+      _WaveFrequency: 1
+      _WaveHeight: 5
+      _WaveSpeed: 2
+      _WorldUVScale: 5
+      _ZBias: 0
+      _ZWrite: 1
+      _ZoomedInOpacity: 0.4
+      _ZoomedInOpacityInfluenceRadius: 12
+      _ZoomedOutOpacity: 0.5
+      _ZoomedOutOpacityInfluenceRadius: 20
+    m_Colors:
+      _BGUVScaleOffset: {r: 0, g: 0, b: 0, a: 0}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _FGUVScaleOffset: {r: 0, g: 0, b: 0, a: 0}
+      _HeatColour: {r: 1, g: 0, b: 0, a: 1}
+      _Layer0Parameters: {r: 1, g: 1, b: 0, a: 0}
+      _Layer1Parameters: {r: 1, g: 1, b: 0, a: 0}
+      _MoltenMetalColor: {r: 1, g: 1, b: 0.3, a: 1}
+      _OverlayColor: {r: 1, g: 1, b: 1, a: 1}
+      _SpecColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
+      _StatusColor: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

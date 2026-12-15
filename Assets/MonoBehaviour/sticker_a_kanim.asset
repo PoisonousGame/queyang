@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: sticker_a_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: eac7f165dc5d07b43b19c28775d1e594, type: 3}
+  buildFile: {fileID: 4900000, guid: 47cf771665d716c4cbc30087fb1c3c0c, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 059958d38935ac64e988cbed6e51144f, type: 3}
+  homedirectory: Assets/anim/base/objects/sticker_a

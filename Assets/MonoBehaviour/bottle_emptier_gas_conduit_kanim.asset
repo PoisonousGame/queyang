@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: bottle_emptier_gas_conduit_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 6bd190576f8fc7a4b9347bd6e84d435b, type: 3}
+  buildFile: {fileID: 4900000, guid: 89ef51bf46a0b064891a34a5427ea576, type: 3}
+  textures:
+  - {fileID: 2800000, guid: ca0985d2108f2364e9b50c7ecef5e8d6, type: 3}
+  homedirectory: Assets/anim/base/buildings/bottle_emptier_gas_conduit

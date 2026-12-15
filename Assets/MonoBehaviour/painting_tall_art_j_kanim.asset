@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: painting_tall_art_j_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: cd273b503dce5cf48a7ab3e1c77bbc36, type: 3}
+  buildFile: {fileID: 4900000, guid: 0f6185f001c70214489a0732d34ceda3, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 02eae86f8c831f548a8cbe4d857ca466, type: 3}
+  homedirectory: Assets/anim/base/skins/painting_tall_art_j

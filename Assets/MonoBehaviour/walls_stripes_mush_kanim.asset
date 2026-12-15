@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_stripes_mush_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: fefa5748f541aad48a4c6200c20ced19, type: 3}
+  buildFile: {fileID: 4900000, guid: 9c96ad5ef6b71b14ea8c46df4d01ffbe, type: 3}
+  textures:
+  - {fileID: 2800000, guid: f2743a429117f5a44a2cb2166a85c481, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_stripes_mush

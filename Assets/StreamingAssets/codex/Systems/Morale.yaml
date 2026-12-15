@@ -1,0 +1,34 @@
+id: "Morale"
+title: STRINGS.CODEX.MORALE.TITLE
+parentId: SYSTEMSTUTORIALS
+iconAssetName: icon_category_morale
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+    content:    
+      - !CodexText
+          stringKey: STRINGS.CODEX.MORALE.HEADER_1
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.MORALE.PARAGRAPH_1
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MORALE.HEADER_2
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.MORALE.PARAGRAPH_2
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MORALE.HEADER_3
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.MORALE.PARAGRAPH_3
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MORALE.HEADER_4
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.MORALE.PARAGRAPH_4
+          style: Body                    

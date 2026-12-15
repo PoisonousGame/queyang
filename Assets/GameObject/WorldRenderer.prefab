@@ -1,0 +1,510 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  - component: {fileID: 114099118695303065}
+  - component: {fileID: 114243736805655561}
+  - component: {fileID: 114061268324235159}
+  - component: {fileID: 114587765826080250}
+  - component: {fileID: 114709867586078768}
+  - component: {fileID: 114044625135789424}
+  - component: {fileID: 114589667821646929}
+  - component: {fileID: 114372920208702427}
+  - component: {fileID: 114025901758691103}
+  - component: {fileID: 114985305603660343}
+  - component: {fileID: 114705390221481576}
+  - component: {fileID: 114977153420339851}
+  m_Layer: 0
+  m_Name: WorldRenderer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d62ba350a65cb4608a3851b54270f70e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  blockTileRenderer: {fileID: 0}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eb5db09882a7b08e130ef0db202f06a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: {fileID: 2100000, guid: 9281d8de795c411439cd386c7a1fc093, type: 2}
+  waveTexture: {fileID: 0}
+  waterRenderer: {fileID: 0}
+  liquidShaderProperties: {fileID: 11400000, guid: 2f50146b63694074db78d0d8a9bf48c3, type: 2}
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 366fce9b22e1dc028bf711566cb189a4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  material: {fileID: 2100000, guid: a01742349aeea2e45a855953afe6a118, type: 2}
+  diseaseMaterial: {fileID: 2100000, guid: e780085e18520cd4a91387c7e48afe55, type: 2}
+  hideFOW: 0
+  tex: {fileID: 0}
+  plane: {fileID: 0}
+  minTempExpected: 240
+  maxTempExpected: 380
+  minMassExpected: 200
+  maxMassExpected: 6000
+  minPressureExpected: 15
+  maxPressureExpected: 300
+  minThermalConductivity: 0
+  maxThermalConductivity: 16
+  thresholdRange: 0.001
+  thresholdOpacity: 0.8
+  temperatureThresholds:
+  - colorName: temperatureThreshold0
+    value: 0
+  - colorName: temperatureThreshold1
+    value: 273
+  - colorName: temperatureThreshold2
+    value: 283
+  - colorName: temperatureThreshold3
+    value: 293
+  - colorName: temperatureThreshold4
+    value: 303
+  - colorName: temperatureThreshold5
+    value: 310
+  - colorName: temperatureThreshold6
+    value: 373
+  - colorName: temperatureThreshold7
+    value: 2073
+  user_temperatureThresholds: {x: 0, y: 0}
+  heatFlowThresholds:
+  - colorName: heatflowThreshold0
+    value: -600
+  - colorName: heatflowThreshold1
+    value: 0
+  - colorName: heatflowThreshold2
+    value: 175
+  networkColours:
+  - serializedVersion: 2
+    rgba: 3232453510
+  - serializedVersion: 2
+    rgba: 3234565433
+  - serializedVersion: 2
+    rgba: 3228357732
+  - serializedVersion: 2
+    rgba: 3223628287
+  - serializedVersion: 2
+    rgba: 3226489851
+  breathableGradient:
+    serializedVersion: 2
+    key0: {r: 0.44313726, g: 0.1764706, b: 0.35686275, a: 0.7529412}
+    key1: {r: 0.14509805, g: 0.2, b: 0.654902, a: 0.7529412}
+    key2: {r: 0.47058824, g: 1, b: 0.8901961, a: 0.7529412}
+    key3: {r: 0.47058824, g: 1, b: 0.8901961, a: 0}
+    key4: {r: 0, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 15998
+    ctime1: 46646
+    ctime2: 65535
+    ctime3: 65535
+    ctime4: 0
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 28913
+    atime2: 65535
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_ColorSpace: -1
+    m_NumColorKeys: 3
+    m_NumAlphaKeys: 3
+  unbreathableColour:
+    serializedVersion: 2
+    rgba: 3222607338
+  toxicColour:
+  - serializedVersion: 2
+    rgba: 3223160782
+  - serializedVersion: 2
+    rgba: 3225812475
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9b6a1da9b4aa57545ce15c72a75db49, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  PressureRange: {x: 0, y: 200}
+  MinPressureVisibility: 0.15
+  TemperatureStateChangeRange: 0.05
+  coldRange: {x: 253, y: 273}
+  hotRange: {x: 320, y: 330}
+  externallyUpdatedTextures: []
+--- !u!114 &114099118695303065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56ca980850f9786d3753495bf82657e1, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  PhaseMultiplier: 0.25
+  NoiseInfluence: 1
+  NoiseScale: 128
+  OffsetSpeed: 0.5
+  OffsetTextureName: _GasOffsetTex
+  ParametersName: _GasParameters
+  MinFlow0: {x: 0.0001, y: -0.0001}
+  MinFlow1: {x: -0.0001, y: 0.0001}
+  LiquidGasMask: {x: 0, y: 1}
+  FlowMaterial: {fileID: 0}
+  forceUpdate: 0
+  OffsetTextures:
+  - {fileID: 0}
+  - {fileID: 0}
+--- !u!114 &114243736805655561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73613d236f8f0fcdc6bf1b5b0beeaa74, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114061268324235159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8422703166d45ac8fa554ee13ab2b33a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  leakEffect: {fileID: 114724804207875695, guid: a4d5cb4f1dbc7f94f80237690a8365ba, type: 2}
+  leakSound: {fileID: 0}
+  leakSoundMigrated:
+    Guid:
+      Data1: 951675161
+      Data2: 1186583390
+      Data3: 330517649
+      Data4: -964143166
+--- !u!114 &114587765826080250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59ece397f1ac848e6f4633ef046858fe, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  forceRebuild: 0
+  highlightColour: {r: 1.25, g: 1.25, b: 1.25, a: 1}
+  selectColour: {r: 1.5, g: 1.5, b: 1.5, a: 1}
+  invalidPlaceColour: {r: 1, g: 0, b: 0, a: 1}
+--- !u!114 &114709867586078768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f954d48e737b293c29b58912865f1f4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  particleSize: {x: 1, y: 1}
+  initialOffset: {x: 0.25, y: -0.75}
+  jitterStep: 0.1
+  renderOffset: {x: 0, y: 0, z: -3}
+  minSpawnDelay: 1
+  gravityScale: 1
+  particleMassToSplit: 50
+  particleMassVariation: 30
+  multipleOffsetRange: {x: 0.15, y: 0.5}
+  mistEffect: {fileID: 1709254077376921, guid: cd643bd3ddf0c824294edd3ffd24de14, type: 2}
+  mistEffectMinAliveTime: 2
+  material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+  texture: {fileID: 2800000, guid: d3f644391ac9cb94096f5c131c645dd0, type: 3}
+  numFrames: 4
+  liquid_splash:
+    names:
+    - liquid_splash1
+    - liquid_splash2
+    - liquid_splash3
+    - liquid_splash4
+    offset: {x: 0.5, y: -0.5}
+    size: {x: 1, y: 1}
+  liquid_top_loop:
+    Guid:
+      Data1: -1299548038
+      Data2: 1190029135
+      Data3: 1902738108
+      Data4: 1191509353
+  liquid_splash_initial:
+    Guid:
+      Data1: -555790243
+      Data2: 1154028524
+      Data3: -990007386
+      Data4: 1556266261
+  liquid_splash_loop:
+    Guid:
+      Data1: -1082400510
+      Data2: 1197415429
+      Data3: -197632335
+      Data4: 1342442904
+  stopTopLoopDelay: 0.9
+  stopSplashLoopDelay: 0.75
+  splashCountLoopThreshold: 10
+--- !u!114 &114044625135789424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030b10e7f831f5dea2d22744312f3858, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  spawnPuffOffset: {x: 0, y: 0, z: 0}
+  landEffectOffset: {x: 0, y: -0.5, z: 0}
+  effects:
+  - element: 381796644
+    prefab: {fileID: 1709254077376921, guid: b1d7a2306d33c91459ad1471e5d586e8, type: 2}
+  - element: 489261827
+    prefab: {fileID: 1709254077376921, guid: 92d03ef01184f3645b1a43ba7f67a94c, type: 2}
+  - element: -2123557039
+    prefab: {fileID: 1709254077376921, guid: eb4bbfedaecc30044beeb8017eac825a, type: 2}
+  - element: -1714565729
+    prefab: {fileID: 1709254077376921, guid: b1d7a2306d33c91459ad1471e5d586e8, type: 2}
+  - element: 869554203
+    prefab: {fileID: 1709254077376921, guid: b1d7a2306d33c91459ad1471e5d586e8, type: 2}
+  - element: 1362238252
+    prefab: {fileID: 1709254077376921, guid: b1d7a2306d33c91459ad1471e5d586e8, type: 2}
+  - element: 900133477
+    prefab: {fileID: 1709254077376921, guid: 1a58dd9a495a0d94a9e640078fb470ac, type: 2}
+  - element: 908179228
+    prefab: {fileID: 1709254077376921, guid: 1a58dd9a495a0d94a9e640078fb470ac, type: 2}
+  - element: -230085045
+    prefab: {fileID: 1709254077376921, guid: de2b746ed8e24fd43b4f8cd1084da9de, type: 2}
+--- !u!114 &114589667821646929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be32a583020cd35070f965d80d34b8f0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  colourTex: {fileID: 0}
+  indexTex: {fileID: 0}
+  worldZoneTypes:
+  zoneColours:
+  - serializedVersion: 2
+    rgba: 14076317
+  - serializedVersion: 2
+    rgba: 29455020
+  - serializedVersion: 2
+    rgba: 38508411
+  - serializedVersion: 2
+    rgba: 21478386
+  - serializedVersion: 2
+    rgba: 77829579
+  - serializedVersion: 2
+    rgba: 87775966
+  - serializedVersion: 2
+    rgba: 84220991
+  - serializedVersion: 2
+    rgba: 2368548
+  - serializedVersion: 2
+    rgba: 77109459
+  - serializedVersion: 2
+    rgba: 67608831
+  - serializedVersion: 2
+    rgba: 121225358
+  - serializedVersion: 2
+    rgba: 5825610
+  - serializedVersion: 2
+    rgba: 4168683
+  - serializedVersion: 2
+    rgba: 3552972
+  - serializedVersion: 2
+    rgba: 4292823198
+  - serializedVersion: 2
+    rgba: 67608831
+  - serializedVersion: 2
+    rgba: 21478386
+  - serializedVersion: 2
+    rgba: 3784846
+  - serializedVersion: 2
+    rgba: 15388587
+  - serializedVersion: 2
+    rgba: 13083341
+  - serializedVersion: 2
+    rgba: 10800546
+  - serializedVersion: 2
+    rgba: 4278689791
+  - serializedVersion: 2
+    rgba: 9187125
+  - serializedVersion: 2
+    rgba: 1062235
+  - serializedVersion: 2
+    rgba: 10605657
+  - serializedVersion: 2
+    rgba: 14336497
+  - serializedVersion: 2
+    rgba: 4929600
+  - serializedVersion: 2
+    rgba: 1074368
+--- !u!114 &114372920208702427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00e449223aafa4fd725df3d5598d0f7a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  northernLightMaterial_ceres: {fileID: 2100000, guid: b4856aa60c24b7f4181e06fe7a53f65b, type: 2}
+  largeImpactorFragmentsMaterial: {fileID: 2100000, guid: 1c88cfc1a8dae264a90774adc0a24ccf, type: 2}
+  starsMaterial_surface: {fileID: 2100000, guid: 4cd1a30b3851fbd40b0bc2b23c0254ee, type: 2}
+  starsMaterial_orbit: {fileID: 2100000, guid: 5ef6cd314bb96fa438739aaf04f1d810, type: 2}
+  starsMaterial_space: {fileID: 2100000, guid: 4275cfb31d821f54ab070bddc230d0e0, type: 2}
+  backgroundMaterial: {fileID: 2100000, guid: 50ff521ad4e8e0246af4bc79dc3805c6, type: 2}
+  gasMaterial: {fileID: 2100000, guid: 48e89204c90c2df488155c3eaf37d700, type: 2}
+  doDraw: 1
+  noiseVolume: {fileID: 0}
+--- !u!114 &114025901758691103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05ac63d4fedcf9c1ac411470ae5efaaf, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  masks: {fileID: 11400000, guid: 890a5d1ca23abe34d8434e69e41ef12d, type: 2}
+--- !u!114 &114985305603660343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da7620f6e89445a63e2d068d085c678c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  backwallMaterial: {fileID: 2100000, guid: 50ff521ad4e8e0246af4bc79dc3805c6, type: 2}
+  array: {fileID: 18700000, guid: 90001226e14b94b4d87a9eaf964eb4c3, type: 3}
+--- !u!114 &114705390221481576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 212722de8afa5682d30d33f5bb9d64b4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  texture: {fileID: 2800000, guid: b1296fbe9e0d5ad41b940163dea8f784, type: 3}
+  numFrames: 30
+  material: {fileID: 2100000, guid: e3b33f151348b3e46a3238efb1a56e56, type: 2}
+  sceneLayer: 27
+  particleSize: {x: 1, y: 1}
+--- !u!114 &114977153420339851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b0225240bb53e1d469fbf74819fe983, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  pearl1: {r: 0.7921569, g: 0.23137255, b: 0.29803923, a: 1}
+  pearl2: {r: 0, g: 0.36862746, b: 0.74509805, a: 1}

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: massiveheatsink_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 79c1987b5ad790d4294e441e638f93e1, type: 3}
+  buildFile: {fileID: 4900000, guid: a55d5856d8a247146ade5894c867a6a6, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 4314e3546f2027b4086a10805c35e35e, type: 3}
+  homedirectory: Assets/anim/base/buildings/massiveheatsink

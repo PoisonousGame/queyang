@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: steamturbine2_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: dc74012d6628a504b8ca3fbdd8e6d99e, type: 3}
+  buildFile: {fileID: 4900000, guid: 148328a5c73d2a14189c4a3ef123cb03, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 35b7913538b354446aebc0c5f182f370, type: 3}
+  homedirectory: Assets/anim/base/buildings/steamturbine2

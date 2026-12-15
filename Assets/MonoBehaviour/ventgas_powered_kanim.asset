@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: ventgas_powered_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 1914d727a85393b4daa0f5516c0e66f2, type: 3}
+  buildFile: {fileID: 4900000, guid: 1cf103a57b78cfc43a1bbc5fc7d9fdf0, type: 3}
+  textures:
+  - {fileID: 2800000, guid: fe0f5940f8ab2ce4ea142ed46991cb1e, type: 3}
+  homedirectory: Assets/anim/base/buildings/ventgas_powered

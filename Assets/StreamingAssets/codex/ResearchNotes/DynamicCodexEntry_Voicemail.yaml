@@ -1,0 +1,25 @@
+id: "VOICEMAIL"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC2_VOICEMAIL.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_voicemail
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_VOICEMAIL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_VOICEMAIL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_voicemail
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_VOICEMAIL.BODY.CONTAINER1
+          style: Body

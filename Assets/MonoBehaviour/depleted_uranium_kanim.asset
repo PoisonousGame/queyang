@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: depleted_uranium_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 727431a456fe8894fb0a35512107c941, type: 3}
+  buildFile: {fileID: 4900000, guid: d246a4ca3c6364f45ac657c7b4ec4969, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 2ce11e1d81c0bc14489432826c7f46df, type: 3}
+  homedirectory: Assets/anim/expansion1/ore/depleted_uranium

@@ -1,0 +1,56 @@
+id: "HardSkinBerryPlant"
+title: STRINGS.CODEX.HARDSKINBERRYPLANT.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.HARDSKINBERRYPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.HARDSKINBERRYPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.HARDSKINBERRYPLANT.BODY.CONTAINER1
+          style: Body
+
+      #- ImageExample:
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+#-----------------------------
+#  - contentLayout: Vertical
+#    lockID:
+#
+#    content:
+#      - BodyExample:
+#        type: Text
+#        properties:
+#          stringKey: STRINGS.CODEX.BALMLILY.BODY.CONTAINER2
+#          style: "body"
+#
+#-----------------------------
+#  - contentLayout: Vertical
+#    lockID:
+#
+#    content:
+#      - BodyExample:
+#        type: Text
+#        properties:
+#          stringKey: STRINGS.CODEX.BALMLILY.BODY.CONTAINER3
+#          style: "body"
+#

@@ -1,0 +1,41 @@
+id: "DewDrip"
+title: STRINGS.CODEX.DEWDRIP.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+  
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEWDRIP.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEWDRIP.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: DEWDRIP
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEWDRIP.BODY.CONTAINER1
+          style: Body
+
+      #- ImageExample:
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+
+contentMadeAndUsed:
+  - tag: DewDrip

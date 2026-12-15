@@ -1,0 +1,34 @@
+id: "TallowLubricationStick"
+title: STRINGS.ITEMS.TALLOWLUBRICATIONSTICK.NAME
+requiredDlcIds:
+  - "DLC3_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.TALLOWLUBRICATIONSTICK.NAME
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.ITEMS.TALLOWLUBRICATIONSTICK.SUBHEADER
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: TALLOWLUBRICATIONSTICK
+          preferredWidth: 128
+          preferredHeight: 128
+ #-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.TALLOWLUBRICATIONSTICK.DESC
+          style: Body
+
+
+contentMadeAndUsed:
+   - tag: TallowLubricationStick

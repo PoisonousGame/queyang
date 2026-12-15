@@ -1,0 +1,444 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: MusicManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4aa6310291f27d455dfe64af939628dd, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  fullSongs:
+  - fmodEvent:
+      Guid:
+        Data1: 256103344
+        Data2: 1113652215
+        Data3: -1870423902
+        Data4: 1490969843
+    useTimeOfDay: 0
+    numberOfVariations: 4
+    musicKeySigniture: C
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 1835055566
+        Data2: 1240018253
+        Data3: 2126443412
+        Data4: 1532049934
+    useTimeOfDay: 0
+    numberOfVariations: 0
+    musicKeySigniture: D
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 188895207
+        Data2: 1123880156
+        Data3: -1137110892
+        Data4: 1856926401
+    useTimeOfDay: 1
+    numberOfVariations: 2
+    musicKeySigniture: C
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -130819982
+        Data2: 1278590425
+        Data3: 426384802
+        Data4: 587213286
+    useTimeOfDay: 1
+    numberOfVariations: 2
+    musicKeySigniture: D
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 1699893428
+        Data2: 1141833753
+        Data3: 250870948
+        Data4: 356978455
+    useTimeOfDay: 1
+    numberOfVariations: 3
+    musicKeySigniture: Ab
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -935244155
+        Data2: 1121453957
+        Data3: -671928386
+        Data4: -322117942
+    useTimeOfDay: 1
+    numberOfVariations: 3
+    musicKeySigniture: Ab
+    requiredDlcId: EXPANSION1_ID
+  - fmodEvent:
+      Guid:
+        Data1: 1327503052
+        Data2: 1093719095
+        Data3: -679206768
+        Data4: -670973458
+    useTimeOfDay: 1
+    numberOfVariations: 3
+    musicKeySigniture: C
+    requiredDlcId: EXPANSION1_ID
+  - fmodEvent:
+      Guid:
+        Data1: 1921826322
+        Data2: 1077624090
+        Data3: -2062674029
+        Data4: -546289003
+    useTimeOfDay: 1
+    numberOfVariations: 3
+    musicKeySigniture: D
+    requiredDlcId: EXPANSION1_ID
+  - fmodEvent:
+      Guid:
+        Data1: -1978063578
+        Data2: 1330377350
+        Data3: 982810764
+        Data4: 1646610532
+    useTimeOfDay: 1
+    numberOfVariations: 0
+    musicKeySigniture: D
+    requiredDlcId: DLC2_ID
+  - fmodEvent:
+      Guid:
+        Data1: 2099972781
+        Data2: 1087680591
+        Data3: -707135080
+        Data4: 237705858
+    useTimeOfDay: 1
+    numberOfVariations: 0
+    musicKeySigniture: D
+    requiredDlcId: DLC4_ID
+  - fmodEvent:
+      Guid:
+        Data1: -402736778
+        Data2: 1185761740
+        Data3: -1551264871
+        Data4: -336138807
+    useTimeOfDay: 1
+    numberOfVariations: 3
+    musicKeySigniture: D
+    requiredDlcId: DLC5_ID
+  - fmodEvent:
+      Guid:
+        Data1: -1775062567
+        Data2: 1302335376
+        Data3: 360513676
+        Data4: -2082057751
+    useTimeOfDay: 0
+    numberOfVariations: 2
+    musicKeySigniture: D
+    requiredDlcId: DLC5_ID
+  miniSongs:
+  - fmodEvent:
+      Guid:
+        Data1: -168558247
+        Data2: 1161696826
+        Data3: -9481290
+        Data4: -1894602191
+    musicKeySigniture: Bb
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 1291401665
+        Data2: 1080519993
+        Data3: -440397399
+        Data4: 1889730382
+    musicKeySigniture: Bb
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -2086341974
+        Data2: 1201364708
+        Data3: -228100176
+        Data4: -987183829
+    musicKeySigniture: Bb
+    requiredDlcId:
+  stingers:
+  - fmodEvent:
+      Guid:
+        Data1: -1083938608
+        Data2: 1311151578
+        Data3: -151012176
+        Data4: -746648524
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -653758813
+        Data2: 1141914954
+        Data3: 1987528091
+        Data4: 183441968
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 1166235323
+        Data2: 1230998129
+        Data3: -1959483726
+        Data4: 1201703042
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -661106025
+        Data2: 1230924171
+        Data3: -384753999
+        Data4: -2007997149
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 1492745923
+        Data2: 1264567294
+        Data3: 1181051817
+        Data4: 1818260416
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -1488347472
+        Data2: 1259188637
+        Data3: 75563449
+        Data4: -985637120
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -1493597919
+        Data2: 1307387664
+        Data3: 1945030055
+        Data4: 1633017698
+    requiredDlcId: EXPANSION1_ID
+  - fmodEvent:
+      Guid:
+        Data1: 522400077
+        Data2: 1074871295
+        Data3: 2127742652
+        Data4: 1000170236
+    requiredDlcId: EXPANSION1_ID
+  - fmodEvent:
+      Guid:
+        Data1: 1814305983
+        Data2: 1268103401
+        Data3: 117887934
+        Data4: 249317404
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 632374621
+        Data2: 1136126670
+        Data3: -1503920499
+        Data4: -837270749
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -1552706155
+        Data2: 1086644871
+        Data3: -2110840400
+        Data4: 1327856463
+    requiredDlcId: DLC2_ID
+  - fmodEvent:
+      Guid:
+        Data1: -1109504380
+        Data2: 1086886571
+        Data3: -1293741134
+        Data4: -513147560
+    requiredDlcId: DLC2_ID
+  - fmodEvent:
+      Guid:
+        Data1: 149976386
+        Data2: 1178767804
+        Data3: -223507019
+        Data4: -1937394323
+    requiredDlcId: DLC4_ID
+  - fmodEvent:
+      Guid:
+        Data1: -127397504
+        Data2: 1079482926
+        Data3: 482072759
+        Data4: -1200684036
+    requiredDlcId: DLC4_ID
+  - fmodEvent:
+      Guid:
+        Data1: 1016745541
+        Data2: 1272372716
+        Data3: -1631351901
+        Data4: 111424216
+    requiredDlcId: DLC4_ID
+  - fmodEvent:
+      Guid:
+        Data1: 1534155278
+        Data2: 1118487466
+        Data3: 428904869
+        Data4: 185820109
+    requiredDlcId: DLC4_ID
+  - fmodEvent:
+      Guid:
+        Data1: -535893913
+        Data2: 1215735487
+        Data3: -1652469606
+        Data4: -1192991768
+    requiredDlcId: DLC5_ID
+  - fmodEvent:
+      Guid:
+        Data1: 1877613572
+        Data2: 1211706016
+        Data3: 1574720400
+        Data4: -1206147356
+    requiredDlcId: DLC5_ID
+  menuSongs:
+  - fmodEvent:
+      Guid:
+        Data1: 1945380159
+        Data2: 1084775175
+        Data3: 1849653935
+        Data4: -589655520
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 43573978
+        Data2: 1287783368
+        Data3: 483349437
+        Data4: -394507285
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 1711784660
+        Data2: 1099913825
+        Data3: 1900635316
+        Data4: 297885799
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -2029090551
+        Data2: 1307106246
+        Data3: 653248902
+        Data4: 585293679
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 1567504548
+        Data2: 1212129900
+        Data3: -357037435
+        Data4: -1074546466
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -942325137
+        Data2: 1111692514
+        Data3: -895751777
+        Data4: -822167451
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 114710197
+        Data2: 1242465382
+        Data3: 1406816179
+        Data4: 505600411
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 1211305207
+        Data2: 1284510253
+        Data3: 563581863
+        Data4: -1875074595
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 1573875264
+        Data2: 1281160001
+        Data3: 193755277
+        Data4: 1820251618
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -1293553588
+        Data2: 1208371429
+        Data3: 1627359879
+        Data4: -1658832903
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: 136354366
+        Data2: 1183717775
+        Data3: -119038056
+        Data4: -1511352519
+    requiredDlcId:
+  - fmodEvent:
+      Guid:
+        Data1: -1447448840
+        Data2: 1337998904
+        Data3: -1483758915
+        Data4: -1410715601
+    requiredDlcId: EXPANSION1_ID
+  - fmodEvent:
+      Guid:
+        Data1: -2144400438
+        Data2: 1208518470
+        Data3: -864518734
+        Data4: -1114526038
+    requiredDlcId: EXPANSION1_ID
+  - fmodEvent:
+      Guid:
+        Data1: 1449116384
+        Data2: 1194090303
+        Data3: 1832822932
+        Data4: -1458418115
+    requiredDlcId: DLC2_ID
+  - fmodEvent:
+      Guid:
+        Data1: -219906762
+        Data2: 1158572195
+        Data3: -1999215229
+        Data4: -1501793175
+    requiredDlcId: DLC2_ID
+  - fmodEvent:
+      Guid:
+        Data1: -2068367882
+        Data2: 1170938306
+        Data3: -999090541
+        Data4: -1654224407
+    requiredDlcId: DLC4_ID
+  - fmodEvent:
+      Guid:
+        Data1: -413371886
+        Data2: 1241517206
+        Data3: 1371898546
+        Data4: 747396426
+    requiredDlcId: DLC5_ID
+  duskTimePercentage: 85
+  loadGameCutoffPercentage: 65
+  dynamicMusicSFXAttenuationPercentage: 65
+  miniSongSFXAttenuationPercentage: 0
+  musicStyleOrder: 000000000100000002000000

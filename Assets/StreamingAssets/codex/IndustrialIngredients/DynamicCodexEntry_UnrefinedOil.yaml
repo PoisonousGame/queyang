@@ -1,0 +1,37 @@
+id: "UnrefinedOil"
+title: STRINGS.MISC.TAGS.UNREFINEDOIL
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.UNREFINEDOIL
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.UNREFINEDOIL
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: CRUDEOIL
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.UNREFINEDOIL_DESC
+          style: Body
+      - !CodexElementCategoryList
+          categoryTag: UNREFINEDOIL
+
+
+
+
+contentMadeAndUsed:
+  - tag: UnrefinedOil

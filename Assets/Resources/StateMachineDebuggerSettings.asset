@@ -1,0 +1,387 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd7b10a2dc454beb506c3d2dc696ef42, type: 3}
+  m_Name: StateMachineDebuggerSettings
+  m_EditorClassIdentifier:
+  entries:
+  - typeName: DebugGoToChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: DeliverFoodChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: EatChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: EntombedChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: IdleChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ManualControlGoToChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ManualControlIdleChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: MentalBreakChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: MoveToQuarantineChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: SighChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: SleepOnFloorChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ChoreDriver+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Klei.AI.DiseaseInstance+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: GameStateMachine`3
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: GameStateMachine`2
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: StateMachine
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: StateMachine`3
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: FeedableSM+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Feeder+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PacifyMasterSM+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PacifyRelocatorSM+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PacifySlaveSM+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Rescuer+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ExampleSM+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Klei.AI.TheSighsSymptom+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: CreatureFaller+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Navigator+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Occupant+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Occupiable+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: FliesFX
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: UpgradeFX
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Grave+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: FishSchool+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Flut+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Glom+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Hatch+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Puft+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: DiseaseCloud+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: GameFlowManager+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: DebugGoToMonitor+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: DecompositionMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: EmoteMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: EntombMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: FeederMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: IdleMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ManualControlMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: QuarantineFeedableMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: QuarantineMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: RationMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: StaminaMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: StressMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: DirtyDripper+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: GasVent+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: GreedyGreen+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: GroneHog+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: GroneHogMound+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Restable+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: DoctorChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: DoctorMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PatientMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: VomitChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Klei.AI.VomitSymptom+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ToxicantMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ToxicityMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: RationalAi
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ThoughtGraph
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: BreathMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: TemperatureMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: TaskAvailabilityMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ColonyRationMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: CalorieMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: FloodableMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: SleepChoreMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: SleepChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: RecoverBreathChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: SuffocationMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: DieChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: DeathMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: MessageCounterSM+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PrioritizedTaskMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PrioritizedTaskChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PacifyIdleChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PacifyRelocateChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PacifyEatMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PacifyMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PacifyRelocateMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PacifySleepMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: PeeChore+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: Toilet+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: BladderMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: WorkChore`1+States
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: ToiletMonitor
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0
+  - typeName: WorkChore`1+States[[ToiletWorkable, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]
+    breakOnGoTo: 0
+    enableConsoleLogging: 0
+    saveHistory: 0

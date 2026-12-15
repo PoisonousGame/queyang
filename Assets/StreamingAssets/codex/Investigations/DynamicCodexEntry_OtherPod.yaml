@@ -1,0 +1,24 @@
+id: "Dlc5_ResearchPortal"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC5_RESEARCHPORTAL.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_marinea
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_RESEARCHPORTAL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_RESEARCHPORTAL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_marinea
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_RESEARCHPORTAL.BODY.CONTAINER1
+          style: Body

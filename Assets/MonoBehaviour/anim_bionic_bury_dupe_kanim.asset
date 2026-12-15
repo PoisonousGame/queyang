@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: anim_bionic_bury_dupe_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 247c999393a1a7e4c8d2088296975f0e, type: 3}
+  buildFile: {fileID: 4900000, guid: 09f63ffc197c431489fa9e9385484986, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 618e7c617e3fb044f9d16c8b60ed0f60, type: 3}
+  homedirectory: Assets/anim/dlc3/characters/anim_bionic_bury_dupe

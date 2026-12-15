@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: gravitas_light_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 6a8b553e2e416344b9d45caca48b9c26, type: 3}
+  buildFile: {fileID: 4900000, guid: 804e5b0ea34aab045b6129ee75caa102, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 10ad56657e85d7b4b9bea569bc88c5ec, type: 3}
+  homedirectory: Assets/anim/base/buildings/gravitas_light

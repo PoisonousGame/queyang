@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -290429983, guid: ad08d65794d72842eed24787c8010ed4, type: 3}
+  m_Name: FMODStudioSettings
+  m_EditorClassIdentifier:
+  HasSourceProject: 0
+  HasPlatforms: 0
+  sourceProjectPath:
+  sourceBankPath: FMODBuild/Desktop
+  sourceBankPathUnformatted: FMODBuild/Desktop
+  BankRefreshCooldown: 5
+  ShowBankRefreshWindow: 0
+  AutomaticEventLoading: 1
+  BankLoadType: 0
+  AutomaticSampleLoading: 1
+  EncryptionKey:
+  ImportType: 0
+  TargetAssetPath:
+  TargetBankFolder:
+  EventLinkage: 0
+  SerializeGUIDsOnly: 0
+  LoggingLevel: 0
+  SpeakerModeSettings:
+  - Platform: 2
+    Value: 3
+  SampleRateSettings:
+  - Platform: 2
+    Value: 48000
+  - Platform: 3
+    Value: 48000
+  LiveUpdateSettings:
+  - Platform: 1
+    Value: 1
+  - Platform: 2
+    Value: 0
+  OverlaySettings:
+  - Platform: 1
+    Value: 0
+  - Platform: 2
+    Value: 0
+  BankDirectorySettings: []
+  VirtualChannelSettings:
+  - Platform: 1
+    Value: 1024
+  - Platform: 2
+    Value: 512
+  RealChannelSettings:
+  - Platform: 1
+    Value: 256
+  - Platform: 2
+    Value: 128
+  Plugins: []
+  MasterBanks:
+  - Master Bank
+  Banks:
+  - Ambiences
+  - Buildings
+  - Creatures
+  - DLC2_Buildings
+  - DLC2_Creatures
+  - DLC2_DuplicantActions
+  - DLC2_Environtment
+  - DLC2_Music
+  - DLC2_Plants
+  - DLC2_Snapshots
+  - DLC2_UI
+  - DLC2_Videos
+  - DLC3_Buildings
+  - DLC3_Creatures
+  - DLC3_DuplicantActions
+  - DLC3_DuplicantVoices
+  - DLC3_Environment
+  - DLC3_UI
+  - DLC4_Buildings
+  - DLC4_Creatures
+  - DLC4_Environment
+  - DLC4_Music
+  - DLC4_Plants
+  - DLC4_UI
+  - DLC4_Videos
+  - DLC5_Buildings
+  - DLC5_Creatures
+  - DLC5_Music
+  - DLC5_Plants
+  - DLC5_UI
+  - DLC5_Videos
+  - DuplicantActions
+  - DuplicantVoices
+  - Environment
+  - expansion1_Bots
+  - expansion1_Buildings
+  - expansion1_Creatures
+  - expansion1_DuplicantVoices
+  - expansion1_Environment
+  - expansion1_FX
+  - expansion1_MainMenu
+  - expansion1_Music
+  - expansion1_Plants
+  - expansion1_Snapshots
+  - expansion1_UI
+  - expansion1_Videos
+  - FX
+  - MainMenu
+  - Music
+  - Plants
+  - Snapshots
+  - UI
+  - Videos
+  BanksToLoad: []
+  LiveUpdatePort: 9264
+  EnableMemoryTracking: 0
+  AndroidUseOBB: 0
+  AndroidPatchBuild: 0
+  MeterChannelOrdering: 0
+  StopEventsOutsideMaxDistance: 0
+  BoltUnitOptionsBuildPending: 0
+  EnableErrorCallback: 0
+  SharedLibraryUpdateStage: 0
+  SharedLibraryTimeSinceStart: 0
+  CurrentVersion: 131858
+  HideSetupWizard: 1
+  LastEventReferenceScanVersion: 131858
+  Platforms:
+  - {fileID: 11400000, guid: bccc4b3d2545c7c44b2a43c139714fc2, type: 2}
+  - {fileID: 11400000, guid: 1a519714a83fd3f4083d6532534968df, type: 2}
+  - {fileID: 11400000, guid: e823aa0d364554245b7e29d20967574f, type: 2}
+  - {fileID: 11400000, guid: 455aeca4816e91d4082ca185b985a4f6, type: 2}
+  - {fileID: 11400000, guid: 2ed5ea0ba62e06b46aa91148dd7d968d, type: 2}
+  - {fileID: 11400000, guid: 43adcb213d261ea40b778dcfdc9c09a4, type: 2}
+  - {fileID: 11400000, guid: b12a5360374dfc04c9326f3be58dbaab, type: 2}
+  - {fileID: 11400000, guid: 1ca0a950dfa6ace4bb0f76c4d9acc8b1, type: 2}
+  - {fileID: 11400000, guid: e2b749e3a6bbb0c4d8596383df007ebf, type: 2}
+  - {fileID: 11400000, guid: 33de9778f0f95834c8028e97d248e18c, type: 2}
+  - {fileID: 11400000, guid: a99ed610b3553854488caffcd9c41bd7, type: 2}
+  - {fileID: 11400000, guid: a2eeeb4113a3d994f88850e75a2bb7c8, type: 2}

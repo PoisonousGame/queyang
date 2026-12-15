@@ -1,0 +1,56 @@
+name: lockerroomsmallPOI
+info:
+  size:
+    X: 3
+    Y: 2
+  min:
+    X: -1
+  area: 5
+cells:
+- element: Vacuum
+  location_y: 1
+- element: Vacuum
+  location_x: 1
+  location_y: 1
+- element: Obsidian
+  mass: 100
+  temperature: 318
+  location_x: -1
+- element: Obsidian
+  mass: 100
+  temperature: 318
+- element: Obsidian
+  mass: 100
+  temperature: 318
+  location_x: 1
+buildings:
+- id: TilePOI
+  location_x: -1
+  element: Obsidian
+  temperature: 318
+  type: Other
+- id: TilePOI
+  element: Obsidian
+  temperature: 318
+  type: Other
+- id: TilePOI
+  location_x: 1
+  element: Obsidian
+  temperature: 318
+  type: Other
+pickupables: []
+elementalOres: []
+otherEntities:
+- id: SetLocker
+  location_x: 1
+  location_y: 1
+  element: Unobtanium
+  temperature: 300
+  units: 1
+  type: Other
+- id: SetLocker
+  location_y: 1
+  element: Unobtanium
+  temperature: 300
+  units: 1
+  type: Other

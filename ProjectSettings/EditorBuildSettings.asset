@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/scenes/launchscene.unity
+    guid: fc61d23a6b250cb43978021e3555cf23
+  - enabled: 1
+    path: Assets/scenes/frontend.unity
+    guid: 1ceede33745efed418c946e39c8d9a7d
+  - enabled: 1
+    path: Assets/scenes/backend.unity
+    guid: 8974fb54f39c667429fec6bb7988159c
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

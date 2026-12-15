@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d792c9e94114108e81e28a41c3916bb3, type: 3}
+  m_Name: GlobalResources
+  m_EditorClassIdentifier:
+  AnimMaterial: {fileID: 2100000, guid: c213b45d8c420b0449edea0295e9d336, type: 2}
+  AnimUIMaterial: {fileID: 2100000, guid: 764c895a08105944e8f79649f8a5a081, type: 2}
+  AnimPlaceMaterial: {fileID: 2100000, guid: eecccd484bc366e45baa6c3f858148aa, type: 2}
+  AnimMaterialUIDesaturated: {fileID: 2100000, guid: 99ca8de9e394476428d6041c8c29c73a, type: 2}
+  AnimSimpleMaterial: {fileID: 2100000, guid: 5ab727bb66962d64f9b2cd6ac90e6117, type: 2}
+  AnimOverlayMaterial: {fileID: 2100000, guid: 3e2284ab9a6cc4146957b14ddbc113ef, type: 2}
+  WhiteTexture: {fileID: 2800000, guid: 83c05ba28ca708a48b1dc93b972c2c24, type: 3}
+  ConduitOverlaySoundLiquid:
+    Guid:
+      Data1: 551536778
+      Data2: 1187879562
+      Data3: 1848438175
+      Data4: -518717476
+  ConduitOverlaySoundGas:
+    Guid:
+      Data1: 874999715
+      Data2: 1325116341
+      Data3: -1425055558
+      Data4: 632983078
+  ConduitOverlaySoundSolid:
+    Guid:
+      Data1: 1100436033
+      Data2: 1079067563
+      Data3: -1836934998
+      Data4: -1096392718
+  AcousticDisturbanceSound:
+    Guid:
+      Data1: 876875569
+      Data2: 1125385331
+      Data3: -863981921
+      Data4: 1604373445
+  AcousticDisturbanceBubbleSound:
+    Guid:
+      Data1: -235429314
+      Data2: 1085217278
+      Data3: 2109458867
+      Data4: -676728796
+  WallDamageLayerSound:
+    Guid:
+      Data1: -604709520
+      Data2: 1280148144
+      Data3: -456530531
+      Data4: -575443323
+  sadDupeAudio: {fileID: 21300000, guid: e9482092da09b4e40b21b67b5d300dca, type: 2}
+  sadDupe: {fileID: 21300000, guid: 5b7ecd40f5f2de44580f6aaa65ff9ef3, type: 2}
+  baseGameLogoSmall: {fileID: 21300000, guid: 76b636b4d05ebec49a5cfccd27f15585, type: 2}
+  expansion1LogoSmall: {fileID: 21300000, guid: 5054ea82c0591ca4db6b32cc845c3ff9, type: 2}

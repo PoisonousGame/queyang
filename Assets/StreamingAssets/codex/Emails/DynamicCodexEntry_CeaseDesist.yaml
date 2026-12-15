@@ -1,0 +1,26 @@
+id: "CeaseDesist"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC5_CEASEDESIST.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_ceasedesist
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_CEASEDESIST.BODY.TITLE2
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_CEASEDESIST.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_ceasedesist
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC5_CEASEDESIST.BODY.CONTAINER1
+          style: Body

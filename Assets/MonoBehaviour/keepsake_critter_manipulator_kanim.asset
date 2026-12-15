@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: keepsake_critter_manipulator_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 6082d046d6253ac4a9f19fbd67dd2840, type: 3}
+  buildFile: {fileID: 4900000, guid: 4569d10a106f9064785c35b929465023, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 949f396e99eb43c4a8fb2796c4bc2ae1, type: 3}
+  homedirectory: Assets/anim/base/keepsakes/keepsake_critter_manipulator

@@ -1,0 +1,20 @@
+id: "SpaceTravel"
+title: STRINGS.CODEX.EXOBASESDLC1.HEADER_2
+parentEntryID: "ExobasesDlc1"
+requiredDlcIds:
+  - "EXPANSION1_ID"
+
+layoutPriority: 3
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+    content:    
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASESDLC1.HEADER_2
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASESDLC1.PARAGRAPH_2
+          style: Body
+      - !CodexDividerLine
+          preferredWidth: -1

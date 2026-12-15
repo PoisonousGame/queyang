@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: gasket_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: d8cfc8251f8b0d347b81d73ef2ac433c, type: 3}
+  buildFile: {fileID: 4900000, guid: 3d9f5cc630a4a1d47ad5a68193eb6485, type: 3}
+  textures:
+  - {fileID: 2800000, guid: b3a50c813052bb84092c47fd2c211c03, type: 3}
+  homedirectory: Assets/anim/base/objects/gasket

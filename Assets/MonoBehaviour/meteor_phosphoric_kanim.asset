@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: meteor_phosphoric_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 5076433fe61da5f44b9fedbe2fac6c4a, type: 3}
+  buildFile: {fileID: 4900000, guid: cfbaa8125db11c444851b22f69fb29a0, type: 3}
+  textures:
+  - {fileID: 2800000, guid: a79aa50c8e82c184f9aadd494156902e, type: 3}
+  homedirectory: Assets/anim/expansion1/fx/meteor_phosphoric

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0c84d8c8c6df3b616987a717bf6593f, type: 3}
+  m_Name: HoverTextSkin
+  m_EditorClassIdentifier:
+  skin:
+    baseOffset: {x: 30, y: -50}
+    textWidget: {fileID: 114618682377417806, guid: cd425bcd4f8d2c947a4be208889b6bc5, type: 2}
+    iconWidget: {fileID: 114618682377417806, guid: 3b9a5a23c5c272e4f8d4dcf9afa40be1, type: 2}
+    shadowImageOffset: {x: 1, y: -1}
+    shadowImageColor: {r: 0, g: 0, b: 0, a: 0.6}
+    shadowBarWidget: {fileID: 114618682377417806, guid: cda5d7926737d9b4e9ab21d101204e89, type: 2}
+    selectBorderWidget: {fileID: 114618682377417806, guid: c2de77d763da71e48b2b38f2ad362800, type: 2}
+    shadowBarBorder: {x: 18, y: 8}
+    selectBorder: {x: 2, y: 2}
+    drawWidgets: 1
+    enableProfiling: 0
+    enableDebugOffset: 0
+    drawInProgressHoverText: 0
+    debugOffset: {x: 250, y: 0}

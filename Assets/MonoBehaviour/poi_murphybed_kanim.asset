@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: poi_murphybed_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: c04a39bd975dd93488dabbb026a73750, type: 3}
+  buildFile: {fileID: 4900000, guid: 2f771cca27571f6468bb3c67540f9b05, type: 3}
+  textures:
+  - {fileID: 2800000, guid: ffbbaca10693dc344818507485e5ea2c, type: 3}
+  homedirectory: Assets/anim/dlc2/buildings/poi_murphybed

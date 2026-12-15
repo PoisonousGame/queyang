@@ -1,0 +1,27 @@
+id: "FilamentPlant"
+title: STRINGS.CODEX.FILAMENTPLANT.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FILAMENTPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.FILAMENTPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FILAMENTPLANT.BODY.CONTAINER1
+          style: Body

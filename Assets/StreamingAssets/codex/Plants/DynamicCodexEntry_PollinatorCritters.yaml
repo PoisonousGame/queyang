@@ -1,0 +1,46 @@
+id: "Pollinators"
+title: STRINGS.CODEX.POLLINATORS.TITLE
+requiredAtLeastOneDlcIds:
+  - "EXPANSION1_ID"
+  - "DLC4_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.POLLINATORS.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.POLLINATORS.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.POLLINATORS.BODY.CONTAINER1
+          style: Body
+#-----------------------------  
+  - contentLayout: Vertical
+
+    content:
+      - !CodexLabelWithIcon
+          requiredDlcIds:
+            - "EXPANSION1_ID"
+          stringKey: STRINGS.CREATURES.SPECIES.DIVERGENT.VARIANT_BEETLE.NAME
+          batchedAnimPrefabSourceID: DivergentBeetle
+
+      - !CodexLabelWithIcon
+          requiredDlcIds:
+            - "EXPANSION1_ID"  
+          stringKey: STRINGS.CREATURES.SPECIES.DIVERGENT.VARIANT_WORM.NAME
+          batchedAnimPrefabSourceID: DivergentWorm
+
+      - !CodexLabelWithIcon
+          requiredDlcIds:
+            - "DLC4_ID"
+          stringKey: STRINGS.CREATURES.SPECIES.BUTTERFLY.NAME
+          batchedAnimPrefabSourceID: Butterfly

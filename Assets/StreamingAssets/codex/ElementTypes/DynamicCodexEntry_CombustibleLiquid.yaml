@@ -1,0 +1,61 @@
+id: "COMBUSTIBLELIQUID"
+title: STRINGS.MISC.TAGS.COMBUSTIBLELIQUID
+category: "ELEMENTTYPES"
+parentId: "ELEMENTTYPES"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.COMBUSTIBLELIQUID
+          style: Title
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          spriteName: ui_combustible_liquids
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.COMBUSTIBLELIQUID_DESC
+          style: Body
+      - !CodexElementCategoryList
+          categoryTag: COMBUSTIBLELIQUID
+
+      #- ImageExample:
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+#-----------------------------
+#  - contentLayout: Vertical
+#    lockID:
+#
+#    content:
+#      - BodyExample:
+#        type: Text
+#        properties:
+#          stringKey: STRINGS.CODEX.MEALWOOD.BODY.CONTAINER2
+#          style: "body"
+#
+#-----------------------------
+#  - contentLayout: Vertical
+#    lockID:
+#
+#    content:
+#      - BodyExample:
+#        type: Text
+#        properties:
+#          stringKey: STRINGS.CODEX.MEALWOOD.BODY.CONTAINER3
+#          style: "body"
+#
+
+contentMadeAndUsed:
+  - tag: CombustibleGas

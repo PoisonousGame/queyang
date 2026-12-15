@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: spice_grinder_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 097547b965b90934580bbd2bb9a25088, type: 3}
+  buildFile: {fileID: 4900000, guid: 0e6f35d48f0c06e45bf3f129f0b55267, type: 3}
+  textures:
+  - {fileID: 2800000, guid: eca2d02544d80124684f1e9f8aa8df1c, type: 3}
+  homedirectory: Assets/anim/base/buildings/spice_grinder

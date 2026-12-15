@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: parcel_delivery_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 1d9bb3efdfe8ee04ea206a8cf123cae4, type: 3}
+  buildFile: {fileID: 4900000, guid: 301e1c71833a9ff49a9350f4ef12532e, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c5052815fbb40fe4f93a13161948ff6f, type: 3}
+  homedirectory: Assets/anim/base/buildings/parcel_delivery

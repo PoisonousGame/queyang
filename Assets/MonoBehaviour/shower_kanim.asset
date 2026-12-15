@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: shower_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 9f0a9cb9c5075194c8cfd3a4642e5253, type: 3}
+  buildFile: {fileID: 4900000, guid: b0651b754a8098b40a527325ec9b9530, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 0d1012afe4ba28c47a5a817a76c72111, type: 3}
+  homedirectory: Assets/anim/base/buildings/shower

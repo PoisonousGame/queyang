@@ -1,0 +1,14 @@
+id: "Ornament"
+title: STRINGS.CODEX.ORNAMENT.TITLE
+parentEntryID: "OrnamentType"
+layoutPriority: 1
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.ORNAMENT.BODY.CONTAINER1
+          style: Body

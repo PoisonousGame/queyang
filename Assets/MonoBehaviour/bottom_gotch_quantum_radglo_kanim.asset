@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: bottom_gotch_quantum_radglo_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 0}
+  buildFile: {fileID: 4900000, guid: 6d5f4310b0ae5a144a3672762fa12b99, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 73658aec00e58284b9b6f87801b92072, type: 3}
+  homedirectory: Assets/anim/base/skins/bottom_gotch_quantum_radglo

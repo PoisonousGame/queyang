@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: farmtile_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 4c3c0b613492fa34aac7cb8690b4b897, type: 3}
+  buildFile: {fileID: 4900000, guid: 95fb5a949cf86914193a712cafa9cf07, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 18b3122fd25c3d54eacca443719a86fc, type: 3}
+  homedirectory: Assets/anim/base/buildings/farmtile

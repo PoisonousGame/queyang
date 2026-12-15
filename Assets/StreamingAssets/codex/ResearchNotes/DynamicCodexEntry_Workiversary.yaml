@@ -1,0 +1,23 @@
+id: "Workiversary"
+title: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.WORKIVERSARY.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: storytrait_crittermanipulator_workiversary
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.WORKIVERSARY.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.WORKIVERSARY.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: storytrait_crittermanipulator_workiversary
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.WORKIVERSARY.BODY.CONTAINER1
+          style: Body

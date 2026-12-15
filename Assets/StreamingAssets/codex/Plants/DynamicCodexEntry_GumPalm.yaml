@@ -1,0 +1,27 @@
+id: "DewPalm"
+title: STRINGS.CODEX.DEWPALM.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEWPALM.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEWPALM.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEWPALM.BODY.CONTAINER1
+          style: Body

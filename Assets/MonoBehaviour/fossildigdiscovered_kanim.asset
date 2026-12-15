@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: fossildigdiscovered_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 44d7a5ec71659cd4099446537c8f7600, type: 3}
+  buildFile: {fileID: 4900000, guid: a9ac69f074a1fd545aed946005cbda75, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 2cca979e2485b114db1e40c1de867ce6, type: 3}
+  homedirectory: Assets/anim/base/events/fossildigdiscovered

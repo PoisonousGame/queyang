@@ -1,0 +1,27 @@
+id: "Bulbloom"
+title: STRINGS.CODEX.BULBLOOM.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BULBLOOM.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.BULBLOOM.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BULBLOOM.BODY.CONTAINER1
+          style: Body

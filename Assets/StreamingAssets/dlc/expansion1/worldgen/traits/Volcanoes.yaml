@@ -1,0 +1,54 @@
+name: STRINGS.WORLD_TRAITS.VOLCANOES.NAME
+description: STRINGS.WORLD_TRAITS.VOLCANOES.DESCRIPTION
+colorHex: FA4545
+
+# Base game trait reimplemented; space is now two subworlds tall
+
+traitTags:
+  - VeryHot
+  - Challenge
+
+additionalSubworldFiles:
+  - name: expansion1::subworlds/magma/VolcanoBiome
+    minCount: 2
+
+additionalUnknownCellFilters:
+  - tagcommand: DistanceFromTag
+    tag: AtSurface
+    minDistance: 3
+    maxDistance: 999
+    command: UnionWith
+    subworldNames:
+      - expansion1::subworlds/magma/VolcanoBiome
+  - tagcommand: DistanceFromTag
+    tag: AtStart
+    minDistance: 0
+    maxDistance: 1 # smaller worlds mean it's acceptable to spawn closer
+    command: ExceptWith
+    ignoreIfMissingTag: true
+    subworldNames:
+      - expansion1::subworlds/magma/VolcanoBiome
+  - tagcommand: DistanceFromTag
+    tag: AtDepths
+    minDistance: 0
+    maxDistance: 1
+    command: ExceptWith
+    subworldNames:
+      - expansion1::subworlds/magma/VolcanoBiome
+  # - tagcommand: DistanceFromTag # too close to the edge on small worlds to spawn.
+  #   tag: AtEdge
+  #   command: ExceptWith
+  #   subworldNames:
+  #     - expansion1::subworlds/magma/VolcanoBiome
+
+additionalWorldTemplateRules:
+  - names:
+      - geysers/volcanohole
+    listRule: TryOne
+    times: 8
+    allowDuplicates: true
+    allowExtremeTemperatureOverlap: true # VolcanoBiome has 1 child so this should be fine in most cases
+    allowedCellsFilter:
+      - command: Replace
+        subworldNames:
+          - expansion1::subworlds/magma/VolcanoBiome

@@ -1,0 +1,103 @@
+id: "StoryTraitHijackHeadquarters"
+title: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.NAME
+parentId: STORYTRAITS
+iconAssetName: Printerceptor_icon
+contentContainers:
+#-----------------------------header image
+  - contentLayout: Vertical
+    content:
+      - !CodexImage
+          spriteName: "Printerceptor_image"
+#-----------------------------story trait name and desc
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.NAME
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.BEGIN_POPUP.CODEX_NAME
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.BEGIN_POPUP.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#----------------------------- NIKOLA in the main POI desk 
+  - contentLayout: Vertical
+    lockID: story_trait_hijackheadquarters_complete
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.WHENIMGONE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.WHENIMGONE.SUBTITLE
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.WHENIMGONE.BODY.CONTAINER1 
+          style: Body
+
+#-----------------------------RECEIPT ACCESS CODE
+  - contentLayout: Vertical
+    lockID: story_trait_hijackheadquarters_initial
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.ACTIVATECODE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.ACTIVATECODE.SUBTITLE
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.ACTIVATECODE.BODY.CONTAINER1
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#----------------------------- RUBY flushes the drive
+  - contentLayout: Vertical
+    lockID: story_trait_hijackheadquarters_mirror
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.HANDOFF.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.HANDOFF.SUBTITLE
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.HANDOFF.BODY.CONTAINER1 
+          style: Body
+
+#----------------------------- 
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.END_POPUP.CODEX_NAME
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.HIJACK_HEADQUARTERS.END_POPUP.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#-----------------------------keepsake name and desc
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.UI.KEEPSAKES.HIJACK_HEADQUARTERS.NAME
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.UI.KEEPSAKES.HIJACK_HEADQUARTERS.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body

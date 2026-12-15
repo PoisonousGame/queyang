@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: fossil_ice_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 7adf5d9ce2543f8418f7b83cb843195f, type: 3}
+  buildFile: {fileID: 4900000, guid: c06bc32285fa1e944bad99364a01514a, type: 3}
+  textures:
+  - {fileID: 2800000, guid: f140743639b8b434eb8a03d182919eb6, type: 3}
+  homedirectory: Assets/anim/base/objects/fossil_ice

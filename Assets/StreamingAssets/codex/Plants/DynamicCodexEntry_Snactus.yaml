@@ -1,0 +1,27 @@
+id: "GardenForagePlantPlanted"
+title: STRINGS.CODEX.GARDENFORAGEPLANTPLANTED.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.GARDENFORAGEPLANTPLANTED.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.GARDENFORAGEPLANTPLANTED.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.GARDENFORAGEPLANTPLANTED.BODY.CONTAINER1
+          style: Body

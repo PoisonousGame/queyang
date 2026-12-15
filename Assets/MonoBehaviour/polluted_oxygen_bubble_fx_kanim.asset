@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: polluted_oxygen_bubble_fx_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 3b6bdc1b5f21ffb4fa10a809ad32ee02, type: 3}
+  buildFile: {fileID: 4900000, guid: 95ebb3e47ab8cef4c9d1559af7be376e, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c016857e8c127f3408f34a2a4dc803dc, type: 3}
+  homedirectory: Assets/anim/base/FX/polluted_oxygen_bubble_fx

@@ -1,0 +1,30 @@
+id: "RemoteWorkStation"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC3_REMOTEWORK.TITLE
+requiredDlcIds:
+  - "DLC3_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_remoteworkstation
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_REMOTEWORK.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_REMOTEWORK.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_remoteworkstation
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_REMOTEWORK.BODY.CONTAINER1
+          style: Body
+  - contentLayout: Vertical
+    lockID: notes_remoteworkstation
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_REMOTEWORK.BODY.CONTAINER2
+          style: Body

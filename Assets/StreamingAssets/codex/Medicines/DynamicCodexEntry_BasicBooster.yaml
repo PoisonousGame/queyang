@@ -1,0 +1,28 @@
+id: "BasicBooster"
+title: STRINGS.CODEX.BASICBOOSTER.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BASICBOOSTER.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.BASICBOOSTER.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BASICBOOSTER.BODY.CONTAINER1
+          style: Body
+
+contentMadeAndUsed:
+  - tag: BasicBooster

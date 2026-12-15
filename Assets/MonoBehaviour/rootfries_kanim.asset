@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: rootfries_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 71dc36d4fb24930419aac6a11685285f, type: 3}
+  buildFile: {fileID: 4900000, guid: 741f00e51f2c56d40ad99266842cb508, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 812f89c7f79189b4a8e1e585933135d6, type: 3}
+  homedirectory: Assets/anim/dlc2/food/rootfries

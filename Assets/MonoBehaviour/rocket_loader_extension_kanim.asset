@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: rocket_loader_extension_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: ea1df8cbd1068004c97fbe666af8bfdd, type: 3}
+  buildFile: {fileID: 4900000, guid: 36e0175a1f7c17347aff37d1d303836e, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 1ba019af9e030924ea1908373597e6a0, type: 3}
+  homedirectory: Assets/anim/expansion1/buildings/rocket_loader_extension

@@ -1,0 +1,58 @@
+# This .gitignore file should be placed at the root of your Unity project
+#
+# Get latest from https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# MemoryCaptures can leave behind round trip files
+/[Mm]emoryCaptures/
+
+# Addressables cache
+/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# Recording mbar / Replay files
+*.mbar
+
+# Visual Studio / Rider / IDE cache and project files
+.vs/
+.idea/
+.fleet/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D Generated File On Crash Reports
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crashlytics generated data
+crashlytics-build.properties
+
+# Packed Addressables
+/[Aa]ssets/[Ss]treaming[Aa]ssets/aa.*
+
+# Oversized streaming assets / bundles (exceeds GitHub 100 MB limit)
+/Assets/StreamingAssets/*.bank
+/Assets/StreamingAssets/expansion1_bundle

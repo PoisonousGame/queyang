@@ -1,0 +1,29 @@
+id: "Oxycoral"
+title: STRINGS.CODEX.OXYCORAL.TITLE
+
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.OXYCORAL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.OXYCORAL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.OXYCORAL.BODY.CONTAINER1
+          style: Body
+          

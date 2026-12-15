@@ -1,0 +1,29 @@
+id: "VineMother"
+title: STRINGS.CODEX.VINEMOTHER.TITLE
+
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.VINEMOTHER.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.VINEMOTHER.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.VINEMOTHER.BODY.CONTAINER1
+          style: Body
+          

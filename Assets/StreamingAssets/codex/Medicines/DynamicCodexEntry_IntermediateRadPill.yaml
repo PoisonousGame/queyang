@@ -1,0 +1,28 @@
+id: "IntermediateRadPill"
+title: STRINGS.CODEX.INTERMEDIATERADPILL.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INTERMEDIATERADPILL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INTERMEDIATERADPILL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INTERMEDIATERADPILL.BODY.CONTAINER1
+          style: Body
+
+contentMadeAndUsed:
+  - tag: IntermediateRadPill

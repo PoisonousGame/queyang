@@ -1,0 +1,64 @@
+id: "Crabshell"
+title: STRINGS.CODEX.CRAB_SHELL.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CRAB_SHELL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.CRAB_SHELL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: CRABSHELL
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CRAB_SHELL.CONTAINER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CRAB_SHELL.BABY_CRAB_SHELL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.CRAB_SHELL.BABY_CRAB_SHELL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: BABYCRABSHELL
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CRAB_SHELL.BABY_CRAB_SHELL.CONTAINER1
+          style: Body
+
+      #- ImageExample:
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+
+contentMadeAndUsed:
+  - tag: Crabshell

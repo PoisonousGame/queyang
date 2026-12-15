@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: monument_mid_a_bionic_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 041cabbd14078794d90686ae16052f18, type: 3}
+  buildFile: {fileID: 4900000, guid: c4fd7a958fa7c13489636d09d9495d60, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 775ec413210ddcb4e92acf2a13c447d3, type: 3}
+  homedirectory: Assets/anim/dlc3/skins/monument_mid_a_bionic

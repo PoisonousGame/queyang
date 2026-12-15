@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: palmeraberry_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 8a97a1e06b32a484aa43c71d4685c118, type: 3}
+  buildFile: {fileID: 4900000, guid: 9ec34e55ff7f0154d9c2d2f54942678e, type: 3}
+  textures:
+  - {fileID: 2800000, guid: ad581d694f7594341ac5730b58d5bf00, type: 3}
+  homedirectory: Assets/anim/base/food/palmeraberry

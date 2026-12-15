@@ -1,0 +1,28 @@
+id: "BasicRadPill"
+title: STRINGS.CODEX.BASICRADPILL.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BASICRADPILL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.BASICRADPILL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BASICRADPILL.BODY.CONTAINER1
+          style: Body
+
+contentMadeAndUsed:
+  - tag: BasicRadPill

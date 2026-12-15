@@ -1,0 +1,23 @@
+id: "OrnamentType"
+title: STRINGS.UI.CODEX.CATEGORYNAMES.ORNAMENTS
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexImage
+          batchedAnimPrefabSourceID: artifact_RubiksCube
+          preferredWidth: 128
+          preferredHeight: 128
+      - !CodexText
+          stringKey: STRINGS.CODEX.ORNAMENT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.ORNAMENT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+          
+#-----------------------------

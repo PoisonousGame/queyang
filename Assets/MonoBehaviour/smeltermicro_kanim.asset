@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: smeltermicro_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: ab006f8f1f99fc6488aae16aec8b9389, type: 3}
+  buildFile: {fileID: 4900000, guid: bf08a7f00629250419851c1d02e264be, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 3e75234f115212f49b16523f39b71bc8, type: 3}
+  homedirectory: Assets/anim/base/buildings/smeltermicro

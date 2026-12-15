@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  m_Layer: 0
+  m_Name: fx_dig_splash
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cafdd887d3143c5dd8032ec5455e7de9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  materialType: 1
+  initialAnim: loop
+  initialMode: 0
+  animFiles:
+  - {fileID: 11400000, guid: 5f24f69d17f5d3f4bba815dc0c57c282, type: 2}
+  offset: {x: 0, y: 0, z: 0}
+  pivot: {x: 0, y: 0, z: 0}
+  rotation: 0
+  destroyOnAnimComplete: 0
+  inactiveDisable: 0
+  flipX: 0
+  flipY: 0
+  initialBlendParameters: -1
+  forceUseGameTime: 0
+  defaultAnim:
+  usingNewSymbolOverrideSystem: 0
+  randomiseLoopedOffset: 0
+  animHeight: 1
+  animWidth: 1
+  _enabled: 1
+  visibilityType: 0
+  hiddenSymbols: []
+  fgLayer: 13
+  animScale: 0.005
+  sceneLayer: 0
+  setScaleFromAnim: 1
+  animOverrideSize: {x: 1, y: 1}
+  isMovable: 0
+  movementChangedHandlerId: 0
+  postProcessingEffectsAllowed: 0
+  postProcessingParameters: 0
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ac1974b5c6050c1736ce5ed8c2fc1cd, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  SaveLoadTag:
+    name: fx_dig_splash
+  PrefabTag:
+    name: fx_dig_splash
+  InstanceID: 0
+  defaultLayer: 0
+  requiredDlcIds: []
+  forbiddenDlcIds: []

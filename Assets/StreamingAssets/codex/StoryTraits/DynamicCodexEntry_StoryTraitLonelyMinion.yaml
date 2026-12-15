@@ -1,0 +1,97 @@
+id: "StoryTraitLonelyMinion"
+title: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.NAME #hellowriter double-check this
+parentId: STORYTRAITS
+iconAssetName: lonelyminion_codex_icon #hellowriter double-check this 
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexImage
+          spriteName: "LonelyMinion_image" #hellowriter double-check this
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.NAME
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: story_trait_lonelyminion_initial
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.BEGIN_POPUP.CODEX_NAME
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.BEGIN_POPUP.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: story_trait_lonelyminion_foodquest
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.ANCIENTPODENTRY.TITLE
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.ANCIENTPODENTRY.SUBTITLE
+          style: Body        
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.ANCIENTPODENTRY.BODY.CONTAINER1
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: story_trait_lonelyminion_pluggedin
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.CREEPYBASEMENTLAB.TITLE
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.CREEPYBASEMENTLAB.SUBTITLE
+          style: Body        
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.CREEPYBASEMENTLAB.BODY.CONTAINER1
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: story_trait_lonelyminion_highdecor
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.HOLIDAYCARD.TITLE
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.HOLIDAYCARD.SUBTITLE
+          style: Body        
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.HOLIDAYCARD.BODY.CONTAINER1
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical 
+    lockID: story_trait_lonelyminion_complete
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.END_POPUP.CODEX_NAME
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.LONELYMINION.END_POPUP.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#-----------------------------

@@ -1,0 +1,21 @@
+id: "FETCHDRONE"
+title: STRINGS.CODEX.FETCHDRONE.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FETCHDRONE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.FETCHDRONE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FETCHDRONE.BODY.CONTAINER1
+          style: Body

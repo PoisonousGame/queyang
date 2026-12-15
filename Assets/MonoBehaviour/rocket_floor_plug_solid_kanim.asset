@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: rocket_floor_plug_solid_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 11f646a4061d01b48b8052df9e6e35b7, type: 3}
+  buildFile: {fileID: 4900000, guid: 0980f0b7c98cf254f883f8e8cba76612, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 859020f17d8866e4984c027686cbcd5d, type: 3}
+  homedirectory: Assets/anim/expansion1/buildings/rocket_floor_plug_solid

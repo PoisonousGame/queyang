@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: ice_floof_build_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 36c765f7522a6934a880322f74a3b9f1, type: 3}
+  buildFile: {fileID: 4900000, guid: 142a310cd3b59bd44af1849ecd91d0b6, type: 3}
+  textures:
+  - {fileID: 2800000, guid: acf743d49d8ef1345973ee24e34d0092, type: 3}
+  homedirectory: Assets/anim/dlc2/ice_floof/ice_floof_build

@@ -1,0 +1,116 @@
+id: "StoryTraitMorbRover"
+title: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.NAME #does this match Daniel's codeside name? 
+parentId: STORYTRAITS
+iconAssetName: MorbRover_codex_icon
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexImage
+          spriteName: "MorbRover_image"
+#----------------------------- Same text as in story trait menu 
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.NAME
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#----------------------------- initial discovery
+  - contentLayout: Vertical
+    lockID: story_trait_morbrover_initial
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.POPUPS.BEGIN.CODEX_NAME
+          style: Title      
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.POPUPS.BEGIN.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#----------------------------- story trait cleaned up 
+  - contentLayout: Vertical
+    lockID: story_trait_morbrover_reveal
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.POPUPS.REVEAL.CODEX_NAME
+          style: Title      
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.POPUPS.REVEAL.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#----------------------------- transcript of lab tech's ill-fated sporb transfer
+  - contentLayout: Vertical
+    lockID: story_trait_morbrover_reveal_lore
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.UNSAFETRANSFER.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.UNSAFETRANSFER.BODY.CONTAINER1 
+          style: Body
+#----------------------------- anonymous love poem 
+  - contentLayout: Vertical
+    lockID: story_trait_morbrover_locker
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.VALENTINESDAY.TITLE
+          style: Title      
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.VALENTINESDAY.BODY.CONTAINER1
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#----------------------------- letter from Jean to Ashkan
+  - contentLayout: Vertical
+    lockID: story_trait_morbrover_reveal_complete_lore
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.ENVELOPE.TITLE
+          style: Title      
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.ENVELOPE.BODY.CONTAINER1
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#----------------------------- story trait complete
+  - contentLayout: Vertical
+    lockID: story_trait_morbrover_complete
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.POPUPS.END.CODEX_NAME
+          style: Title      
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.MORB_ROVER_MAKER.POPUPS.END.DESCRIPTION
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+#----------------------------- Biobot codex entry
+  - contentLayout: Vertical
+    lockID: story_trait_morbrover_biobot
+    content:
+      - !CodexText
+          stringKey: STRINGS.ROBOTS.MODELS.MORB.NAME
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.ROBOTS.MODELS.MORB.CODEX_DESC
+          style: Body
+      - !CodexImage
+          spriteName: "MorbRover_image" # replace with Biobot icon 
+      - !CodexText
+          stringKey: STRINGS.ROBOTS.MODELS.MORB.DESC
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.MYLOG.DIVIDER
+          style: Body
+

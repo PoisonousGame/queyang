@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: hqbase_ice_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 794d9810ff8c7724b88d0c7c53f2bd22, type: 3}
+  buildFile: {fileID: 4900000, guid: 66ac04a17536d4b4bade509ff340736a, type: 3}
+  textures:
+  - {fileID: 2800000, guid: e83376a96bafd8245afa0c9df82ebdb3, type: 3}
+  homedirectory: Assets/anim/dlc2/skins/hqbase_ice

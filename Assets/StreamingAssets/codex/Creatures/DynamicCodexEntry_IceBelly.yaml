@@ -1,0 +1,22 @@
+id: "BellySpecies"
+title: STRINGS.CODEX.ICEBELLY.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.ICEBELLY.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.ICEBELLY.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.ICEBELLY.BODY.CONTAINER1
+          style: Body

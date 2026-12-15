@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: anim_interacts_sculpture_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 4071d96903c7d4147b44fcb88a7bc151, type: 3}
+  buildFile: {fileID: 4900000, guid: f25a5bb39d8d37c44b4cd27f6f2d14cb, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 026248bf5dc184a47af38d519adf5b93, type: 3}
+  homedirectory: Assets/anim/base/human/anim_interacts_sculpture

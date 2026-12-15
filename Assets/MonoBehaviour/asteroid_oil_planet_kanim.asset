@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: asteroid_oil_planet_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 5a094bc4ec8991d4ba8919f2f82e94e1, type: 3}
+  buildFile: {fileID: 4900000, guid: a4801222d44ff2049b91a66bdc254ab4, type: 3}
+  textures:
+  - {fileID: 2800000, guid: e3bc7f6cb618892498c5d82a574d3b5a, type: 3}
+  homedirectory: Assets/anim/expansion1/clustermap/asteroid_oil_planet

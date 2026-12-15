@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: clothingfactory_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: e3bf86c914114b04d98002299ad17a09, type: 3}
+  buildFile: {fileID: 4900000, guid: 86072c0f5d95e534cad3f695fbaa49a9, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c5a5be64529c72b4f98c122fb2a03e3a, type: 3}
+  homedirectory: Assets/anim/base/buildings/clothingfactory

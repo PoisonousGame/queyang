@@ -1,0 +1,26 @@
+id: "RubberGasket"
+title: STRINGS.ITEMS.INDUSTRIAL_PRODUCTS.RUBBER_GASKET.NAME
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------RUBBER 
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.INDUSTRIAL_PRODUCTS.RUBBER_GASKET.NAME
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.ITEMS.INDUSTRIAL_PRODUCTS.RUBBER_GASKET.DESC
+          style: Body
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: RubberGasket
+          preferredWidth: 128
+          preferredHeight: 128
+
+contentMadeAndUsed:
+  - tag: RubberGasket

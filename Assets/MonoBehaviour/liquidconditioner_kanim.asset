@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: liquidconditioner_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 52e2303886f9e49458331c6d9386659b, type: 3}
+  buildFile: {fileID: 4900000, guid: 4046da73ae3bb3b44b3def8eb3f52e7a, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 96b3173ae4cab7d46a3ecbe996152412, type: 3}
+  homedirectory: Assets/anim/base/buildings/liquidconditioner

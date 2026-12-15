@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: electrobank_large_destroyed_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: ab462f2f53c8a0a4b9a2fb3ebd438951, type: 3}
+  buildFile: {fileID: 4900000, guid: 0816288e351b754489de828d5bcc1800, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 4c68b08ea3761ad41927ed1359dc5635, type: 3}
+  homedirectory: Assets/anim/dlc3/objects/electrobank_large_destroyed

@@ -1,0 +1,20 @@
+id: "CrewSurvival"
+title: STRINGS.CODEX.EXOBASES.HEADER_3
+parentEntryID: "ExobasesDlc1"
+requiredDlcIds:
+  - "EXPANSION1_ID"
+
+layoutPriority: 2
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+    content:    
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASES.HEADER_3
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASES.PARAGRAPH_3
+          style: Body
+      - !CodexDividerLine
+          preferredWidth: -1

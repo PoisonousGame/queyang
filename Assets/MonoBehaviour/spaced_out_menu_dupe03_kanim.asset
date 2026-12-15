@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: spaced_out_menu_dupe03_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 5128295ed95905c479e150f21175ab06, type: 3}
+  buildFile: {fileID: 4900000, guid: 3c037576012ed0346990ed80632919ad, type: 3}
+  textures:
+  - {fileID: 2800000, guid: a8fe1698b2a0c7b418f18d4dcfa8a1aa, type: 3}
+  homedirectory: Assets/anim/base/human/spaced_out_menu_dupe03

@@ -1,0 +1,22 @@
+id: "ChameleonSpecies"
+title: STRINGS.CODEX.CHAMELEON.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CHAMELEON.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.CHAMELEON.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CHAMELEON.BODY.CONTAINER1
+          style: Body

@@ -1,0 +1,356 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59b63a162f1456944499a57b2d9cf188, type: 3}
+  m_Name: AudioMixerSnapshots
+  m_EditorClassIdentifier:
+  TechFilterOnMigrated:
+    Guid:
+      Data1: 862478728
+      Data2: 1179876418
+      Data3: 1218525095
+      Data4: -1924141068
+  TechFilterLogicOn:
+    Guid:
+      Data1: -1268877684
+      Data2: 1209248224
+      Data3: 1330822297
+      Data4: 1630363374
+  NightStartedMigrated:
+    Guid:
+      Data1: -1353661825
+      Data2: 1117793758
+      Data3: -1938677591
+      Data4: 1005016988
+  MenuOpenMigrated:
+    Guid:
+      Data1: -1586052802
+      Data2: 1116238359
+      Data3: -2089863550
+      Data4: -891477209
+  MenuOpenHalfEffect:
+    Guid:
+      Data1: 778773037
+      Data2: 1271016060
+      Data3: 153622695
+      Data4: 1818980259
+  SpeedPausedMigrated:
+    Guid:
+      Data1: 615899572
+      Data2: 1197958889
+      Data3: 208245637
+      Data4: 278841237
+  DuplicantCountAttenuatorMigrated:
+    Guid:
+      Data1: 643225792
+      Data2: 1238714013
+      Data3: -1386273654
+      Data4: 1419821618
+  NewBaseSetupSnapshot:
+    Guid:
+      Data1: 1617330365
+      Data2: 1285568329
+      Data3: -1874616953
+      Data4: -802363114
+  FrontEndSnapshot:
+    Guid:
+      Data1: 177266273
+      Data2: 1301872899
+      Data3: -175156816
+      Data4: 616168724
+  FrontEndWelcomeScreenSnapshot:
+    Guid:
+      Data1: 330892205
+      Data2: 1257501016
+      Data3: -1169405283
+      Data4: -206758680
+  FrontEndWorldGenerationSnapshot:
+    Guid:
+      Data1: -825217544
+      Data2: 1151957616
+      Data3: -1837743476
+      Data4: -893652089
+  IntroNIS:
+    Guid:
+      Data1: -100563707
+      Data2: 1270379906
+      Data3: 147366811
+      Data4: 1890141866
+  PulseSnapshot:
+    Guid:
+      Data1: 1320244705
+      Data2: 1096753361
+      Data3: -827017340
+      Data4: -1618753852
+  ESCPauseSnapshot:
+    Guid:
+      Data1: 1638053462
+      Data2: 1192602778
+      Data3: -1842564698
+      Data4: -2112980419
+  MENUNewDuplicantSnapshot:
+    Guid:
+      Data1: -1777461738
+      Data2: 1129292542
+      Data3: 2013158034
+      Data4: 888122753
+  UserVolumeSettingsSnapshot:
+    Guid:
+      Data1: 1463759136
+      Data2: 1136043817
+      Data3: 1786241699
+      Data4: 1232911105
+  DuplicantCountMovingSnapshot:
+    Guid:
+      Data1: 116569848
+      Data2: 1188907869
+      Data3: 1285636270
+      Data4: -659179042
+  DuplicantCountSleepingSnapshot:
+    Guid:
+      Data1: 171241392
+      Data2: 1215110530
+      Data3: -1221292612
+      Data4: -594015480
+  PortalLPDimmedSnapshot:
+    Guid:
+      Data1: 1980680746
+      Data2: 1191009292
+      Data3: 1075971736
+      Data4: 1472756202
+  DynamicMusicPlayingSnapshot:
+    Guid:
+      Data1: -839690979
+      Data2: 1282786195
+      Data3: 691820451
+      Data4: 1962562086
+  FabricatorSideScreenOpenSnapshot:
+    Guid:
+      Data1: 1673531923
+      Data2: 1162234126
+      Data3: 320428701
+      Data4: 351033623
+  SpaceVisibleSnapshot:
+    Guid:
+      Data1: 1881678900
+      Data2: 1169629636
+      Data3: -766147693
+      Data4: 492233759
+  MENUStarmapSnapshot:
+    Guid:
+      Data1: 1011506247
+      Data2: 1137990905
+      Data3: -911470693
+      Data4: 1422055421
+  MENUStarmapNotPausedSnapshot:
+    Guid:
+      Data1: -2055180603
+      Data2: 1338995485
+      Data3: 1123589283
+      Data4: -533495362
+  GameNotFocusedSnapshot:
+    Guid:
+      Data1: 1694264112
+      Data2: 1298850857
+      Data3: 383743373
+      Data4: -1954101201
+  FacilityVisibleSnapshot:
+    Guid:
+      Data1: 877927093
+      Data2: 1260760606
+      Data3: -592101750
+      Data4: 823625127
+  TutorialVideoPlayingSnapshot:
+    Guid:
+      Data1: -1913645938
+      Data2: 1247519140
+      Data3: -765929061
+      Data4: 1831285406
+  VictoryMessageSnapshot:
+    Guid:
+      Data1: 78726295
+      Data2: 1204468776
+      Data3: -1610454143
+      Data4: 824820447
+  VictoryNISGenericSnapshot:
+    Guid:
+      Data1: -267691452
+      Data2: 1107108969
+      Data3: -1036567419
+      Data4: -2053920184
+  VictoryNISRocketSnapshot:
+    Guid:
+      Data1: 467955634
+      Data2: 1188385311
+      Data3: 1521061258
+      Data4: -1785248383
+  VictoryCinematicSnapshot:
+    Guid:
+      Data1: -1434665385
+      Data2: 1301188812
+      Data3: -2062872957
+      Data4: -1871303303
+  VictoryFadeToBlackSnapshot:
+    Guid:
+      Data1: -64379281
+      Data2: 1257314344
+      Data3: -2021008457
+      Data4: 1469116531
+  MuteDynamicMusicSnapshot:
+    Guid:
+      Data1: 80638969
+      Data2: 1173519370
+      Data3: 1144853647
+      Data4: -196025395
+  ActiveBaseChangeSnapshot:
+    Guid:
+      Data1: 844422881
+      Data2: 1144083175
+      Data3: -1395213917
+      Data4: 2060919539
+  EventPopupSnapshot:
+    Guid:
+      Data1: 1862793944
+      Data2: 1073934807
+      Data3: -2087730004
+      Data4: -161014711
+  SmallRocketInteriorReverbSnapshot:
+    Guid:
+      Data1: 125938597
+      Data2: 1329159525
+      Data3: -1903748722
+      Data4: 429438440
+  MediumRocketInteriorReverbSnapshot:
+    Guid:
+      Data1: 501951042
+      Data2: 1077701801
+      Data3: 763317171
+      Data4: 1586572002
+  MainMenuVideoPlayingSnapshot:
+    Guid:
+      Data1: -704266025
+      Data2: 1138748949
+      Data3: 1820277121
+      Data4: 540450890
+  TechFilterRadiationOn:
+    Guid:
+      Data1: 883836822
+      Data2: 1224021517
+      Data3: -718810439
+      Data4: -918974516
+  FrontEndSupplyClosetSnapshot:
+    Guid:
+      Data1: -49164647
+      Data2: 1323706576
+      Data3: 1761204910
+      Data4: 1056914391
+  FrontEndItemDropScreenSnapshot:
+    Guid:
+      Data1: -446262403
+      Data2: 1242011648
+      Data3: -1833641805
+      Data4: -80323040
+  snapshots:
+  - Guid:
+      Data1: 862478728
+      Data2: 1179876418
+      Data3: 1218525095
+      Data4: -1924141068
+  - Guid:
+      Data1: -1353661825
+      Data2: 1117793758
+      Data3: -1938677591
+      Data4: 1005016988
+  - Guid:
+      Data1: -1586052802
+      Data2: 1116238359
+      Data3: -2089863550
+      Data4: -891477209
+  - Guid:
+      Data1: 615899572
+      Data2: 1197958889
+      Data3: 208245637
+      Data4: 278841237
+  - Guid:
+      Data1: 643225792
+      Data2: 1238714013
+      Data3: -1386273654
+      Data4: 1419821618
+  - Guid:
+      Data1: 1617330365
+      Data2: 1285568329
+      Data3: -1874616953
+      Data4: -802363114
+  - Guid:
+      Data1: 177266273
+      Data2: 1301872899
+      Data3: -175156816
+      Data4: 616168724
+  - Guid:
+      Data1: -100563707
+      Data2: 1270379906
+      Data3: 147366811
+      Data4: 1890141866
+  - Guid:
+      Data1: 1320244705
+      Data2: 1096753361
+      Data3: -827017340
+      Data4: -1618753852
+  - Guid:
+      Data1: 1638053462
+      Data2: 1192602778
+      Data3: -1842564698
+      Data4: -2112980419
+  - Guid:
+      Data1: -1777461738
+      Data2: 1129292542
+      Data3: 2013158034
+      Data4: 888122753
+  - Guid:
+      Data1: 116569848
+      Data2: 1188907869
+      Data3: 1285636270
+      Data4: -659179042
+  - Guid:
+      Data1: 171241392
+      Data2: 1215110530
+      Data3: -1221292612
+      Data4: -594015480
+  - Guid:
+      Data1: 330892205
+      Data2: 1257501016
+      Data3: -1169405283
+      Data4: -206758680
+  - Guid:
+      Data1: -825217544
+      Data2: 1151957616
+      Data3: -1837743476
+      Data4: -893652089
+  - Guid:
+      Data1: 1881678900
+      Data2: 1169629636
+      Data3: -766147693
+      Data4: 492233759
+  - Guid:
+      Data1: 1694264112
+      Data2: 1298850857
+      Data3: 383743373
+      Data4: -1954101201
+  - Guid:
+      Data1: 877927093
+      Data2: 1260760606
+      Data3: -592101750
+      Data4: 823625127
+  - Guid:
+      Data1: -49164647
+      Data2: 1323706576
+      Data3: 1761204910
+      Data4: 1056914391

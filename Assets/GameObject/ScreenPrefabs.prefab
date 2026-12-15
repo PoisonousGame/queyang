@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: ScreenPrefabs
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8046c8d5b9b9c915511af3dd7df151f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  ControlsScreen: {fileID: 114618682377417806, guid: e254d486665dabd4f871b4401c9410ec, type: 2}
+  HudScreen: {fileID: 114724804207875695, guid: fda372e66bf2cd042be6790a3eccc0bf, type: 2}
+  HoverTextScreen: {fileID: 114724804207875695, guid: 9838b9dc04b26654294126d579b0fde4, type: 2}
+  OverlayScreen: {fileID: 0}
+  TileScreen: {fileID: 114703437598541787, guid: c2fd3051321a2f849854c376ae6e715a, type: 2}
+  SpeedControlScreen: {fileID: 0}
+  ManagementMenu: {fileID: 0}
+  ToolTipScreen: {fileID: 114703437598541787, guid: f646909324e56124b89caddbd768af93, type: 2}
+  DebugPaintElementScreen: {fileID: 114354824845356902, guid: 955dd5f4ea79af24eb375b537b98185b, type: 2}
+  UserMenuScreen: {fileID: 114099118695303065, guid: 8a3eca25c3b66ca4d83eb5dbde90ba58, type: 2}
+  OwnerScreen: {fileID: 114884547391421755, guid: c30a460098622e9458e349f67e199e65, type: 2}
+  ButtonGrid: {fileID: 114724804207875695, guid: 50853d306b02ad042a677d1029a2907f, type: 2}
+  NameDisplayScreen: {fileID: 0}
+  ConfirmDialogScreen: {fileID: 114025901758691103, guid: bd88534ac2d6ae149a7f13d78d004e9d, type: 2}
+  CustomizableDialogScreen: {fileID: 114709867586078768, guid: 595e62f5ffd8be540a34696fcd649773, type: 2}
+  SpriteListDialogScreen: {fileID: 114372920208702427, guid: 2f5cac2c63b62cc489e337612c889b44, type: 2}
+  InfoDialogScreen: {fileID: 114336590748365959, guid: 702cf3ae4f888844080fd64e2e391153, type: 2}
+  StoryMessageScreen: {fileID: 114709867586078768, guid: d38a8ed5266e24e4bb2c542cfe803812, type: 2}
+  SubSpeciesInfoScreen: {fileID: 114472185465350827, guid: b6cd4b22dead7d14dade627b84995c91, type: 2}
+  eventInfoScreen: {fileID: 114694121525821480, guid: 809a6aaa8d447ea408355e747091941f, type: 2}
+  FileNameDialog: {fileID: 114705390221481576, guid: 8d79dfb80ace91e4ebafb02b74a67c7b, type: 2}
+  TagFilterScreen: {fileID: 114587765826080250, guid: 80c20966a807a0b44afda3f178da05ba, type: 2}
+  ResearchScreen: {fileID: 0}
+  MessageDialogFrame: {fileID: 114705390221481576, guid: 3bbb8ad03ec74384a952ad20174643aa, type: 2}
+  ResourceCategoryScreen: {fileID: 114694121525821480, guid: df7446980999074478d8a4269e6dfb38, type: 2}
+  ColonyDiagnosticScreen: {fileID: 114320256170494724, guid: bade621f8e267144387ca432534df5d6, type: 2}
+  languageOptionsScreen: {fileID: 114875609422105747, guid: 2b63aa1044483ad449a3f470409b5ade, type: 2}
+  largeImpactorSequenceReticlePrefab: {fileID: 114336590748365959, guid: 3e096969be613de4a8a4293b08ccdf43, type: 2}
+  modsMenu: {fileID: 114875609422105747, guid: a471abbf37d92f44eaf54697cfcf7198, type: 2}
+  RailModUploadMenu: {fileID: 114043919389829319, guid: 027eb28f15be59b4a8a8592cd1dc7d54, type: 2}
+  GameOverScreen: {fileID: 1709254077376921, guid: 7eb045bbb7d0c66499903520eacd2f3e, type: 2}
+  VictoryScreen: {fileID: 1709254077376921, guid: 676bd6b4032553442aad40c762898b3f, type: 2}
+  StatusItemIndicatorScreen: {fileID: 1709254077376921, guid: 05bf3877d0779b54db89a546ac500bcd, type: 2}
+  CollapsableContentPanel: {fileID: 1709254077376921, guid: 8c9a8e808c99c864c8c8ccbdeb6cccac, type: 2}
+  DescriptionLabel: {fileID: 1709254077376921, guid: a75c341cbf839da4d8b1da96c47826ab, type: 2}
+  loadingOverlay: {fileID: 114099118695303065, guid: 315606aa228ad89488af70823ac4801c, type: 2}
+  LoadScreen: {fileID: 114167524263268962, guid: d7991f0fecc1af44898da7678e229bb5, type: 2}
+  InspectSaveScreen: {fileID: 114002669891404536, guid: ff8880999ed35504587684b118f56007, type: 2}
+  OptionsScreen: {fileID: 114372920208702427, guid: f97a58029b0856d489f4893aa39d847d, type: 2}
+  WorldGenScreen: {fileID: 114880619614767448, guid: db005bca492d2e74f9b641d5e4e8da28, type: 2}
+  ModeSelectScreen: {fileID: 114634108722742392, guid: c350f706e9f25574ea320941d3045765, type: 2}
+  ColonyDestinationSelectScreen: {fileID: 0}
+  RetiredColonyInfoScreen: {fileID: 114932862749439555, guid: f539edfd6bd6b3046932839d84c36733, type: 2}
+  VideoScreen: {fileID: 114161607090078389, guid: d004da5d72943cf4a8b976ea92d0281e, type: 2}
+  ComicViewer: {fileID: 114256069497284392, guid: 3fe13f17ff7128342bdeda041948b991, type: 2}
+  OldVersionWarningScreen: {fileID: 1709254077376921, guid: 0ac2d75651eed0c45871f61ac50ed980, type: 2}
+  DLCBetaWarningScreen: {fileID: 1709254077376921, guid: 800deed3fb31f284dbf60e7c3c13849a, type: 2}
+  KleiItemDropScreen: {fileID: 1709254077376921, guid: c3995588f1c47534caa1d73c12176089, type: 2}
+  LockerMenuScreen: {fileID: 1709254077376921, guid: f102f65c9b0de83499bae78329b25a3b, type: 2}
+  LockerNavigator: {fileID: 1709254077376921, guid: 2402131d5b6841e42830942507f25479, type: 2}
+  MainMenuForVanilla: {fileID: 1709254077376921, guid: 3dc41d96782883f4cb1a960ab97ca88d, type: 2}
+  MainMenuForSpacedOut: {fileID: 1709254077376921, guid: 3f8eda9b3291af747885917969986f5a, type: 2}
+  MainMenuIntroShort: {fileID: 1709254077376921, guid: cd58429b28ce6824dab8e36f2b2e571c, type: 2}
+  MainMenuHealthyGameMessage: {fileID: 1709254077376921, guid: cd5731bfbceed5d4ba07fdce4e534c18, type: 2}

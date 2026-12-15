@@ -1,0 +1,18 @@
+id: "DieselMoo"
+title: STRINGS.CODEX.DIESELMOO.TITLE
+parentEntryID: "MooSpecies"
+layoutPriority: 2
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    showBeforeGeneratedContent: true
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DIESELMOO.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.DIESELMOO.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1

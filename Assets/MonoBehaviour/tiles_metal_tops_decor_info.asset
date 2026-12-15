@@ -1,0 +1,174 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 930c77f155340a9d026ca875c2588c43, type: 3}
+  m_Name: tiles_metal_tops_decor_info
+  m_EditorClassIdentifier:
+  atlas: {fileID: 11400000, guid: 3f0413d6cb63dc441bbd86db6fa4c920, type: 2}
+  atlasSpec: {fileID: 11400000, guid: 3fea26b03a1dff2459c5a5b7ca19f057, type: 2}
+  sortOrder: 0
+  decor:
+  - name: tops_left_corner
+    requiredConnections: 8
+    forbiddenConnections: 112
+    probabilityCutoff: 0
+    variants:
+    - name: 00001000_01110000.png
+      offset: {x: -0.245, y: 0.95, z: 0}
+    sortOrder: -1
+  - name: tops_left_corner
+    requiredConnections: 152
+    forbiddenConnections: 96
+    probabilityCutoff: 0
+    variants:
+    - name: 00001000_01110000.png
+      offset: {x: -0.245, y: 0.95, z: 0}
+    sortOrder: -1
+  - name: tops_right_corner
+    requiredConnections: 16
+    forbiddenConnections: 200
+    probabilityCutoff: 0
+    variants:
+    - name: 00010000_01101000.png
+      offset: {x: 0, y: 0.95, z: 0}
+    sortOrder: -1
+  - name: tops_right_corner
+    requiredConnections: 56
+    forbiddenConnections: 192
+    probabilityCutoff: 0
+    variants:
+    - name: 00010000_01101000.png
+      offset: {x: 0, y: 0.95, z: 0}
+    sortOrder: -1
+  - name: tops_center
+    requiredConnections: 24
+    forbiddenConnections: 224
+    probabilityCutoff: 0
+    variants:
+    - name: 00011000_11100000.png
+      offset: {x: 0, y: 0.95, z: 0}
+    sortOrder: -1
+  - name: top_single
+    requiredConnections: 144
+    forbiddenConnections: 72
+    probabilityCutoff: 0
+    variants:
+    - name: 00000000_01011010.png
+      offset: {x: -0.25, y: 1, z: 0}
+    sortOrder: -1
+  - name: top_single
+    requiredConnections: 40
+    forbiddenConnections: 80
+    probabilityCutoff: 0
+    variants:
+    - name: 00000000_01011010.png
+      offset: {x: -0.25, y: 1, z: 0}
+    sortOrder: -1
+  - name: top_single
+    requiredConnections: 0
+    forbiddenConnections: 88
+    probabilityCutoff: 0
+    variants:
+    - name: 00000000_01011010.png
+      offset: {x: -0.23, y: 1, z: 0}
+    sortOrder: -1
+  - name: tops
+    requiredConnections: 24
+    forbiddenConnections: 224
+    probabilityCutoff: 0.725
+    variants:
+    - name: top_0.png
+      offset: {x: 0.6, y: 0.6, z: 0}
+    - name: top_1.png
+      offset: {x: 0.15, y: 0.8, z: 0}
+    - name: top_2.png
+      offset: {x: -0.04, y: 0.65, z: 0}
+    - name: top_3.png
+      offset: {x: -0.34, y: 0.8, z: 0}
+    sortOrder: 0
+  - name: bottoms
+    requiredConnections: 24
+    forbiddenConnections: 14
+    probabilityCutoff: 0.7
+    variants:
+    - name: bottom_0.png
+      offset: {x: 0.62, y: -0.1, z: 0}
+    - name: bottom_1.png
+      offset: {x: 0.19, y: -0.1, z: 0}
+    - name: bottom_2.png
+      offset: {x: 0.31, y: -0.1, z: 0}
+    - name: bottom_3.png
+      offset: {x: 0.56, y: -0.09, z: 0}
+    sortOrder: 0
+  - name: outside_bl_corner
+    requiredConnections: 0
+    forbiddenConnections: 22
+    probabilityCutoff: 0.5
+    variants:
+    - name: bottom_outside_corner_left_0.png
+      offset: {x: -0.11, y: -0.15, z: 0}
+    sortOrder: 0
+  - name: outside_br_corner
+    requiredConnections: 0
+    forbiddenConnections: 11
+    probabilityCutoff: 0.5
+    variants:
+    - name: bottom_outside_corner_right_0.png
+      offset: {x: 0.79, y: -0.15, z: 0}
+    sortOrder: 0
+  - name: outside_tl_corner
+    requiredConnections: 0
+    forbiddenConnections: 208
+    probabilityCutoff: 0.5
+    variants:
+    - name: top_outside_corner_left_0.png
+      offset: {x: -0.12, y: 0.66, z: 0}
+    sortOrder: 0
+  - name: outside_tr_corner
+    requiredConnections: 0
+    forbiddenConnections: 104
+    probabilityCutoff: 0.5
+    variants:
+    - name: top_outside_corner_right_0.png
+      offset: {x: 0.85, y: 0.64, z: 0}
+    sortOrder: 0
+  - name: inside_bl_corner
+    requiredConnections: 72
+    forbiddenConnections: 32
+    probabilityCutoff: 0
+    variants:
+    - name: bottom_inside_left_0.png
+      offset: {x: 0.81, y: 0.78, z: 0}
+    sortOrder: 0
+  - name: inside_br_corner
+    requiredConnections: 80
+    forbiddenConnections: 128
+    probabilityCutoff: 0
+    variants:
+    - name: bottom_inside_right_0.png
+      offset: {x: -0.26, y: 0.79, z: 0}
+    sortOrder: 0
+  - name: inside_tl_corner
+    requiredConnections: 10
+    forbiddenConnections: 1
+    probabilityCutoff: 0
+    variants:
+    - name: top_inside_left_0.png
+      offset: {x: 0.82, y: -0.15, z: 0}
+    sortOrder: 0
+  - name: inside_tr_corner
+    requiredConnections: 18
+    forbiddenConnections: 4
+    probabilityCutoff: 0
+    variants:
+    - name: top_inside_right_0.png
+      offset: {x: -0.19, y: -0.12, z: 0}
+    sortOrder: 0

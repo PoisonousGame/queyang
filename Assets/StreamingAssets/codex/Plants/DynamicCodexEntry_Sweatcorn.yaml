@@ -1,0 +1,27 @@
+id: "GardenFoodPlant"
+title: STRINGS.CODEX.GARDENFOODPLANT.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.GARDENFOODPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.GARDENFOODPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.GARDENFOODPLANT.BODY.CONTAINER1
+          style: Body

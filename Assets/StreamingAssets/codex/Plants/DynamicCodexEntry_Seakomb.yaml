@@ -1,0 +1,29 @@
+id: "KelpPlant"
+title: STRINGS.CODEX.KELPPLANT.TITLE
+
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.KELPPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.KELPPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.KELPPLANT.BODY.CONTAINER1
+          style: Body
+          

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: impact_algae_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 5c43fe2e07f5d2f48bb235da5c55e4cf, type: 3}
+  buildFile: {fileID: 4900000, guid: ddb8ec2c73fe25d448522a696d206d03, type: 3}
+  textures:
+  - {fileID: 2800000, guid: be360c754dbecca409ef5e30d8b4c87f, type: 3}
+  homedirectory: Assets/anim/base/FX/impact_algae

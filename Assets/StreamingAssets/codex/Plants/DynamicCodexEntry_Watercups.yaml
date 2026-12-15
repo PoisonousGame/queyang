@@ -1,0 +1,27 @@
+id: "Watercups"
+title: STRINGS.CODEX.WATERCUPS.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.WATERCUPS.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.WATERCUPS.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.WATERCUPS.BODY.CONTAINER1
+          style: Body

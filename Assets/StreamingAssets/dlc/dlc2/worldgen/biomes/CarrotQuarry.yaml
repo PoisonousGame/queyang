@@ -1,0 +1,55 @@
+
+TerrainBiomeLookupTable:
+  # keys to remove from in-memory structure when this file is loaded
+  remove: [] 
+  # elements to add from in-memory structure when this file is loaded
+  add:
+    Basic:
+    - content: IgneousRock
+      bandSize: 0.05    
+    - content: IronOre
+      bandSize: 0.10    
+    - content: Ice
+      bandSize: 0.1
+    - content: IronOre
+      bandSize: 0.10
+    - content: Ice
+      bandSize: 0.1    
+    - content: Oxygen
+      bandSize: 0.75
+      overrides:
+        massOverride: 0.5
+    EthanolPools:
+    - content: IgneousRock
+      bandSize: 0.05    
+    - content: IronOre
+      bandSize: 0.10    
+    - content: Ice
+      bandSize: 0.1
+    - content: Sucrose
+      bandSize: 0.10
+    - content: Ice
+      bandSize: 0.1
+    - content: Sucrose
+      bandSize: 0.10    
+    - content: Oxygen
+      bandSize: 0.30
+      overrides:
+        massOverride: 0.5
+    - content: Ethanol
+      bandSize: 0.50
+    Slush:
+    - content: IgneousRock
+      bandSize: 0.05    
+    - content: IronOre
+      bandSize: 0.10    
+    - content: Ice
+      bandSize: 0.1
+    - content: IronOre
+      bandSize: 0.10
+    - content: Ice
+      bandSize: 0.1    
+    - content: CarbonDioxide
+      bandSize: 0.75
+      overrides:
+        massOverride: 0.5

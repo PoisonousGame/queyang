@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: vial_radiation_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 3e90dddebe8a0d646a4bf3f27e53da09, type: 3}
+  buildFile: {fileID: 4900000, guid: f5fd76f66ee90b941829189a2b0f76cc, type: 3}
+  textures:
+  - {fileID: 2800000, guid: ba5c1e8b9c099ce44984c28ad069083e, type: 3}
+  homedirectory: Assets/anim/expansion1/objects/vial_radiation

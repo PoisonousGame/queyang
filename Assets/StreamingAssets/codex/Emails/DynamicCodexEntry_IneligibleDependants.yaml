@@ -1,0 +1,34 @@
+id: "Ulti"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC3_ULTI.TITLE
+requiredDlcIds:
+  - "DLC3_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_ulti
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_ULTI.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_ULTI.SUBTITLE
+          style: Subtitle
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_ulti
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_ULTI.BODY.EMAILHEADER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_ulti
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_ULTI.BODY.CONTAINER1
+          style: Body
+
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_ULTI.BODY.SIGNATURE
+          style: Body

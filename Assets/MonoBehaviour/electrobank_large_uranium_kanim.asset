@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: electrobank_large_uranium_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: f074d45ad69072243871ec03505e6bb7, type: 3}
+  buildFile: {fileID: 4900000, guid: 0f0e80398dc0509429c122211396a8c1, type: 3}
+  textures:
+  - {fileID: 2800000, guid: dadb6383f2a78a24088d9f08ccb80f8a, type: 3}
+  homedirectory: Assets/anim/dlc3/objects/electrobank_large_uranium

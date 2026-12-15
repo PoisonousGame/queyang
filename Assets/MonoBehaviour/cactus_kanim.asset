@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: cactus_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: a46d83368c0ee4f4a83f607e6d8d9eff, type: 3}
+  buildFile: {fileID: 4900000, guid: 17f941fce4a0dc746bd16377112e9cd9, type: 3}
+  textures:
+  - {fileID: 2800000, guid: fb5d233c9beeb2f4b9f990bd6bbd79a0, type: 3}
+  homedirectory: Assets/anim/expansion1/plants/cactus

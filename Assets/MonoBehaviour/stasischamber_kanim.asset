@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: stasischamber_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: cf877ac6a4b0af54b83d3e2a2c2c5a04, type: 3}
+  buildFile: {fileID: 4900000, guid: 91f146f592d696e489b656ad48e0c5e4, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 0834ec96ca059ed4f9b6b270a048ae2f, type: 3}
+  homedirectory: Assets/anim/base/buildings/stasischamber

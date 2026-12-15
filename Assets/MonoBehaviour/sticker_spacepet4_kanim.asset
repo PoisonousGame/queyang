@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: sticker_spacepet4_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 6338ca30a85159f448347f74bf038993, type: 3}
+  buildFile: {fileID: 4900000, guid: 287a1895ba340d448baa4d9e454f6e0f, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 9b7cb3778eb3ac545a69c0d4b51380dd, type: 3}
+  homedirectory: Assets/anim/base/objects/sticker_spacepet4

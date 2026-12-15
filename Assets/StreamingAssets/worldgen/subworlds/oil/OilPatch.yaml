@@ -1,0 +1,27 @@
+biomeNoise: noise/OilPockets
+temperatureRange: Hot
+pdWeight: .8
+minChildCount: 5
+density:
+  min: 35
+  max: 45
+avoidRadius: 50.0
+sampleBehaviour: PoissonDisk
+biomes:
+  - name: biomes/Oil/OilPatch
+    weight: 1
+    tags:
+      # - OilEater
+      - OilFloater
+      - CactusPlant
+      - CactusPlantSeed
+      - EvilFlower
+      - EvilFlowerSeed
+    #overrides:
+    #  massMultiplier: 50
+features:
+  - type: features/oilpockets/OilWell
+  - type: features/oilpockets/DiamondClumpSmall
+tags:
+  - IgnoreCaveOverride
+zoneType: OilField

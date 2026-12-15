@@ -1,0 +1,62 @@
+id: "CritterDrinkable"
+title: STRINGS.MISC.TAGS.CRITTERDRINKABLE
+category: "ELEMENTTYPES"
+parentId: "ELEMENTTYPES"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.CRITTERDRINKABLE
+          style: Title
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          spriteName: ui_drinkable
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: 
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.CRITTERDRINKABLE_DESC
+          style: Body
+      - !CodexElementCategoryList
+          categoryTag: CritterDrinkable
+
+      #- ImageExample:
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+#-----------------------------
+#  - contentLayout: Vertical
+#    lockID:
+#
+#    content:
+#      - BodyExample:
+#        type: Text
+#        properties:
+#          stringKey: STRINGS.CODEX.MEALWOOD.BODY.CONTAINER2
+#          style: "body"
+#
+#-----------------------------
+#  - contentLayout: Vertical
+#    lockID:
+#
+#    content:
+#      - BodyExample:
+#        type: Text
+#        properties:
+#          stringKey: STRINGS.CODEX.MEALWOOD.BODY.CONTAINER3
+#          style: "body"
+#
+
+contentMadeAndUsed:
+  - tag: PlastifiableLiquid

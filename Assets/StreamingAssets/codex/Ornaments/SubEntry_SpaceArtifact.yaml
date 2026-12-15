@@ -1,0 +1,23 @@
+id: "SpaceArtifact"
+title: STRINGS.CODEX.SPACEARTIFACT.TITLE
+parentEntryID: "OrnamentType"
+layoutPriority: 3
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SPACEARTIFACT.TITLE
+          style: Title
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SPACEARTIFACT.BODY.CONTAINER1
+          style: Body

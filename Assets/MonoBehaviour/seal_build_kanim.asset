@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: seal_build_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 9ad6929038d3ba6419b1988f56b6e02e, type: 3}
+  buildFile: {fileID: 4900000, guid: b0cdff581b8c224428f0ce6e8e75017e, type: 3}
+  textures:
+  - {fileID: 2800000, guid: dd029077a3c0474429a2110a223f2fb4, type: 3}
+  homedirectory: Assets/anim/dlc2/seal/seal_build

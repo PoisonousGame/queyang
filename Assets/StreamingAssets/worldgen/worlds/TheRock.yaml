@@ -1,0 +1,100 @@
+name: STRINGS.WORLDS.THE_ROCK.NAME # unused
+description: STRINGS.WORLDS.THE_ROCK.DESCRIPTION
+skip: true
+asteroidIcon: Asteroid_sandstone
+disableWorldTraits: true
+
+defaultsOverrides:
+  data:
+    DrawWorldBorder: false
+
+worldTraitScale: 1 # Adjust with worldSize. Traits are tuned to base game world sizes.
+worldsize:
+  X: 384
+  Y: 384
+  
+subworldFiles:
+  - name: subworlds/sandstone/SandstoneStart
+  - name: subworlds/frozen/Frozen
+    minCount: 3
+  - name: subworlds/space/TheVoid
+  - name: subworlds/space/Surface
+  - name: subworlds/magma/Bottom
+  - name: subworlds/space/TheVoid
+    overrideName: Default
+
+startSubworldName: subworlds/sandstone/SandstoneStart
+startingBaseTemplate: bases/sandstoneBase
+
+seasons:
+  - MeteorShowers
+
+worldTraitRules:
+  - min: 2
+    max: 4
+
+unknownCellsAllowedSubworlds: 
+  - tagcommand: Default # By default add in all the Human warm and hot areas
+    command: UnionWith
+    subworldNames:
+      - subworlds/frozen/Frozen
+      - subworlds/space/Surface
+      - subworlds/magma/Bottom
+  - tagcommand: DistanceFromTag
+    tag: AtStart
+    minDistance: 0
+    maxDistance: 2
+    command: UnionWith
+    subworldNames:
+      - subworlds/frozen/Frozen
+      - subworlds/space/Surface
+      - subworlds/magma/Bottom
+  - tagcommand: DistanceFromTag
+    tag: AtStart
+    minDistance: 3
+    maxDistance: 3
+    command: Replace
+    subworldNames:
+      - subworlds/space/Surface
+  - tagcommand: DistanceFromTag
+    tag: AtStart
+    minDistance: 4
+    maxDistance: 999
+    command: Replace
+    subworldNames:
+      - subworlds/space/TheVoid
+
+worldTemplateRules:
+  # Frozen
+  - names:
+      - poi/frozen/heatsink_a
+      - poi/frozen/heatsink_b
+      - poi/frozen/heatsink_c
+      - poi/frozen/heatsink_d
+    listRule: TrySome
+    someCount: 3
+    priority: 100 
+    allowedCellsFilter:
+      - command: Replace
+        zoneTypes: [FrozenWastes]
+  # Gravitas
+  - names:
+    - poi/poi_gravitas
+    listRule: GuaranteeOne
+    priority: 500
+    allowExtremeTemperatureOverlap: true # ignore temperature differences on the surface
+    allowedCellsFilter:
+      - command: Replace
+        subworldNames:
+          - subworlds/space/Surface
+  # Generic Geysers
+  - names:
+    - geysers/generic
+    listRule: TryOne
+    times: 12
+    ruleId: GenericGeysers
+    allowDuplicates: true
+    allowedCellsFilter:
+      - command: Replace
+        tagcommand: NotAtTag
+        tag: NoGlobalFeatureSpawning

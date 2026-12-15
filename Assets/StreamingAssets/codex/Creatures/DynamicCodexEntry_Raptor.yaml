@@ -1,0 +1,22 @@
+id: "RaptorSpecies"
+title: STRINGS.CODEX.RAPTOR.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.RAPTOR.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.RAPTOR.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.RAPTOR.BODY.CONTAINER1
+          style: Body

@@ -1,0 +1,32 @@
+id: "Parking"
+title: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.PARKING.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: story_trait_critter_manipulator_parking
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.PARKING.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.PARKING.SUBTITLE
+          style: Subtitle
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: story_trait_critter_manipulator_parking
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.PARKING.BODY.EMAILHEADER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: story_trait_critter_manipulator_parking
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.PARKING.BODY.CONTAINER1
+          style: Body
+
+      - !CodexText
+          stringKey: STRINGS.CODEX.STORY_TRAITS.CRITTER_MANIPULATOR.PARKING.BODY.SIGNATURE1
+          style: Body

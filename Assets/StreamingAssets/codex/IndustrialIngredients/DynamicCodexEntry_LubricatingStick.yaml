@@ -1,0 +1,36 @@
+id: "LubricationStick"
+title: STRINGS.ITEMS.LUBRICATIONSTICK.NAME
+requiredDlcIds:
+  - "DLC3_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.LUBRICATIONSTICK.NAME
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.ITEMS.LUBRICATIONSTICK.SUBHEADER
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: LUBRICATIONSTICK
+          preferredWidth: 128
+          preferredHeight: 128
+ #-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.LUBRICATIONSTICK.DESC
+          style: Body
+      - !CodexElementCategoryList
+          categoryTag: LUBRICATIONSTICK
+
+
+contentMadeAndUsed:
+   - tag: LubricationStick, LubricatingOil

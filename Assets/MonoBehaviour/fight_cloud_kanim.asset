@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: fight_cloud_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 78598357ef2ee7642a58ca79802184c7, type: 3}
+  buildFile: {fileID: 4900000, guid: 4ed446d15c370ea4d8ccf7bccb442f73, type: 3}
+  textures:
+  - {fileID: 2800000, guid: b7a20095fcd542a4aad95943a3ea57a6, type: 3}
+  homedirectory: Assets/anim/base/FX/fight_cloud

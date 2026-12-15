@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: dream_tear_swirly_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: d1f663b49eb3d7d4992e7db79e46b10b, type: 3}
+  buildFile: {fileID: 4900000, guid: 919f2ce88dd05bf418f3668c2396fb06, type: 3}
+  textures:
+  - {fileID: 2800000, guid: e189f755de5ee8b4fb719173a0aa3e75, type: 3}
+  homedirectory: Assets/anim/base/FX/dream_tear_swirly

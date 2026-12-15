@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: dehydrated_food_curry_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 56bd54c0fd8a6a540acebb9aa79d29d6, type: 3}
+  buildFile: {fileID: 4900000, guid: 03e16d220dc1bef468dd67dae0ac56c6, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 3ba24ad28f53f744db799f580a4f531c, type: 3}
+  homedirectory: Assets/anim/base/food/dehydrated_food_curry

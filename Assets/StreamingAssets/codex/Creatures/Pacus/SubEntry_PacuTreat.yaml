@@ -1,0 +1,28 @@
+id: "PacuTreat"
+title: STRINGS.CODEX.FISHFOOD.TITLE
+parentEntryID: "PacuSpecies"
+layoutPriority: 4
+contentContainers:
+  #----- Pacu Treat (Fish Food) prose -----
+  - showBeforeGeneratedContent: true
+    contentLayout: Vertical
+    requiredDlcIds:
+      - "DLC5_ID"
+    content:
+      - !CodexText
+        stringKey: STRINGS.CODEX.FISHFOOD.TITLE
+        style: Title
+      - !CodexText
+        stringKey: STRINGS.CODEX.FISHFOOD.SUBTITLE
+        style: Subtitle
+      - !CodexDividerLine
+        preferredWidth: -1
+      - !CodexText
+        stringKey: STRINGS.CODEX.FISHFOOD.BODY.CONTAINER2
+        style: Body
+      - !CodexImage
+        batchedAnimPrefabSourceID: FISHFOOD
+        preferredWidth: 128
+        preferredHeight: 128
+contentMadeAndUsed:
+  - tag: FishFood

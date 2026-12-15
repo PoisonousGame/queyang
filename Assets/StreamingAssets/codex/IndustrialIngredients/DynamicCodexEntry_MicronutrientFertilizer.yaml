@@ -1,0 +1,39 @@
+id: "FarmStationTools"
+title: STRINGS.CODEX.FARM_STATION_TOOLS.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FARM_STATION_TOOLS.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.FARM_STATION_TOOLS.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: FarmStationTools
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FARM_STATION_TOOLS.BODY.CONTAINER1
+          style: Body
+
+      #- ImageExample:
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+
+contentMadeAndUsed:
+  - tag: FarmStationTools

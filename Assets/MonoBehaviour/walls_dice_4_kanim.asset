@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_dice_4_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: f217ad8d77f691344b20a441e58bea0f, type: 3}
+  buildFile: {fileID: 4900000, guid: 1a08fdf7b63eab847ab9f64083a41bc7, type: 3}
+  textures:
+  - {fileID: 2800000, guid: ca90b3e9a7bcb6344bfe1b5191eafe24, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_dice_4

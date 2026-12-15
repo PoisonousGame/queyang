@@ -1,0 +1,38 @@
+id: "Seepage"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC4_SEEPAGE.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_seepage
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_SEEPAGE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_SEEPAGE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_seepage
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_SEEPAGE.BODY.CONTAINER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_seepage
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_SEEPAGE.BODY.CONTAINER2
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_seepage
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_SEEPAGE.BODY.CONTAINER3
+          style: Body

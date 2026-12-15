@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: shower_cluster_demolior_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 7683717fef98cc64fa067d6d8ce65e02, type: 3}
+  buildFile: {fileID: 4900000, guid: 0e8b84bb34d4520449c25d657f0ff683, type: 3}
+  textures:
+  - {fileID: 2800000, guid: adcfee491b6cf8f4caa57c6a79a7dac7, type: 3}
+  homedirectory: Assets/anim/dlc4/clustermap/shower_cluster_demolior

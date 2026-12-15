@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: fridge_red_rose_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 856e8615dde02444abc3878a2de7dd8d, type: 3}
+  buildFile: {fileID: 4900000, guid: 5d66b02262ccf8d49be219c161c5545c, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 4dde45aac14af7648a310913f089d106, type: 3}
+  homedirectory: Assets/anim/base/skins/fridge_red_rose

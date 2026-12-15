@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GasTest
+  m_Shader: {fileID: 4800000, guid: 2d4321e1874e8e24481c559dad27bd50, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _KLEI_GAS
+  - _NORMALMAP
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3500
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _BadGasTex:
+        m_Texture: {fileID: 2800000, guid: 582cddfe024a1e14fb50fb2fb909ba71, type: 3}
+        m_Scale: {x: 2, y: 2}
+        m_Offset: {x: 0, y: 0}
+      _GasDetailTex:
+        m_Texture: {fileID: 2800000, guid: 18818e2be4a9dbd4387dfaa1547fa5f9, type: 3}
+        m_Scale: {x: 2, y: 2}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _Alpha: 0.5
+      _AssetType: 4
+      _SpaceAlphaScale: 2
+    m_Colors:
+      _BGUVScaleOffset: {r: 17, g: 17, b: 0, a: 0}
+      _FGUVScaleOffset: {r: 25, g: 25, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

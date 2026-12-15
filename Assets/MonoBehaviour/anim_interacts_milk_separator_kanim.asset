@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: anim_interacts_milk_separator_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 1dde9876b493a2d47ad53a6c1e143107, type: 3}
+  buildFile: {fileID: 4900000, guid: 4a5d42c96cb198142b167db9f3cf1b51, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 1805fac37cf606c4fb334cd06ff43be9, type: 3}
+  homedirectory: Assets/anim/base/human/anim_interacts_milk_separator

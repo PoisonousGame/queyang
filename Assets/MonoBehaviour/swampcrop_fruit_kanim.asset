@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: swampcrop_fruit_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: b27ee7b9589f89c4f831c2cf0c5ad948, type: 3}
+  buildFile: {fileID: 4900000, guid: 03e5f77b038e2904c9bde15865301fd1, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 7317d5d3466042a47961b393f7e1c0c0, type: 3}
+  homedirectory: Assets/anim/expansion1/food/swampcrop_fruit

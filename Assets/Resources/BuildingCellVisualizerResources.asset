@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 753a30424ea6a4babcfeb78873a96453, type: 3}
+  m_Name: BuildingCellVisualizerResources
+  m_EditorClassIdentifier:
+  electricityInputColor: {r: 1, g: 1, b: 1, a: 1}
+  electricityOutputColor: {r: 0.4117647, g: 0.8392157, b: 0.5019608, a: 1}
+  electricityInputIcon: {fileID: 21300000, guid: 06b1906cb415a0a4cbeb29f25e886be2, type: 2}
+  electricityOutputIcon: {fileID: 21300000, guid: 06b1906cb415a0a4cbeb29f25e886be2, type: 2}
+  electricityConnectedIcon: {fileID: 21300000, guid: 6aa5b35713dc42c4fbbb84830b2f4696, type: 2}
+  electricityBridgeIcon: {fileID: 21300000, guid: 06b1906cb415a0a4cbeb29f25e886be2, type: 2}
+  electricityBridgeConnectedIcon: {fileID: 21300000, guid: 6aa5b35713dc42c4fbbb84830b2f4696, type: 2}
+  electricityArrowIcon: {fileID: 21300000, guid: 1247bbd428e9dcd4384ba276f1aa579c, type: 2}
+  switchIcon: {fileID: 21300000, guid: c4c449cf87a730a4dadfea01d090b825, type: 2}
+  switchColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  switchOffColor:
+    serializedVersion: 2
+    rgba: 4282532583
+  gasInputIcon: {fileID: 21300000, guid: e9a807107a9edd8498bc83b2c30eab9c, type: 2}
+  gasOutputIcon: {fileID: 21300000, guid: a28af621feb5dc3488584b27bae8133c, type: 2}
+  gasIOColours:
+    input:
+      connected:
+        serializedVersion: 2
+        rgba: 4294967295
+      disconnected:
+        serializedVersion: 2
+        rgba: 4294967295
+    output:
+      connected:
+        serializedVersion: 2
+        rgba: 4286894955
+      disconnected:
+        serializedVersion: 2
+        rgba: 4286894955
+  liquidInputIcon: {fileID: 21300000, guid: e9a807107a9edd8498bc83b2c30eab9c, type: 2}
+  liquidOutputIcon: {fileID: 21300000, guid: a28af621feb5dc3488584b27bae8133c, type: 2}
+  liquidIOColours:
+    input:
+      connected:
+        serializedVersion: 2
+        rgba: 4294967295
+      disconnected:
+        serializedVersion: 2
+        rgba: 4294967295
+    output:
+      connected:
+        serializedVersion: 2
+        rgba: 4286894955
+      disconnected:
+        serializedVersion: 2
+        rgba: 4286894955
+  highEnergyParticleInputIcon: {fileID: 21300000, guid: 577a522ccac2a3244804b01539a90d2a, type: 2}
+  highEnergyParticleOutputIcons:
+  - {fileID: 21300000, guid: aa998f16433afb64d8ad4a04974c9bd5, type: 2}
+  - {fileID: 21300000, guid: 66ec11aa2b5187445b4a8549fb5e6321, type: 2}
+  - {fileID: 21300000, guid: 1a481d59fc57b8d4c86171ef9610879c, type: 2}
+  - {fileID: 21300000, guid: 7e9e39e60f14c5a4384a0becb317d164, type: 2}
+  - {fileID: 21300000, guid: 6136efbd8f7ccee48ae484224e89c6f0, type: 2}
+  - {fileID: 21300000, guid: 7a72ca24c7aeda741b64e4d4625973d3, type: 2}
+  - {fileID: 21300000, guid: 6847703ece696824daa1f71b3f48ea65, type: 2}
+  - {fileID: 21300000, guid: f118dd1da87a3f1409c1a3f597a09952, type: 2}
+  highEnergyParticleInputColour: {r: 1, g: 1, b: 1, a: 1}
+  highEnergyParticleOutputColour: {r: 0.41176474, g: 0.83921576, b: 0.5019608, a: 1}
+  heatSourceIcon: {fileID: 21300000, guid: 9dd1fe7622ee58e48b22debb0b5d4665, type: 2}
+  heatSinkIcon: {fileID: 21300000, guid: 759c5f8c7b9bf59419ca481a61c10839, type: 2}
+  alternateIOColours:
+    input:
+      connected:
+        serializedVersion: 2
+        rgba: 4282102011
+      disconnected:
+        serializedVersion: 2
+        rgba: 4282102011
+    output:
+      connected:
+        serializedVersion: 2
+        rgba: 4282102011
+      disconnected:
+        serializedVersion: 2
+        rgba: 4282102011

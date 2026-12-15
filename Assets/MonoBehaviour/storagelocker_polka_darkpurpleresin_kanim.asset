@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: storagelocker_polka_darkpurpleresin_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: fa9180d757a3cb84a843fa78190c95f4, type: 3}
+  buildFile: {fileID: 4900000, guid: 7513970b492001447a3c1d43fa0291a3, type: 3}
+  textures:
+  - {fileID: 2800000, guid: ff8313988dee41941a04a3a4434bd9e2, type: 3}
+  homedirectory: Assets/anim/base/skins/storagelocker_polka_darkpurpleresin

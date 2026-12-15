@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 936c70b5abf8a1341b971ab979297971, type: 3}
+  m_Name: LogicModeUI
+  m_EditorClassIdentifier:
+  inputSprite: {fileID: 21300000, guid: a093db6dc881bf4429ee588a8b41abe3, type: 2}
+  outputSprite: {fileID: 21300000, guid: d59342fe3e10bb540a27fea452bba997, type: 2}
+  resetSprite: {fileID: 21300000, guid: 71e421284b757434ab88e5d3503ae9ee, type: 2}
+  prefab: {fileID: 1709254077376921, guid: 9ea35a2f9dd659e4f92d08bafd2fd9f8, type: 2}
+  ribbonInputPrefab: {fileID: 1709254077376921, guid: e1acf1b9b06aaf24b9a02b008e300bb2, type: 2}
+  ribbonOutputPrefab: {fileID: 1709254077376921, guid: ce47d899827800c43b9ba4230ff33f91, type: 2}
+  controlInputPrefab: {fileID: 1709254077376921, guid: 10887d69b733b95429cb97aabd7e5923, type: 2}
+  colourOn:
+    serializedVersion: 2
+    rgba: 6207831
+  colourOff:
+    serializedVersion: 2
+    rgba: 4672244
+  colourDisconnected:
+    serializedVersion: 2
+    rgba: 4294967295
+  colourOnProtanopia:
+    serializedVersion: 2
+    rgba: 52403
+  colourOffProtanopia:
+    serializedVersion: 2
+    rgba: 6697894
+  colourOnDeuteranopia:
+    serializedVersion: 2
+    rgba: 8388736
+  colourOffDeuteranopia:
+    serializedVersion: 2
+    rgba: 39423
+  colourOnTritanopia:
+    serializedVersion: 2
+    rgba: 16737843
+  colourOffTritanopia:
+    serializedVersion: 2
+    rgba: 39423

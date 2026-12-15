@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: waterpurifier_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 55b9e4ea8b662854daafdc8bb5749f1a, type: 3}
+  buildFile: {fileID: 4900000, guid: aef5ea827c10af44988da751480854b5, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 228117b87fcd5c4408652112c4e4ba3d, type: 3}
+  homedirectory: Assets/anim/base/buildings/waterpurifier

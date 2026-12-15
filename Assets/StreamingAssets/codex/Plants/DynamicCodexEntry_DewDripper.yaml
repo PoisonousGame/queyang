@@ -1,0 +1,27 @@
+id: "DewDripperPlant"
+title: STRINGS.CODEX.DEWDRIPPERPLANT.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEWDRIPPERPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEWDRIPPERPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEWDRIPPERPLANT.BODY.CONTAINER1
+          style: Body

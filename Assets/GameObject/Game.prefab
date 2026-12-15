@@ -1,0 +1,1783 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  - component: {fileID: 114099118695303065}
+  - component: {fileID: 114243736805655561}
+  - component: {fileID: 114061268324235159}
+  - component: {fileID: 114587765826080250}
+  - component: {fileID: 114709867586078768}
+  - component: {fileID: 114044625135789424}
+  - component: {fileID: 114589667821646929}
+  - component: {fileID: 114372920208702427}
+  - component: {fileID: 114025901758691103}
+  - component: {fileID: 114985305603660343}
+  - component: {fileID: 114705390221481576}
+  - component: {fileID: 114977153420339851}
+  - component: {fileID: 114336590748365959}
+  - component: {fileID: 114256069497284392}
+  - component: {fileID: 114161607090078389}
+  - component: {fileID: 114002669891404536}
+  - component: {fileID: 114470112387431263}
+  - component: {fileID: 114313026266067498}
+  - component: {fileID: 114621510681728303}
+  - component: {fileID: 114632457200066912}
+  - component: {fileID: 114634108722742392}
+  - component: {fileID: 114302127217294661}
+  - component: {fileID: 114969106005120503}
+  - component: {fileID: 114642988549198181}
+  m_Layer: 0
+  m_Name: Game
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 351b0d6adaecf72e6fc7c33c0eece600, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  savedInfo:
+    discoveredSurface: 0
+    discoveredOilField: 0
+    curedDisease: 0
+    blockedCometWithBunkerDoor: 0
+  assignmentManager: {fileID: 114161607090078389}
+  playerPrefab: {fileID: 1709254077376921, guid: 151fa80f83b116d4e880dc83048068d7, type: 2}
+  screenManagerPrefab: {fileID: 1709254077376921, guid: 48065d8bbb8d5b0409878985ddc8c077, type: 2}
+  cameraControllerPrefab: {fileID: 1709254077376921, guid: e237801524f443d4c855bf541a75c8ca, type: 2}
+  tempIntroScreenPrefab: {fileID: 1709254077376921, guid: d5f01de42f0ac3f4097722409506d3b9, type: 2}
+  VisualTunerElement:
+    id: 0
+    tag:
+      name:
+    idx: 0
+    specificHeatCapacity: 0
+    thermalConductivity: 1
+    molarMass: 1
+    strength: 0
+    flow: 0
+    maxCompression: 0
+    viscosity: 0
+    minHorizontalFlow: Infinity
+    minVerticalFlow: Infinity
+    maxMass: 10000
+    solidSurfaceAreaMultiplier: 0
+    liquidSurfaceAreaMultiplier: 0
+    gasSurfaceAreaMultiplier: 0
+    state: 0
+    hardness: 0
+    lowTemp: 0
+    lowTempTransitionTarget: 0
+    highTemp: 0
+    highTempTransitionTarget: 0
+    highTempTransitionOreID: 758759285
+    highTempTransitionOreMassConversion: 0
+    lowTempTransitionOreID: 758759285
+    lowTempTransitionOreMassConversion: 0
+    sublimateId: 0
+    convertId: 0
+    sublimateFX: 0
+    sublimateRate: 0
+    sublimateEfficiency: 0
+    sublimateProbability: 0
+    offGasPercentage: 0
+    lightAbsorptionFactor: 0
+    radiationAbsorptionFactor: 0
+    radiationPer1000Mass: 0
+    defaultValues:
+      temperature: 0
+      mass: 0
+      pressure: 0
+    refinedMetalTarget: 0
+    toxicity: 0
+    substance:
+      name:
+      elementID: 0
+      colour:
+        serializedVersion: 2
+        rgba: 0
+      usesCaustics: 0
+      glows: 0
+      metalic: 0
+      isOpaqueLiquid: 0
+      gradient:
+        serializedVersion: 2
+        key0: {r: 1, g: 1, b: 1, a: 1}
+        key1: {r: 1, g: 1, b: 1, a: 1}
+        key2: {r: 0, g: 0, b: 0, a: 0}
+        key3: {r: 0, g: 0, b: 0, a: 0}
+        key4: {r: 0, g: 0, b: 0, a: 0}
+        key5: {r: 0, g: 0, b: 0, a: 0}
+        key6: {r: 0, g: 0, b: 0, a: 0}
+        key7: {r: 0, g: 0, b: 0, a: 0}
+        ctime0: 0
+        ctime1: 65535
+        ctime2: 0
+        ctime3: 0
+        ctime4: 0
+        ctime5: 0
+        ctime6: 0
+        ctime7: 0
+        atime0: 0
+        atime1: 65535
+        atime2: 0
+        atime3: 0
+        atime4: 0
+        atime5: 0
+        atime6: 0
+        atime7: 0
+        m_Mode: 0
+        m_ColorSpace: -1
+        m_NumColorKeys: 2
+        m_NumAlphaKeys: 2
+      texture: 0
+      uiColour:
+        serializedVersion: 2
+        rgba: 0
+      conduitColour:
+        serializedVersion: 2
+        rgba: 4294967295
+      material: {fileID: 0}
+      anim: {fileID: 0}
+      showInEditor: 1
+      fallingStartSound:
+        Guid:
+          Data1: 0
+          Data2: 0
+          Data3: 0
+          Data4: 0
+      fallingStopSound:
+        Guid:
+          Data1: 0
+          Data2: 0
+          Data3: 0
+          Data4: 0
+    materialCategory:
+      name:
+    buildMenuSort: 0
+    oreTags: []
+    disabled: 0
+    dlcId:
+  currentFallbackSunlightIntensity: 0
+  spaceScannerNetworkManager: {}
+  fetchManager: {fileID: 0}
+  ediblesManager: {fileID: 0}
+  spacecraftManager: {fileID: 0}
+  unlocks: {fileID: 0}
+  timelapser: {fileID: 0}
+  callbackManagerManuallyReleasedHandles:
+  maleNamesFile: {fileID: 4900000, guid: f378d3a4d4273c34cb643b9a18b1ac47, type: 3}
+  femaleNamesFile: {fileID: 4900000, guid: da4c494eaeca2c6489a4658e24fffbf6, type: 3}
+  temperatureOverlayMode: 0
+  showExpandedTemperatures: 0
+  tileOverlayFilters: []
+  showGasConduitDisease: 0
+  showLiquidConduitDisease: 0
+  mingleCellTracker: {fileID: 0}
+  dateGenerated:
+  changelistsPlayedOn:
+  liquidConduitVisInfo:
+    prefab: {fileID: 1709254077376921, guid: 5c2299e7b9ded7443ab13c4cd668dfee, type: 2}
+    tint:
+      serializedVersion: 2
+      rgba: 4283846209
+    insulatedTint:
+      serializedVersion: 2
+      rgba: 4282999162
+    radiantTint:
+      serializedVersion: 2
+      rgba: 4281237914
+    overlayTintName: conduitNormal
+    overlayInsulatedTintName: conduitInsulated
+    overlayRadiantTintName: conduitRadiant
+    overlayMassScaleRange: {x: 0.1, y: 10}
+    overlayMassScaleValues: {x: 0.25, y: 1}
+  gasConduitVisInfo:
+    prefab: {fileID: 1709254077376921, guid: 426b9d9a92c3ab04e8e3c066ad2b962b, type: 2}
+    tint:
+      serializedVersion: 2
+      rgba: 4282597692
+    insulatedTint:
+      serializedVersion: 2
+      rgba: 4282143350
+    radiantTint:
+      serializedVersion: 2
+      rgba: 4281237914
+    overlayTintName: conduitNormal
+    overlayInsulatedTintName: conduitInsulated
+    overlayRadiantTintName: conduitRadiant
+    overlayMassScaleRange: {x: 0.01, y: 1}
+    overlayMassScaleValues: {x: 0.25, y: 1}
+  solidConduitVisInfo:
+    prefab: {fileID: 0}
+    tint:
+      serializedVersion: 2
+      rgba: 0
+    insulatedTint:
+      serializedVersion: 2
+      rgba: 0
+    radiantTint:
+      serializedVersion: 2
+      rgba: 0
+    overlayTintName: conduitNormal
+    overlayInsulatedTintName: conduitInsulated
+    overlayRadiantTintName: conduitRadiant
+    overlayMassScaleRange: {x: 1, y: 1000}
+    overlayMassScaleValues: {x: 0.1, y: 1}
+  liquidFlowMaterial: {fileID: 2100000, guid: 76568bac9805de6468f7876fc615c553, type: 2}
+  gasFlowMaterial: {fileID: 2100000, guid: c8d2ca8740340b3489eb22c577c7e502, type: 2}
+  flowColour: {r: 0.627451, g: 0.5803922, b: 0.5803922, a: 1}
+  drawStatusItems: 1
+  debugWasUsed: 0
+  fxSpawnData:
+  - id: 1024551745
+    initialCount: 8
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 93a09d946784cd44a9f2206bcd76cc3b, type: 2}
+    initialAnim: bubble_forsound
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0.5, y: 0}
+    rotationConfig: 1
+    rotationData:
+    - animName: bubble
+      flip: 0
+    - animName: bubble_side
+      flip: 1
+    - animName: bubble_down
+      flip: 0
+    - animName: bubble_side
+      flip: 0
+  - id: 18466912
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 38b5a75c4985bb8458c4666421097a49, type: 2}
+    initialAnim: bubble_forsound
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0.5, y: 0}
+    rotationConfig: 1
+    rotationData:
+    - animName: bubble
+      flip: 0
+    - animName: bubble_side
+      flip: 1
+    - animName: bubble_down
+      flip: 0
+    - animName: bubble_side
+      flip: 0
+  - id: -829134458
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: a5a428e028ad9f4409db6d0bfc82e919, type: 2}
+    initialAnim: bubble_forsound
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0.5, y: 0}
+    rotationConfig: 1
+    rotationData:
+    - animName: bubble
+      flip: 0
+    - animName: bubble_side
+      flip: 1
+    - animName: bubble_down
+      flip: 0
+    - animName: bubble_side
+      flip: 0
+  - id: -2013716215
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 901ea1f118d93804bae5e442979df088, type: 2}
+    initialAnim: idle
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0.5, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: -130923271
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 1456a1b9fff4a7b40b43325f985415eb, type: 2}
+    initialAnim: explode
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: 58009621
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 37147c5289e3371419f69339a2084e4f, type: 2}
+    initialAnim: explode
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: -31719612
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: b1a7cb4a2ed85054094e8a3f26dbf4cd, type: 2}
+    initialAnim: explode
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: 1046493203
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: a93716aa1de56f248823ecbd96f9052b, type: 2}
+    initialAnim: idle
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: 1233886818
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 17cbb6d1363ebdc4d854131a6ae82e9f, type: 2}
+    initialAnim: idle
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: -1296864117
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 52eadfceea38ade428a51222b616b717, type: 2}
+    initialAnim: idle
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: 1147735396
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: fc1c2c761e6df10499245a15d1acf125, type: 2}
+    initialAnim: idle
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: 328361878
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 93a09d946784cd44a9f2206bcd76cc3b, type: 2}
+    initialAnim: bubble_forsound
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0.5, y: 0}
+    rotationConfig: 1
+    rotationData:
+    - animName: bubble_liquid
+      flip: 0
+    - animName: unused
+      flip: 0
+    - animName: unused
+      flip: 0
+    - animName: unused
+      flip: 0
+  - id: -1160340439
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 21986eb4bda9af34ba87e3ecf0b8836c, type: 2}
+    initialAnim: idle
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: -1228570257
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 9b07cb07d1d6bb646a7ad681be4d4af3, type: 2}
+    initialAnim: idle
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: -1957980615
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 6d25e61f23d3fce47bf6f23361761b41, type: 2}
+    initialAnim: splash
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: -368886378
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: b6be87de83a3f2144a650ececa55c737, type: 2}
+    initialAnim: explode
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: -1302904541
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 2ca0c32ab32a4ab4dacc7a3277e9f399, type: 2}
+    initialAnim: explode
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: -615485514
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: efdf464565ddef94583afe43165fa362, type: 2}
+    initialAnim: explode
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: 329883566
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: fa802877b70cc4b4b90b088e31bfe27a, type: 2}
+    initialAnim: explode
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: 2023312677
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 63636d1ee1d15894ba1847c83621cf23, type: 2}
+    initialAnim: explode
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: 1047510235
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: 6f3380bc152e97f4ebb2d9c0a1f34339, type: 2}
+    initialAnim: change
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: 63589143
+    initialCount: 4
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: d25ac48826f26614fb1879656d80592f, type: 2}
+    initialAnim: damage_loop
+    spawnOffset: {x: 0, y: 0.5, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  - id: -1526600845
+    initialCount: 10
+    colour:
+      serializedVersion: 2
+      rgba: 4294967295
+    fxPrefab: {fileID: 1709254077376921, guid: b3dea92d619208a47a65ec7eb73a226f, type: 2}
+    initialAnim: fx1
+    spawnOffset: {x: 0, y: 0, z: 0}
+    spawnRandomOffset: {x: 0, y: 0}
+    rotationConfig: 0
+    rotationData: []
+  uiColours:
+    digColours:
+      unreachable: {r: 0.36764705, g: 0.35963044, b: 0.25140572, a: 1}
+      invalidLocation: {r: 0.61960787, g: 0.16078432, b: 0.15294118, a: 1}
+      validLocation: {r: 1, g: 1, b: 1, a: 1}
+      requiresRole: {r: 0.40381703, g: 0.55959314, b: 0.71323526, a: 1}
+      unreachable_requiresRole: {r: 0.25098038, g: 0.305071, b: 0.36862743, a: 1}
+    buildColours:
+      unreachable: {r: 0.66176474, g: 0.6453213, b: 0.4233348, a: 1}
+      invalidLocation: {r: 0.61960787, g: 0.16078432, b: 0.15294118, a: 1}
+      validLocation: {r: 1, g: 1, b: 1, a: 1}
+      requiresRole: {r: 0, g: 0, b: 0, a: 0}
+      unreachable_requiresRole: {r: 0, g: 0, b: 0, a: 0}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae60c580ceef4f83ddbf999bf430f20b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ce5dd5a88f2c6cd2b876c8c820a3a93, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  DestroyTraces: []
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 056bcbda138332462acfc746825bd8ce, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  RootCell: 0
+  PropaneGeneratorTest: 1
+  HatchTest: 1
+  DoorTest: 1
+  AirLockTest: 1
+  BedTest: 1
+  SuitTest: 1
+  SuitRechargeTest: 1
+  FabricatorTest: 1
+  ElectrolyzerTest: 1
+  HexapedTest: 1
+  FallTest: 1
+  FeedingTest: 1
+  OrePerformanceTest: 1
+  TwoKelvinsOneSuitTest: 1
+  LiquifierTest: 1
+  RockCrusherTest: 1
+  CementMixerTest: 1
+  KilnTest: 1
+  ClearExistingScene: 1
+--- !u!114 &114099118695303065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c62e0d9681c65bcc32153b34e3a0774, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114243736805655561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2282d07b724d0ffc968b2a4e99e99ae8, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114061268324235159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a49945a192ae56b4e20a565fb31bfe0, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  DisableNotifications: 0
+  AutoClickFocus: 0
+--- !u!114 &114587765826080250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 129342b5bd6f3f4da6a4dddabc3a041d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sheets:
+  - name: liquid_top_corner
+    numFrames: 11
+    numXFrames: 4
+    uvFrameSize: {x: 0.25, y: 0.25}
+    renderLayer: 4
+    material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+    texture: {fileID: 2800000, guid: 4a8c9b47b2049d74e82b86c819226185, type: 3}
+  - name: liquid_top_spray1
+    numFrames: 7
+    numXFrames: 4
+    uvFrameSize: {x: 0.25, y: 0.25}
+    renderLayer: 4
+    material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+    texture: {fileID: 2800000, guid: 155ab3c99a5a1204484db3d1a1884f6d, type: 3}
+  - name: liquid_top_spray2
+    numFrames: 9
+    numXFrames: 4
+    uvFrameSize: {x: 0.25, y: 0.25}
+    renderLayer: 4
+    material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+    texture: {fileID: 2800000, guid: e76d24ed7d98c764a9cdf10352e519cb, type: 3}
+  - name: liquid_falling1
+    numFrames: 7
+    numXFrames: 4
+    uvFrameSize: {x: 0.25, y: 0.25}
+    renderLayer: 4
+    material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+    texture: {fileID: 2800000, guid: 044b9db52d505bb449488acfaded782d, type: 3}
+  - name: liquid_falling2
+    numFrames: 11
+    numXFrames: 4
+    uvFrameSize: {x: 0.25, y: 0.25}
+    renderLayer: 4
+    material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+    texture: {fileID: 2800000, guid: 0a5187e55fc275f4fa0a33e1400fd227, type: 3}
+  - name: liquid_splash1
+    numFrames: 16
+    numXFrames: 4
+    uvFrameSize: {x: 0.25, y: 0.25}
+    renderLayer: 4
+    material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+    texture: {fileID: 2800000, guid: 5a7ccf062432c2f44a5f1bcbf1dbb35d, type: 3}
+  - name: liquid_splash2
+    numFrames: 11
+    numXFrames: 4
+    uvFrameSize: {x: 0.25, y: 0.25}
+    renderLayer: 0
+    material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+    texture: {fileID: 2800000, guid: 8e6677c521e194e4c9b7f3d1b19771de, type: 3}
+  - name: liquid_splash3
+    numFrames: 16
+    numXFrames: 4
+    uvFrameSize: {x: 0.25, y: 0.25}
+    renderLayer: 4
+    material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+    texture: {fileID: 2800000, guid: 8e33db421b2bd8643ae270bc5b09e799, type: 3}
+  - name: liquid_splash4
+    numFrames: 15
+    numXFrames: 4
+    uvFrameSize: {x: 0.25, y: 0.25}
+    renderLayer: 4
+    material: {fileID: 2100000, guid: 3547c7fd9115e7348acd6594cad16e88, type: 2}
+    texture: {fileID: 2800000, guid: 2235eee4ae61c6b4f9944bf95b496fea, type: 3}
+--- !u!114 &114709867586078768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 311edaf43012efedd6a7ff385ae0ac93, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  acceleration: {x: 0, y: -1, z: 0}
+  prefab: {fileID: 114724804207875695, guid: f7fe4ce8ec60fdc48b1b35c3c7e9cd02, type: 2}
+  breathPrefab: {fileID: 1709254077376921, guid: 2643f451b1f5aea488d338d351650eb6, type: 2}
+  exhaustPrefab: {fileID: 1709254077376921, guid: b9caa2b4b12241c489c1a2064d3fc96a, type: 2}
+  tintColour: {r: 1, g: 1, b: 1, a: 0.2509804}
+--- !u!114 &114044625135789424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 200c4b03e79ec8a24110401c02da79db, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114589667821646929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d4360a6f806716cadc3db2262ce7ef, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  queued: []
+  finished: []
+--- !u!114 &114372920208702427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8fba223db43368d92eda7c099a56604, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114025901758691103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f9eca8a77c9d8d473990995ae0b14b7, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114985305603660343
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ba607360a94f0a5deb2e77a2086d3d1, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  LiquidMaterial: {fileID: 2100000, guid: 9281d8de795c411439cd386c7a1fc093, type: 2}
+  quadrantDefs:
+  - name: BottomLeft
+    liquidSounds:
+    - Guid:
+        Data1: 1377667335
+        Data2: 1099594577
+        Data3: 546602684
+        Data4: -1979199830
+    - Guid:
+        Data1: 150926137
+        Data2: 1076533131
+        Data3: -449194876
+        Data4: -359275147
+    - Guid:
+        Data1: 742150005
+        Data2: 1261199666
+        Data3: -192409205
+        Data4: -2059448233
+    - Guid:
+        Data1: 982627330
+        Data2: 1114378884
+        Data3: 1645250954
+        Data4: 1921138391
+    - Guid:
+        Data1: -1418012794
+        Data2: 1302694907
+        Data3: 1459128476
+        Data4: -556045756
+    - Guid:
+        Data1: -1922498623
+        Data2: 1092216136
+        Data3: -577292370
+        Data4: 805315409
+    gasSounds:
+    - Guid:
+        Data1: 754792650
+        Data2: 1126783304
+        Data3: -1940751443
+        Data4: 2114889358
+    - Guid:
+        Data1: 324996233
+        Data2: 1304706837
+        Data3: 256689826
+        Data4: 1002045012
+    - Guid:
+        Data1: -2083729454
+        Data2: 1305684057
+        Data3: 1031894422
+        Data4: -628930985
+    - Guid:
+        Data1: -1023625466
+        Data2: 1146602477
+        Data3: 1730130876
+        Data4: 770204099
+    - Guid:
+        Data1: -1023625466
+        Data2: 1146602477
+        Data3: 1730130876
+        Data4: 770204099
+    - Guid:
+        Data1: -1023625466
+        Data2: 1146602477
+        Data3: 1730130876
+        Data4: 770204099
+    solidSounds:
+    - Guid:
+        Data1: 1044112864
+        Data2: 1113194551
+        Data3: 289950116
+        Data4: 1781754472
+    - Guid:
+        Data1: 894159426
+        Data2: 1272081534
+        Data3: 113927826
+        Data4: 1246650304
+    - Guid:
+        Data1: 2012056023
+        Data2: 1309145230
+        Data3: -1586035302
+        Data4: 756409339
+    - Guid:
+        Data1: 1755333152
+        Data2: 1131965501
+        Data3: 1857769346
+        Data4: -1685591966
+    - Guid:
+        Data1: 1577504056
+        Data2: 1339598406
+        Data3: 1944311996
+        Data4: 309934032
+    - Guid:
+        Data1: 763254295
+        Data2: 1108055021
+        Data3: -1882062689
+        Data4: 1637931305
+    - Guid:
+        Data1: -61920300
+        Data2: 1309108665
+        Data3: -794289741
+        Data4: -1719104589
+    - Guid:
+        Data1: -69120666
+        Data2: 1302624633
+        Data3: -1335357564
+        Data4: -117884107
+    - Guid:
+        Data1: -2002529798
+        Data2: 1212467421
+        Data3: 1104641184
+        Data4: 689486801
+    - Guid:
+        Data1: 1855266366
+        Data2: 1174294738
+        Data3: -726055010
+        Data4: -1712566716
+    - Guid:
+        Data1: 591208138
+        Data2: 1090722733
+        Data3: 1724660667
+        Data4: -816948206
+    - Guid:
+        Data1: -54038165
+        Data2: 1317257548
+        Data3: 1977330562
+        Data4: -1575939825
+    - Guid:
+        Data1: -657752611
+        Data2: 1235952780
+        Data3: -1973544804
+        Data4: 953761257
+    - Guid:
+        Data1: 1165666266
+        Data2: 1281679955
+        Data3: 219488681
+        Data4: -1687300659
+    - Guid:
+        Data1: -1979748976
+        Data2: 1321800222
+        Data3: -867364987
+        Data4: 1829410890
+    - Guid:
+        Data1: -1895695039
+        Data2: 1205952593
+        Data3: -600177755
+        Data4: 1899621524
+    - Guid:
+        Data1: -1541858454
+        Data2: 1262840050
+        Data3: 2124599207
+        Data4: -457855615
+    - Guid:
+        Data1: 1323861478
+        Data2: 1250793588
+        Data3: 1178878118
+        Data4: 552391034
+    - Guid:
+        Data1: 2136330504
+        Data2: 1310530889
+        Data3: -927032130
+        Data4: -1813158640
+    - Guid:
+        Data1: -1318129491
+        Data2: 1175196277
+        Data3: -1681163135
+        Data4: 1307221521
+    - Guid:
+        Data1: -1263633156
+        Data2: 1150134517
+        Data3: -251354474
+        Data4: -712393040
+    fogSound:
+      Guid:
+        Data1: -9871803
+        Data2: 1262932232
+        Data3: 350308284
+        Data4: -617593526
+    spaceSound:
+      Guid:
+        Data1: -972338154
+        Data2: 1252412860
+        Data3: -877978223
+        Data4: -1048693830
+    rocketInteriorSound:
+      Guid:
+        Data1: 1206761865
+        Data2: 1269722008
+        Data3: -80268404
+        Data4: 1629697453
+    facilitySound:
+      Guid:
+        Data1: -514030174
+        Data2: 1173493904
+        Data3: 1747021973
+        Data4: -821946528
+    radiationSound:
+      Guid:
+        Data1: 1261737227
+        Data2: 1294471283
+        Data3: 689297316
+        Data4: 2132105844
+  - name: BottomRight
+    liquidSounds:
+    - Guid:
+        Data1: 668824179
+        Data2: 1147156166
+        Data3: -227668349
+        Data4: 552004494
+    - Guid:
+        Data1: -374713399
+        Data2: 1251947776
+        Data3: -714819180
+        Data4: -310675916
+    - Guid:
+        Data1: -892457740
+        Data2: 1210586156
+        Data3: 2057720231
+        Data4: 1810899125
+    - Guid:
+        Data1: 1325077948
+        Data2: 1173922457
+        Data3: -54805068
+        Data4: -631402787
+    - Guid:
+        Data1: 373747125
+        Data2: 1243750652
+        Data3: -1883627902
+        Data4: 1020747655
+    - Guid:
+        Data1: -1162095052
+        Data2: 1105805517
+        Data3: 2097061043
+        Data4: -1449671997
+    gasSounds:
+    - Guid:
+        Data1: 125591271
+        Data2: 1265482958
+        Data3: -1440980344
+        Data4: -974804508
+    - Guid:
+        Data1: -1359087939
+        Data2: 1313192615
+        Data3: -1419714900
+        Data4: -1316485998
+    - Guid:
+        Data1: -165282060
+        Data2: 1268271103
+        Data3: 179344000
+        Data4: 598084507
+    - Guid:
+        Data1: 2127668670
+        Data2: 1179849718
+        Data3: -409507158
+        Data4: -2120541942
+    - Guid:
+        Data1: 2127668670
+        Data2: 1179849718
+        Data3: -409507158
+        Data4: -2120541942
+    - Guid:
+        Data1: 2127668670
+        Data2: 1179849718
+        Data3: -409507158
+        Data4: -2120541942
+    solidSounds:
+    - Guid:
+        Data1: -1223901371
+        Data2: 1122998770
+        Data3: 1219237037
+        Data4: 2145644223
+    - Guid:
+        Data1: -2021116042
+        Data2: 1319972435
+        Data3: -239702875
+        Data4: 1085611134
+    - Guid:
+        Data1: 1623617941
+        Data2: 1328994673
+        Data3: -770902911
+        Data4: 932689535
+    - Guid:
+        Data1: 2134638142
+        Data2: 1260240425
+        Data3: 793751225
+        Data4: -764996773
+    - Guid:
+        Data1: -541260703
+        Data2: 1147141666
+        Data3: -98123633
+        Data4: 16914128
+    - Guid:
+        Data1: 1935553978
+        Data2: 1206692768
+        Data3: 1849702565
+        Data4: 15318844
+    - Guid:
+        Data1: 119580049
+        Data2: 1326152744
+        Data3: 1917259140
+        Data4: -1248870469
+    - Guid:
+        Data1: -509368168
+        Data2: 1196339101
+        Data3: -450401114
+        Data4: 1782967373
+    - Guid:
+        Data1: -1257059890
+        Data2: 1237521941
+        Data3: -1522020675
+        Data4: -1969035530
+    - Guid:
+        Data1: -285650664
+        Data2: 1082224274
+        Data3: -2047319887
+        Data4: -403006867
+    - Guid:
+        Data1: -437846641
+        Data2: 1104172808
+        Data3: -2027219312
+        Data4: 846734360
+    - Guid:
+        Data1: 2009359234
+        Data2: 1180250174
+        Data3: -1603189372
+        Data4: -225774010
+    - Guid:
+        Data1: 334780557
+        Data2: 1117707000
+        Data3: -1870246744
+        Data4: -1230555885
+    - Guid:
+        Data1: -1329986034
+        Data2: 1108327007
+        Data3: -413617226
+        Data4: -1338020209
+    - Guid:
+        Data1: -1884851883
+        Data2: 1287811235
+        Data3: -977247849
+        Data4: -428367921
+    - Guid:
+        Data1: 1297000832
+        Data2: 1284810172
+        Data3: 1468836002
+        Data4: 1532994092
+    - Guid:
+        Data1: -1643486513
+        Data2: 1212028956
+        Data3: 1143627681
+        Data4: -1963124877
+    - Guid:
+        Data1: -1975291293
+        Data2: 1140962434
+        Data3: 803925164
+        Data4: -299146445
+    - Guid:
+        Data1: 1544445940
+        Data2: 1201251149
+        Data3: 185981860
+        Data4: 600355003
+    - Guid:
+        Data1: -1985504807
+        Data2: 1210288270
+        Data3: -696892509
+        Data4: 890645373
+    - Guid:
+        Data1: -697436342
+        Data2: 1320793578
+        Data3: -1249473891
+        Data4: 2066132072
+    fogSound:
+      Guid:
+        Data1: -200343394
+        Data2: 1080742720
+        Data3: -2126548850
+        Data4: 183742303
+    spaceSound:
+      Guid:
+        Data1: 264715787
+        Data2: 1278694615
+        Data3: 120530594
+        Data4: 1359498130
+    rocketInteriorSound:
+      Guid:
+        Data1: 1206761865
+        Data2: 1269722008
+        Data3: -80268404
+        Data4: 1629697453
+    facilitySound:
+      Guid:
+        Data1: 1593560249
+        Data2: 1239394129
+        Data3: 2097996701
+        Data4: -1721103470
+    radiationSound:
+      Guid:
+        Data1: 1261737227
+        Data2: 1294471283
+        Data3: 689297316
+        Data4: 2132105844
+  - name: TopLeft
+    liquidSounds:
+    - Guid:
+        Data1: -514487607
+        Data2: 1206199705
+        Data3: -909270121
+        Data4: 1276177490
+    - Guid:
+        Data1: -2092745359
+        Data2: 1190514373
+        Data3: 1542127765
+        Data4: -59285019
+    - Guid:
+        Data1: -787792768
+        Data2: 1174391972
+        Data3: -1515036018
+        Data4: -1489165389
+    - Guid:
+        Data1: 354690031
+        Data2: 1217975440
+        Data3: 479678116
+        Data4: -1247321101
+    - Guid:
+        Data1: -1142397305
+        Data2: 1283109714
+        Data3: -1951193677
+        Data4: 339716754
+    - Guid:
+        Data1: -101353984
+        Data2: 1105172135
+        Data3: 1515465362
+        Data4: -1235407024
+    gasSounds:
+    - Guid:
+        Data1: -1476936880
+        Data2: 1236824161
+        Data3: -942696063
+        Data4: -1472195935
+    - Guid:
+        Data1: 166867613
+        Data2: 1318605308
+        Data3: 1225473208
+        Data4: -1186313501
+    - Guid:
+        Data1: -1121484510
+        Data2: 1188085448
+        Data3: 182432387
+        Data4: -1166278225
+    - Guid:
+        Data1: -62947033
+        Data2: 1245421837
+        Data3: -1343982421
+        Data4: -333265159
+    - Guid:
+        Data1: -62947033
+        Data2: 1245421837
+        Data3: -1343982421
+        Data4: -333265159
+    - Guid:
+        Data1: -62947033
+        Data2: 1245421837
+        Data3: -1343982421
+        Data4: -333265159
+    solidSounds:
+    - Guid:
+        Data1: -1666826957
+        Data2: 1132527371
+        Data3: 2078432159
+        Data4: -1850223990
+    - Guid:
+        Data1: -560538609
+        Data2: 1238212825
+        Data3: -341413745
+        Data4: -1031272244
+    - Guid:
+        Data1: -700923230
+        Data2: 1305842168
+        Data3: -1420602968
+        Data4: 1998183957
+    - Guid:
+        Data1: -893380484
+        Data2: 1250677957
+        Data3: 3009211
+        Data4: 1461124504
+    - Guid:
+        Data1: 692502141
+        Data2: 1179750029
+        Data3: -2116466501
+        Data4: -93718726
+    - Guid:
+        Data1: -1174423205
+        Data2: 1074543422
+        Data3: -1700453750
+        Data4: 1306387911
+    - Guid:
+        Data1: 2077164472
+        Data2: 1216660147
+        Data3: 1326170547
+        Data4: 938223072
+    - Guid:
+        Data1: 612862621
+        Data2: 1130766975
+        Data3: -1267494757
+        Data4: -1601685383
+    - Guid:
+        Data1: -56695403
+        Data2: 1105668526
+        Data3: -1145016178
+        Data4: -1146080206
+    - Guid:
+        Data1: -1406812490
+        Data2: 1169788537
+        Data3: 2056592518
+        Data4: -79116129
+    - Guid:
+        Data1: 620040313
+        Data2: 1103221762
+        Data3: -1272097660
+        Data4: 1780536252
+    - Guid:
+        Data1: -470357693
+        Data2: 1301314288
+        Data3: -2107535212
+        Data4: -2115334708
+    - Guid:
+        Data1: -1547256810
+        Data2: 1270589865
+        Data3: 1689942147
+        Data4: 48436328
+    - Guid:
+        Data1: -916702955
+        Data2: 1328824157
+        Data3: -608404555
+        Data4: 468953627
+    - Guid:
+        Data1: -314837100
+        Data2: 1228370263
+        Data3: -1457260875
+        Data4: 1265821285
+    - Guid:
+        Data1: 608625086
+        Data2: 1269090363
+        Data3: -666328391
+        Data4: 1583836838
+    - Guid:
+        Data1: 148129743
+        Data2: 1248951927
+        Data3: 1435727034
+        Data4: 649670409
+    - Guid:
+        Data1: -300427228
+        Data2: 1105755064
+        Data3: 1551900856
+        Data4: -85962010
+    - Guid:
+        Data1: -558146259
+        Data2: 1195494270
+        Data3: 803704754
+        Data4: 2139495455
+    - Guid:
+        Data1: 669551455
+        Data2: 1315394788
+        Data3: -560797523
+        Data4: 1651279843
+    - Guid:
+        Data1: 1702634402
+        Data2: 1287099224
+        Data3: 1469792155
+        Data4: -814235254
+    fogSound:
+      Guid:
+        Data1: 2024291159
+        Data2: 1083467812
+        Data3: -1121078857
+        Data4: -8496740
+    spaceSound:
+      Guid:
+        Data1: 1794104992
+        Data2: 1205191176
+        Data3: 1520984746
+        Data4: 1403419042
+    rocketInteriorSound:
+      Guid:
+        Data1: 1206761865
+        Data2: 1269722008
+        Data3: -80268404
+        Data4: 1629697453
+    facilitySound:
+      Guid:
+        Data1: -1931910920
+        Data2: 1124159285
+        Data3: -1581994057
+        Data4: 1131181046
+    radiationSound:
+      Guid:
+        Data1: 1261737227
+        Data2: 1294471283
+        Data3: 689297316
+        Data4: 2132105844
+  - name: TopRight
+    liquidSounds:
+    - Guid:
+        Data1: -403848867
+        Data2: 1246015637
+        Data3: -1947396981
+        Data4: 81468046
+    - Guid:
+        Data1: 763581847
+        Data2: 1195045109
+        Data3: 1273792899
+        Data4: -1310475501
+    - Guid:
+        Data1: -1705113034
+        Data2: 1088633148
+        Data3: 206672306
+        Data4: -1193592580
+    - Guid:
+        Data1: -1991317802
+        Data2: 1169256790
+        Data3: 1881256328
+        Data4: 698483973
+    - Guid:
+        Data1: 203663179
+        Data2: 1263562475
+        Data3: 1604425350
+        Data4: -1882043119
+    - Guid:
+        Data1: 133760732
+        Data2: 1300634239
+        Data3: -760783448
+        Data4: -321743580
+    gasSounds:
+    - Guid:
+        Data1: 826397790
+        Data2: 1290173852
+        Data3: -514590816
+        Data4: 104758537
+    - Guid:
+        Data1: 837296180
+        Data2: 1229386007
+        Data3: -1837064043
+        Data4: -258203880
+    - Guid:
+        Data1: 927425875
+        Data2: 1089535378
+        Data3: -586266731
+        Data4: 1628087272
+    - Guid:
+        Data1: 11690475
+        Data2: 1197535331
+        Data3: -1486452859
+        Data4: 278709110
+    - Guid:
+        Data1: 11690475
+        Data2: 1197535331
+        Data3: -1486452859
+        Data4: 278709110
+    - Guid:
+        Data1: 11690475
+        Data2: 1197535331
+        Data3: -1486452859
+        Data4: 278709110
+    solidSounds:
+    - Guid:
+        Data1: 991819492
+        Data2: 1166412241
+        Data3: 2080055735
+        Data4: 1117657892
+    - Guid:
+        Data1: -746025806
+        Data2: 1268946160
+        Data3: 530288280
+        Data4: 702186119
+    - Guid:
+        Data1: 77021836
+        Data2: 1161661865
+        Data3: -1144702823
+        Data4: -1677353416
+    - Guid:
+        Data1: 951683765
+        Data2: 1238677387
+        Data3: 372878505
+        Data4: 755844033
+    - Guid:
+        Data1: 855150954
+        Data2: 1239787746
+        Data3: -21837668
+        Data4: 1240306118
+    - Guid:
+        Data1: 2123169825
+        Data2: 1329893144
+        Data3: -8535918
+        Data4: 499616342
+    - Guid:
+        Data1: -1790619801
+        Data2: 1253748825
+        Data3: -1001359949
+        Data4: 953835906
+    - Guid:
+        Data1: 1482214537
+        Data2: 1271555835
+        Data3: 367751836
+        Data4: 1811149425
+    - Guid:
+        Data1: 1966800954
+        Data2: 1110082668
+        Data3: 247581570
+        Data4: -595339669
+    - Guid:
+        Data1: 809563239
+        Data2: 1232413108
+        Data3: -1059338583
+        Data4: -1890906406
+    - Guid:
+        Data1: -552350407
+        Data2: 1186474213
+        Data3: -378016624
+        Data4: -1527247932
+    - Guid:
+        Data1: 1149111065
+        Data2: 1158353775
+        Data3: 2135124365
+        Data4: 468464927
+    - Guid:
+        Data1: 665739474
+        Data2: 1269496137
+        Data3: -342796383
+        Data4: 1601256901
+    - Guid:
+        Data1: 1137023787
+        Data2: 1205864615
+        Data3: 1861047742
+        Data4: -957879128
+    - Guid:
+        Data1: -154012149
+        Data2: 1272718325
+        Data3: -1629763415
+        Data4: -218604252
+    - Guid:
+        Data1: -1204141677
+        Data2: 1172230741
+        Data3: -2052501625
+        Data4: 889199078
+    - Guid:
+        Data1: 2074924951
+        Data2: 1233344507
+        Data3: 1252620979
+        Data4: 1203056052
+    - Guid:
+        Data1: -669200934
+        Data2: 1282099303
+        Data3: 1278217611
+        Data4: -1000036132
+    - Guid:
+        Data1: -137070290
+        Data2: 1195880578
+        Data3: 827077252
+        Data4: -1278617490
+    - Guid:
+        Data1: 1277852846
+        Data2: 1169119984
+        Data3: -1612916856
+        Data4: 133716744
+    - Guid:
+        Data1: 1654991103
+        Data2: 1231572070
+        Data3: 228859271
+        Data4: 276339371
+    fogSound:
+      Guid:
+        Data1: 1626874599
+        Data2: 1308414042
+        Data3: 191042215
+        Data4: -963674340
+    spaceSound:
+      Guid:
+        Data1: -2106765658
+        Data2: 1266552842
+        Data3: -815686761
+        Data4: -2128396122
+    rocketInteriorSound:
+      Guid:
+        Data1: 1206761865
+        Data2: 1269722008
+        Data3: -80268404
+        Data4: 1629697453
+    facilitySound:
+      Guid:
+        Data1: -584789497
+        Data2: 1226997584
+        Data3: 1303643545
+        Data4: -609990643
+    radiationSound:
+      Guid:
+        Data1: 1261737227
+        Data2: 1294471283
+        Data3: 689297316
+        Data4: 2132105844
+--- !u!114 &114705390221481576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15db5da50131effffba386dbfaa9e4ba, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  enableTesting: 0
+--- !u!114 &114977153420339851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84d5e50934eb00333db543dec373626b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114336590748365959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed6114139ca28c3504cd5b4b0bd08175, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  entombedItemPrefab: {fileID: 1709254077376921, guid: c5a5fbadeb19b46469f5d3132f316117, type: 2}
+--- !u!114 &114256069497284392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a7361d0551c4f5221823088694bec59, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114161607090078389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ec4b32a2efb24dc07b2557bd0ceb42e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114002669891404536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 058e4ea16ba270cff6409eda20d821ea, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114470112387431263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e59af8099fc08467f3d418f3decddc93, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114313026266067498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bca9b45163b8fea56139c2ed562494c9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114621510681728303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb074053f8a81645212512ed235c72a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114632457200066912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 945fd43308c369d04fb9c4d667ae7e2f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114634108722742392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea63121d5894f9f09ae7aec472862873, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114302127217294661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f34ff7506acfd228df7b3988ce84e78, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114969106005120503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81ba57ff31d3ba55192ff025824bbf42, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &114642988549198181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbbc2fe6813a2ef80cfe378773252abf, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:

@@ -1,0 +1,27 @@
+id: "Carrotplant"
+title: STRINGS.CODEX.CARROTPLANT.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CARROTPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.CARROTPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.CARROTPLANT.BODY.CONTAINER1
+          style: Body

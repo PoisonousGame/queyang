@@ -1,0 +1,35 @@
+id: "Gumwood"
+title: STRINGS.CODEX.GUMWOOD.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.GUMWOOD.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.GUMWOOD.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: PALMWOOD
+          preferredWidth: 128
+          preferredHeight: 128
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.GUMWOOD.BODY.CONTAINER1
+          style: Body
+          
+contentMadeAndUsed:
+  - tag: PalmWood

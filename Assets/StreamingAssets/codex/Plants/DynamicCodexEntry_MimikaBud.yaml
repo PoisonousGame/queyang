@@ -1,0 +1,27 @@
+id: "ButterflyPlant"
+title: STRINGS.CODEX.BUTTERFLYPLANT.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BUTTERFLYPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.BUTTERFLYPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BUTTERFLYPLANT.BODY.CONTAINER1
+          style: Body

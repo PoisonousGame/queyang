@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: rocket_orbital_deploy_cargo_module_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 0e0fc8877ab116f4f98b70ec6ead2bab, type: 3}
+  buildFile: {fileID: 4900000, guid: f2360e6d0be5a7449a20677045622976, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 703739d2c7d630d49afc9593ebcbc2c7, type: 3}
+  homedirectory: Assets/anim/expansion1/buildings/rocket_orbital_deploy_cargo_module

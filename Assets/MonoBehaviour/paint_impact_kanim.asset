@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: paint_impact_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 598d4c2e59a9e4846944e6dd0fcf2f67, type: 3}
+  buildFile: {fileID: 4900000, guid: 4ba986ac7fe73b94c8a1bdd5b6c337c7, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 5029e4349610fa042adc190315508af5, type: 3}
+  homedirectory: Assets/anim/base/FX/paint_impact

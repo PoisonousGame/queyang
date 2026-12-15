@@ -1,0 +1,81 @@
+id: "ElementTypes"
+title: STRINGS.UI.CODEX.CATEGORYNAMES.ELEMENTTYPES
+category: "ELEMENTS"
+insertMergeContentAtBottom: true
+
+contentContainers:
+  - contentLayout: Grid
+    lockID:
+    content:
+#-----------------------------Combustible Liquids
+     - !CodexLabelWithLargeIcon
+          linkID: "COMBUSTIBLELIQUID"
+          label:
+            stringKey: STRINGS.MISC.TAGS.COMBUSTIBLELIQUID
+            style: BodyWhite
+          icon:
+            spriteName: ui_combustible_liquids
+#-----------------------------Organics
+     - !CodexLabelWithLargeIcon
+          linkID: "ORGANICS"
+          label:
+            stringKey: STRINGS.MISC.TAGS.ORGANICS
+            style: BodyWhite
+          icon:
+            spriteName: ui_organic                                                
+#-----------------------------Compostable
+     - !CodexLabelWithLargeIcon
+          linkID: "COMPOSTABLE"
+          label:
+            stringKey: STRINGS.MISC.TAGS.COMPOSTABLE
+            style: BodyWhite
+          icon:
+            spriteName: ui_compostable            
+#-----------------------------Lubricating Oil
+     - !CodexLabelWithLargeIcon
+          linkID: "LUBRICATINGOIL"
+          label:
+            stringKey: STRINGS.MISC.TAGS.LUBRICATINGOIL
+            style: BodyWhite
+          icon:
+            spriteName: ui_gear_oil                        
+#-----------------------------Plastifiable
+     - !CodexLabelWithLargeIcon
+          linkID: "PLASTIFIABLELIQUID"
+          label:
+            stringKey: STRINGS.MISC.TAGS.PLASTIFIABLELIQUID
+            style: BodyWhite
+          icon:
+            spriteName: ui_plastic_monomer                                              
+#-----------------------------Sublimators
+     - !CodexLabelWithLargeIcon
+          linkID: "SUBLIMATING"
+          label:
+            stringKey: STRINGS.MISC.TAGS.SUBLIMATING
+            style: BodyWhite
+          icon:
+            spriteName: ui_sublimators                        
+#-----------------------------Filtration Mediums
+     - !CodexLabelWithLargeIcon
+          linkID: "FILTER"
+          label:
+            stringKey: STRINGS.MISC.TAGS.FILTER
+            style: BodyWhite
+          icon:
+            spriteName: ui_filtration_medium                        
+#-----------------------------Slippery
+     - !CodexLabelWithLargeIcon
+          linkID: "SLIPPERY"
+          label:
+            stringKey: STRINGS.MISC.TAGS.SLIPPERY
+            style: BodyWhite
+          icon:
+            spriteName: ui_slippery                        
+#-----------------------------Critter Drinkable 
+     - !CodexLabelWithLargeIcon
+          linkID: "CRITTERDRINKABLE"
+          label:
+            stringKey: STRINGS.MISC.TAGS.CRITTERDRINKABLE
+            style: BodyWhite
+          icon:
+            spriteName: ui_drinkable                        

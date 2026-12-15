@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: porta_pod_y_cyberpunk_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 63e34d06931b01049a010147ed8c9cec, type: 3}
+  buildFile: {fileID: 4900000, guid: ba04207902fb0e044be2e72787390d9d, type: 3}
+  textures:
+  - {fileID: 2800000, guid: ddfacc8a0c9137c4abeea71b11eb35cf, type: 3}
+  homedirectory: Assets/anim/dlc3/skins/porta_pod_y_cyberpunk

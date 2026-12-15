@@ -1,0 +1,24 @@
+id: "Talkshow"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC3_TALKSHOW.TITLE
+requiredDlcIds:
+  - "DLC3_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_talkshow
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_TALKSHOW.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_TALKSHOW.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_talkshow
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC3_TALKSHOW.BODY.CONTAINER1
+          style: Body

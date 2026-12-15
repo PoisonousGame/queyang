@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: EffectPrefabs
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75ddc430419367adfe1965e3048a69af, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  DreamBubble: {fileID: 1709254077376921, guid: a5add67bf29fbf14e8339901e991294e, type: 2}
+  ThoughtBubble: {fileID: 1709254077376921, guid: aa27b96be410d5440803228060e1e6e2, type: 2}
+  ThoughtBubbleConvo: {fileID: 1709254077376921, guid: 8b75aa25fa25074498f1a60a3c6dffe2, type: 2}
+  MeteorBackground: {fileID: 1709254077376921, guid: b395380e8ba1745408f3aa90762321a7, type: 2}
+  SparkleStreakFX: {fileID: 1709254077376921, guid: 1469d827d9cb08b4386ac517d2902c3c, type: 2}
+  HappySingerFX: {fileID: 1709254077376921, guid: 19e7b670d2150da438c111ce090653db, type: 2}
+  HugFrenzyFX: {fileID: 1709254077376921, guid: c66f0f31119ec7744ab3ddf02504071e, type: 2}
+  GameplayEventDisplay: {fileID: 1709254077376921, guid: c9ce8e56033a5a9429e320ad4bd1b1cd, type: 2}
+  OpenTemporalTearBeam: {fileID: 1709254077376921, guid: 4bae7db7939070e4b9cab8b30bed1ef1, type: 2}
+  MissileSmokeTrailFX: {fileID: 1709254077376921, guid: 152b605050307734cbbd3281043724ff, type: 2}
+  LongRangeMissileSmokeTrailFX: {fileID: 1709254077376921, guid: 38da9322f4ed2fe4c824a51e23f10363, type: 2}
+  PlantPollinated: {fileID: 1709254077376921, guid: 9a03fcb30f79f694b90fe071352bd716, type: 2}

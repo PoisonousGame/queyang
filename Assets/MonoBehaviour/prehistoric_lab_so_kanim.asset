@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: prehistoric_lab_so_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 8d836e451b7a6f047b40c35bd38ffaaf, type: 3}
+  buildFile: {fileID: 4900000, guid: 45d07a45eef44264fa7d54b412584c49, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 5928507047211c64d8d443d8ca1d108a, type: 3}
+  homedirectory: Assets/anim/dlc4/clustermap/prehistoric_lab_so

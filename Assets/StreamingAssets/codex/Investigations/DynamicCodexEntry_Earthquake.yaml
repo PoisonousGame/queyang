@@ -1,0 +1,25 @@
+id: "Earthquake"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC2_EARTHQUAKE.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_earthquake
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_EARTHQUAKE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_EARTHQUAKE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_earthquake
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_EARTHQUAKE.BODY.CONTAINER1
+          style: Body

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: build_status_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: b006c0b543a59b6418d3a7abd507b70c, type: 3}
+  buildFile: {fileID: 4900000, guid: 7f46e71ec25be034eb62551075469e85, type: 3}
+  textures:
+  - {fileID: 2800000, guid: ae671cc4c06ce6644aad76a23bccc57c, type: 3}
+  homedirectory: Assets/anim/base/human/build_status

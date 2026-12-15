@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: gravestone_pet_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 58a20e89a02cab1469e4e6213f270033, type: 3}
+  buildFile: {fileID: 4900000, guid: a44aff6c9dd3dde47a7933dedf13d00c, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 4f56682e03c55cc449fe3cd5b3b982a3, type: 3}
+  homedirectory: Assets/anim/base/buildings/gravestone_pet

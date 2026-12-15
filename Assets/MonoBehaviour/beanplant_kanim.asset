@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: beanplant_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: ed74a495288c4cf4da8f67b93d0149f2, type: 3}
+  buildFile: {fileID: 4900000, guid: 311f6a5b54d31d54ab43afee01ecc39f, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 826407032d8a832429bae3c04d81b463, type: 3}
+  homedirectory: Assets/anim/base/plants/beanplant

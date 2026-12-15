@@ -1,0 +1,27 @@
+id: "MusselSprout"
+title: STRINGS.CODEX.MUSSELSPROUT.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.MUSSELSPROUT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.MUSSELSPROUT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.MUSSELSPROUT.BODY.CONTAINER1
+          style: Body

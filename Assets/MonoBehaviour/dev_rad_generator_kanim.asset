@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: dev_rad_generator_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 8ed3dcccd54e62c4caad36dce26b0b97, type: 3}
+  buildFile: {fileID: 4900000, guid: ea76c6334a3e2ee458d00989e54b8874, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 21746a366b9a60a4d82677d25c44a23a, type: 3}
+  homedirectory: Assets/anim/expansion1/buildings/dev_rad_generator

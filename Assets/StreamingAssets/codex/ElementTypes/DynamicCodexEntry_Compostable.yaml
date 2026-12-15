@@ -1,0 +1,36 @@
+id: "Compostable"
+title: STRINGS.MISC.TAGS.COMPOSTABLE
+category: "ELEMENTTYPES"
+parentId: "ELEMENTTYPES"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.COMPOSTABLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.COMPOSTABLE_SUBHEADER
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: COMPOST
+          preferredWidth: 128
+          preferredHeight: 128
+ #-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.COMPOSTABLE_DESC
+          style: Body
+      - !CodexElementCategoryList
+          categoryTag: Compostable
+
+contentMadeAndUsed:
+   - tag: Compostable

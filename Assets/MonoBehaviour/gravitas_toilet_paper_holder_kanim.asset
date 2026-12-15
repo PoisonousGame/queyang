@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: gravitas_toilet_paper_holder_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 5566f0fa9383e3f45bfa25c940cf67bf, type: 3}
+  buildFile: {fileID: 4900000, guid: 4611c7bb04270fd4b8d346304f228ba3, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 8f3319984e9366844848010fc5bd48ac, type: 3}
+  homedirectory: Assets/anim/base/buildings/gravitas_toilet_paper_holder

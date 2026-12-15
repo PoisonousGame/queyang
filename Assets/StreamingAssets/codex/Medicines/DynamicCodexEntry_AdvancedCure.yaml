@@ -1,0 +1,28 @@
+id: "AdvancedCure"
+title: STRINGS.CODEX.ADVANCEDCURE.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.ADVANCEDCURE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.ADVANCEDCURE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.ADVANCEDCURE.BODY.CONTAINER1
+          style: Body
+
+contentMadeAndUsed:
+  - tag: AdvancedCure

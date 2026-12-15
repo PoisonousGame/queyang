@@ -1,0 +1,28 @@
+id: "BasicCure"
+title: STRINGS.CODEX.BASICCURE.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BASICCURE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.BASICCURE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.BASICCURE.BODY.CONTAINER1
+          style: Body
+
+contentMadeAndUsed:
+  - tag: BasicCure

@@ -1,0 +1,41 @@
+id: "PINKROCK"
+title: STRINGS.CREATURES.SPECIES.PINKROCK.NAME
+
+requiredDlcIds:
+  - "DLC2_ID"
+  
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CREATURES.SPECIES.PINKROCK.NAME
+          style: Title
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: PinkRock
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+    content:
+      - !CodexText
+          stringKey: STRINGS.CREATURES.SPECIES.PINKROCK.DESC
+          style: Body
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+    content:
+      - !CodexText
+          stringKey: STRINGS.CREATURES.SPECIES.PINKROCK.CODEX
+          style: Body
+#-----------------------------
+
+contentMadeAndUsed:
+  - tag: PinkRock
+  - tag: PinkRock_Decor

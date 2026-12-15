@@ -1,0 +1,22 @@
+id: "SealSpecies"
+title: STRINGS.CODEX.SEAL.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEAL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEAL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEAL.BODY.CONTAINER1
+          style: Body

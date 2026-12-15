@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: rubber_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 11034d99f6cffd34aa5f302d84aadf6f, type: 3}
+  buildFile: {fileID: 4900000, guid: a3ad6700353c47d47be51c954ad11fef, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 911b9f59b0002c74fb8e23434a6b837e, type: 3}
+  homedirectory: Assets/anim/base/ore/rubber

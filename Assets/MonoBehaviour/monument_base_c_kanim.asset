@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: monument_base_c_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 9d9ebff85f2a628479ddbb7a0c9a876d, type: 3}
+  buildFile: {fileID: 4900000, guid: 16ad79b210e40c847b2f0485d80eec38, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c19ec3e6797739947bf8ea42c2f05494, type: 3}
+  homedirectory: Assets/anim/base/buildings/monument_base_c

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: starmap_space_junk_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 408e2f560e3a3994ab7a82926578c81a, type: 3}
+  buildFile: {fileID: 4900000, guid: 437aa0729b8be0d4c9042616ade25488, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c3cfe8b1d583c5944bdc8090f1f079df, type: 3}
+  homedirectory: Assets/anim/expansion1/skyboxes/starmap_space_junk

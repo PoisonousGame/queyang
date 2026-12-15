@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f71e77c94194e1a6aa77454832b7ecb, type: 3}
+  m_Name: Db
+  m_EditorClassIdentifier:
+  modifiersFile: {fileID: 4900000, guid: 54a4a50b3ee17004cb27d7edf338edd3, type: 3}
+  modifierInfos: {}
+  traits:
+    Name:
+    Id:
+    IdHash:
+      hash: 0
+    Disabled: 0
+  effects:
+    Name:
+    Id:
+    IdHash:
+      hash: 0
+    Disabled: 0
+  traitGroups:
+    Name:
+    Id:
+    IdHash:
+      hash: 0
+    Disabled: 0
+  researchTreeFileVanilla: {fileID: 4900000, guid: 1bd5c6d2df8533a488ca46812ae8bcb2, type: 3}
+  researchTreeFileExpansion1: {fileID: 4900000, guid: 578cceda99a8fc24eb5fdcceff60d0fc, type: 3}

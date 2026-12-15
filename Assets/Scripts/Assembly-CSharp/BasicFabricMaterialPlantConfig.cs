@@ -1,0 +1,58 @@
+using System.Collections.Generic;
+using STRINGS;
+using TUNING;
+using UnityEngine;
+
+public class BasicFabricMaterialPlantConfig : IEntityConfig
+{
+	public static string ID = "BasicFabricPlant";
+
+	public static string SEED_ID = "BasicFabricMaterialPlantSeed";
+
+	public const float WATER_RATE = 4f / 15f;
+
+	public GameObject CreatePrefab()
+	{
+		GameObject gameObject = EntityTemplates.CreatePlacedEntity(ID, STRINGS.CREATURES.SPECIES.BASICFABRICMATERIALPLANT.NAME, STRINGS.CREATURES.SPECIES.BASICFABRICMATERIALPLANT.DESC, 1f, decor: DECOR.BONUS.TIER0, anim: Assets.GetAnim("swampreed_kanim"), initialAnim: "idle_empty", sceneLayer: Grid.SceneLayer.BuildingBack, width: 1, height: 3);
+		EntityTemplates.ExtendEntityToBasicPlant(gameObject, 248.15f, 295.15f, 310.15f, 398.15f, crop_id: BasicFabricConfig.ID, safe_elements: new SimHashes[5]
+		{
+			SimHashes.Oxygen,
+			SimHashes.ContaminatedOxygen,
+			SimHashes.CarbonDioxide,
+			SimHashes.DirtyWater,
+			SimHashes.Water
+		}, pressure_sensitive: false, pressure_lethal_low: 0f, pressure_warning_low: 0.15f, can_drown: false, can_tinker: true, require_solid_tile: true, require_Backwall_Foundation: false, should_grow_old: true, max_age: 2400f, min_radiation: 0f, max_radiation: 4600f, baseTraitId: ID + "Original", baseTraitName: STRINGS.CREATURES.SPECIES.BASICFABRICMATERIALPLANT.NAME);
+		EntityTemplates.ExtendPlantToIrrigated(gameObject, new PlantElementAbsorber.ConsumeInfo[1]
+		{
+			new PlantElementAbsorber.ConsumeInfo
+			{
+				tag = GameTags.DirtyWater,
+				massConsumptionRate = 4f / 15f
+			}
+		});
+		gameObject.AddOrGet<StandardCropPlant>();
+		gameObject.AddOrGet<DirectlyEdiblePlant_Growth>();
+		gameObject.AddOrGet<LoopingSounds>();
+		IHasDlcRestrictions dlcRestrictions = this as IHasDlcRestrictions;
+		string sEED_ID = SEED_ID;
+		string name = STRINGS.CREATURES.SPECIES.SEEDS.BASICFABRICMATERIALPLANT.NAME;
+		string desc = STRINGS.CREATURES.SPECIES.SEEDS.BASICFABRICMATERIALPLANT.DESC;
+		KAnimFile anim = Assets.GetAnim("seed_swampreed_kanim");
+		List<Tag> additionalTags = new List<Tag> { GameTags.WaterSeed };
+		string domesticatedDescription = STRINGS.CREATURES.SPECIES.BASICFABRICMATERIALPLANT.DOMESTICATEDDESC;
+		GameObject seed = EntityTemplates.CreateAndRegisterSeedForPlant(gameObject, dlcRestrictions, SeedProducer.ProductionType.Harvest, sEED_ID, name, desc, anim, "object", 1, additionalTags, SingleEntityReceptacle.ReceptacleDirection.Top, default, 20, domesticatedDescription);
+		Assets.GetPrefab(SEED_ID).AddOrGet<CodexEntryRedirector>().CodexID = "BASICFABRICPLANT";
+		EntityTemplates.CreateAndRegisterPreviewForPlant(seed, ID + "_preview", Assets.GetAnim("swampreed_kanim"), "place", 1, 3);
+		SoundEventVolumeCache.instance.AddVolume("swampreed_kanim", "FabricPlant_grow", NOISE_POLLUTION.CREATURES.TIER3);
+		SoundEventVolumeCache.instance.AddVolume("swampreed_kanim", "FabricPlant_harvest", NOISE_POLLUTION.CREATURES.TIER3);
+		return gameObject;
+	}
+
+	public void OnPrefabInit(GameObject inst)
+	{
+	}
+
+	public void OnSpawn(GameObject inst)
+	{
+	}
+}

@@ -1,0 +1,22 @@
+id: "ParrotFishSpecies"
+title: STRINGS.CODEX.PARROTFISH.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.PARROTFISH.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.PARROTFISH.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.PARROTFISH.BODY.CONTAINER1
+          style: Body

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: airborne_critter_bait_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: b07d9a72625b912459481c3af60055d0, type: 3}
+  buildFile: {fileID: 4900000, guid: addc12606adc2b140acb9c8b5bdcd3d5, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 6eef82c5e358b504b8e6c7acc4e8df30, type: 3}
+  homedirectory: Assets/anim/base/buildings/airborne_critter_bait

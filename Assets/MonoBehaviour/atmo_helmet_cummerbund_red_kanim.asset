@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: atmo_helmet_cummerbund_red_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 0}
+  buildFile: {fileID: 4900000, guid: 09a5b4d4c152dc946adb4cdb823e1d47, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 11d456353b872714a8083f759bebbebf, type: 3}
+  homedirectory: Assets/anim/base/skins_atmosuits/atmo_helmet_cummerbund_red

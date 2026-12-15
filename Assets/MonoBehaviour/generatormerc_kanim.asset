@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: generatormerc_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 074a14870141a3349851167a7c380753, type: 3}
+  buildFile: {fileID: 4900000, guid: b6b3b20b36f7a96418ab81a98810bd86, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 7e8e041da346e5247af2fc46af3b76de, type: 3}
+  homedirectory: Assets/anim/base/buildings/generatormerc

@@ -1,0 +1,27 @@
+id: "FlyTrapPlant"
+title: STRINGS.CODEX.FLYTRAPPLANT.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FLYTRAPPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.FLYTRAPPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.FLYTRAPPLANT.BODY.CONTAINER1
+          style: Body

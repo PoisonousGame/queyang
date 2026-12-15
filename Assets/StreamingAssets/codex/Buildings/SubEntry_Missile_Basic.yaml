@@ -1,0 +1,29 @@
+id: "MissileBasic"
+title: STRINGS.ITEMS.MISSILE_BASIC.NAME
+parentEntryID: "MissileLauncher"
+layoutPriority: 1
+disabled: false
+contentContainers:
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: 
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.MISSILE_BASIC.NAME
+          style: Title
+      - !CodexDividerLine
+          preferredWidth: -1          
+      - !CodexImage
+          batchedAnimPrefabSourceID: MissileBasic
+
+          preferredHeight: 128
+          preferredWidth: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: 
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.MISSILE_BASIC.DESC
+          style: Body
+

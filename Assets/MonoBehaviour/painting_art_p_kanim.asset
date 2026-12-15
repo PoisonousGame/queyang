@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: painting_art_p_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: cfed9fb1d4ca1b04cb89e98ea96d20c8, type: 3}
+  buildFile: {fileID: 4900000, guid: d382ae3d41b1d6846a115842397d6b27, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c3480cf0b28979e4ba606ab6edfc683f, type: 3}
+  homedirectory: Assets/anim/base/skins/painting_art_p

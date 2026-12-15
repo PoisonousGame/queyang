@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73a87a4c3be26d00fa262763a1b0b249, type: 3}
+  m_Name: LightingSettings
+  m_EditorClassIdentifier:
+  UpdateLightSettings: 0
+  BloomScale: 1
+  LightColour:
+    serializedVersion: 2
+    rgba: 4285566097
+  GenericNormalNoise: {fileID: 2800000, guid: 0849b1716272076489c5a65a903e1a24, type: 3}
+  DigMapScale: 0.125
+  DigMapColour: {r: 0.6764706, g: 0.6764706, b: 0.6764706, a: 0}
+  DigDamageMap: {fileID: 2800000, guid: a9690d5fe93933147a2ef686db3851ac, type: 3}
+  StateTransitionMap: {fileID: 2800000, guid: 4f05495d36c099c4fb33d0359d0a1215, type: 3}
+  StateTransitionColor: {r: 0.5344828, g: 0.5344828, b: 0.5344828, a: 0.516}
+  StateTransitionUVScale: 5
+  StateTransitionUVOffsetRate: {x: 0, y: 0.05}
+  FallingSolidMap: {fileID: 2800000, guid: 8e532bedf5602f54b85442bf626b80c7, type: 3}
+  FallingSolidColor: {r: 0.53333336, g: 0.53333336, b: 0.53333336, a: 0.5176471}
+  FallingSolidUVScale: 5
+  FallingSolidUVOffsetRate: {x: 0.3, y: 0.025}
+  ShineCenter: {x: 0.5, y: 0.5}
+  ShineRange: {x: 0.2, y: 0.55}
+  ShineZoomSpeed: 0.1
+  WaterTrimColor: {r: 0.5, g: 0.5, b: 0.5, a: 0}
+  WaterTrimSize: 0.02
+  WaterAlphaTrimSize: 0.02
+  WaterAlphaThreshold: 0.37
+  WaterCubesAlphaThreshold: 0.4
+  WaterWaveAmplitude: 0.008
+  WaterWaveFrequency: 2
+  WaterWaveSpeed: 120
+  WaterDetailSpeed: 0.05
+  WaterDetailTiling: 0.02
+  WaterDetailTiling2: 0
+  WaterDetailDirection: {x: 1, y: 0.1}
+  WaterWaveAmplitude2: 0.0075
+  WaterWaveFrequency2: 3
+  WaterWaveSpeed2: -110
+  WaterCubeMapScale: 1
+  WaterColorScale: 0
+  WaterDistortionScaleStart: 0.01
+  WaterDistortionScaleEnd: 0.05
+  WaterDepthColorOpacityStart: 0.05
+  WaterDepthColorOpacityEnd: 0.68
+  LiquidMin: 0.5
+  LiquidMax: 1
+  LiquidCutoff: 0.6
+  LiquidTransparency: 0.55
+  LiquidAmountOffset: 0.75
+  LiquidMaxMass: 1000
+  GridLineWidth: 0.1
+  GridSize: 5
+  GridMaxIntensity: 20
+  GridMinIntensity: 2
+  GridColor: {r: 0.4502892, g: 0.43144464, b: 0.97794116, a: 0}
+  EdgeGlowCutoffStart: 0.2
+  EdgeGlowCutoffEnd: 0.1
+  EdgeGlowIntensity: 5
+  BackgroundLayers: 2
+  BackgroundBaseParallax: 0
+  BackgroundLayerParallax: 0
+  BackgroundDarkening: 1
+  BackgroundClip: 0.85
+  BackgroundUVScale: 1.1
+  substanceEdgeParameters:
+    intensity: 0.2
+    edgeIntensity: 1.7
+    directSunlightScale: 0.5
+    power: 3
+  tileEdgeParameters:
+    intensity: 0.48
+    edgeIntensity: 0.81
+    directSunlightScale: 0.3
+    power: 1.54
+  AnimIntensity: 0.8
+  GasMinOpacity: 1
+  GasMaxOpacity: 1
+  DarkenTints:
+  - {r: 0.8455882, g: 0.8455882, b: 0.8455882, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 0.8088235, b: 0.8088235, a: 1}
+  characterLighting:
+    litColour:
+      serializedVersion: 2
+      rgba: 4291885823
+    unlitColour:
+      serializedVersion: 2
+      rgba: 4290880934
+  BrightenOverlayColour: {r: 1, g: 0.93326575, b: 0.6544118, a: 1}
+  ColdColours:
+  - {r: 0.008772685, g: 0, b: 0.5965517, a: 0.553}
+  - {r: 0, g: 1, b: 0.7794118, a: 0.366}
+  - {r: 0.007352948, g: 0.6058606, b: 1, a: 0.091}
+  HotColours:
+  - {r: 0.4666667, g: 0.039215688, b: 0, a: 1}
+  - {r: 1, g: 0.3529412, b: 0, a: 0.372}
+  - {r: 0.8745099, g: 0, b: 0, a: 0}
+  TemperatureParallax: {x: 0, y: 0.2, z: 0.5, w: 0}
+  EmberTex: {fileID: 2800000, guid: fbc3b250bbc541045a49c5d1dc85a703, type: 3}
+  FrostTex: {fileID: 2800000, guid: 7e791e66566747d4882eb589eefa0462, type: 3}
+  Thermal1Tex: {fileID: 2800000, guid: 07d2e424e3eb63147a78e35595b418d9, type: 3}
+  Thermal2Tex: {fileID: 2800000, guid: c41658945e7defe4f8b35cd8a9353d27, type: 3}
+  ColdFGUVOffset: {x: -0.2, y: -0.2}
+  ColdMGUVOffset: {x: 0.05, y: -0.07}
+  ColdBGUVOffset: {x: -0.01, y: -0.02}
+  HotFGUVOffset: {x: 0.2, y: 0.5}
+  HotMGUVOffset: {x: -0.05, y: 0.07}
+  HotBGUVOffset: {x: 0.02, y: 0.02}
+  DustTex: {fileID: 2800000, guid: 8f9003aef99cc3240ba493ffa22334fb, type: 3}
+  DustColour: {r: 1, g: 0.9092059, b: 0.462, a: 0.347}
+  DustScale: 36
+  DustMovement: {x: 20, y: 10, z: 8}
+  ShowGas: 1
+  ShowTemperature: 1
+  ShowDust: 1
+  ShowShadow: 1
+  HeatHazeParameters: {x: 5, y: 5, z: 500, w: 500}
+  HeatHazeTexture: {fileID: 2800000, guid: ce5291ca5405f0c419cb38bf24b582aa, type: 3}
+  WorldZoneGasBlend: 0.1
+  WorldZoneLiquidBlend: 0.1
+  WorldZoneForegroundBlend: 0.4
+  WorldZoneSimpleAnimBlend: 0.1
+  WorldZoneAnimBlend: 0.2
+  SmokeDamageTint:
+    serializedVersion: 2
+    rgba: 4294967295
+  BuildingDamagedTex: {fileID: 2800000, guid: b83d274b355d54145bc0261b6315fce7, type: 3}
+  BuildingDamagedUVParameters: {x: 50, y: 60, z: 0, w: 0}
+  DiseaseOverlayTex: {fileID: 2800000, guid: e062b66780267df438a164d2c8edaafa, type: 3}
+  DiseaseOverlayTexInfo: {x: 0.15, y: 0.15, z: 0, w: 0}
+  GasConduit:
+    renderMesh: 1
+    size: 0.8
+    spriteCount: 6
+    framesPerSecond: 10
+    backgroundTexture: {fileID: 2800000, guid: 937d66f0d4ab69245992132f420dd821, type: 3}
+    foregroundTexture: {fileID: 2800000, guid: 5062b4d54ca535245940a4c9147332a9, type: 3}
+  LiquidConduit:
+    renderMesh: 1
+    size: 0.8
+    spriteCount: 6
+    framesPerSecond: 10
+    backgroundTexture: {fileID: 2800000, guid: ed1b28366a4b36648b44f499eb730a0c, type: 3}
+    foregroundTexture: {fileID: 2800000, guid: f5a627b814092e041b793c90d0997c00, type: 3}
+  SolidConduit:
+    renderMesh: 1
+    size: 0.8
+    spriteCount: 1
+    framesPerSecond: 1
+    backgroundTexture: {fileID: 2800000, guid: ed1b28366a4b36648b44f499eb730a0c, type: 3}
+    foregroundTexture: {fileID: 2800000, guid: 240721c42ef40ea40898929057d4b446, type: 3}
+  ShowRadiation: 1
+  Radiation1Tex: {fileID: 2800000, guid: 1bdf0463eafa9e44387d687f68d28fcb, type: 3}
+  Radiation2Tex: {fileID: 2800000, guid: 89c94973d7c373f4ca69ff5fc6e60f0e, type: 3}
+  Radiation3Tex: {fileID: 2800000, guid: a607706665c7215499dab4ebb9d022c0, type: 3}
+  Radiation4Tex: {fileID: 2800000, guid: 6b9047e6c89dabb4cae6eaaabd98b7d8, type: 3}
+  NoiseTex: {fileID: 2800000, guid: 478b03e26bb752a4ebc208d0a6fd835e, type: 3}
+  RadColor: {r: 0, g: 1, b: 0.010565996, a: 0.31764707}
+  Rad1UVOffset: {x: 0.2, y: 0.2}
+  Rad2UVOffset: {x: -0.2, y: 0.2}
+  Rad3UVOffset: {x: 0.2, y: -0.2}
+  Rad4UVOffset: {x: -0.2, y: -0.2}
+  RadUVScales: {x: 0.4, y: 0.4, z: 0.4, w: 0.4}
+  Rad1Range: {x: 0, y: 150}
+  Rad2Range: {x: 150, y: 500}
+  Rad3Range: {x: 500, y: 5000}
+  Rad4Range: {x: 0, y: 0}

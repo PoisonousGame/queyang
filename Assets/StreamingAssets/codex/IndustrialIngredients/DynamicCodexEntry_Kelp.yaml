@@ -1,0 +1,34 @@
+id: "Kelp"
+title: STRINGS.CODEX.KELP.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.KELP.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.KELP.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: KELP
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.KELP.BODY.CONTAINER1
+          style: Body
+          
+contentMadeAndUsed:
+  - tag: Kelp

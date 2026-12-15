@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: Sounds
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbf3bfa263248e8975c98042e3b7d2e6, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  BlowUp_Generic: {fileID: 0}
+  Build_Generic: {fileID: 0}
+  InUse_Fabricator: {fileID: 0}
+  InUse_OxygenGenerator: {fileID: 0}
+  Place_OreOnSite: {fileID: 0}
+  Footstep_rock: {fileID: 0}
+  Ice_crack: {fileID: 0}
+  BuildingPowerOn: {fileID: 0}
+  ElectricGridOverload: {fileID: 0}
+  IngameMusic: {fileID: 0}
+  OreSplashSounds:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  BlowUp_GenericMigrated:
+    Guid:
+      Data1: -888512605
+      Data2: 1083530761
+      Data3: 1648947589
+      Data4: 2005157469
+  Build_GenericMigrated:
+    Guid:
+      Data1: -717309725
+      Data2: 1189956215
+      Data3: -532075638
+      Data4: -1015934853
+  InUse_FabricatorMigrated:
+    Guid:
+      Data1: -1651352470
+      Data2: 1318925076
+      Data3: -430896226
+      Data4: 1288321889
+  InUse_OxygenGeneratorMigrated:
+    Guid:
+      Data1: 1784657570
+      Data2: 1193544757
+      Data3: 620057005
+      Data4: -761509493
+  Place_OreOnSiteMigrated:
+    Guid:
+      Data1: 784040162
+      Data2: 1304504883
+      Data3: -945732713
+      Data4: -362989226
+  Footstep_rockMigrated:
+    Guid:
+      Data1: -169395061
+      Data2: 1106824666
+      Data3: -99704689
+      Data4: 198443859
+  Ice_crackMigrated:
+    Guid:
+      Data1: -1656328292
+      Data2: 1091185271
+      Data3: 1062972325
+      Data4: 345557976
+  BuildingPowerOnMigrated:
+    Guid:
+      Data1: -1244115456
+      Data2: 1123900516
+      Data3: 670508700
+      Data4: 916467950
+  ElectricGridOverloadMigrated:
+    Guid:
+      Data1: 1206751387
+      Data2: 1277868151
+      Data3: -1162858314
+      Data4: -1321593400
+  IngameMusicMigrated:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+  OreSplashSoundsMigrated:
+  - Guid:
+      Data1: 82476739
+      Data2: 1260706021
+      Data3: -1497186162
+      Data4: 956412058
+  - Guid:
+      Data1: 1938463956
+      Data2: 1101012433
+      Data3: -1703563873
+      Data4: -2126958739
+  - Guid:
+      Data1: 1217596434
+      Data2: 1159313897
+      Data3: -1692928377
+      Data4: -791611578
+  - Guid:
+      Data1: -468887939
+      Data2: 1094785622
+      Data3: 1534448034
+      Data4: 2108920379
+  - Guid:
+      Data1: -468887939
+      Data2: 1094785622
+      Data3: 1534448034
+      Data4: 2108920379
+  - Guid:
+      Data1: -468887939
+      Data2: 1094785622
+      Data3: 1534448034
+      Data4: 2108920379

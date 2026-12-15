@@ -1,0 +1,26 @@
+public enum SolidAmbienceType
+{
+	None = -1,
+	RawRock = 0,
+	RawMetal = 1,
+	RefinedMetal = 2,
+	Tile = 3,
+	Unobtanium = 4,
+	Dirt = 5,
+	Algae = 6,
+	SlimeMold = 7,
+	Ice = 8,
+	Sand = 9,
+	CrushedIce = 10,
+	Salt = 11,
+	Rust = 12,
+	UraniumOre = 13,
+	Mud = 14,
+	ToxicMud = 15,
+	Snow = 16,
+	Cinnabar = 17,
+	Gunk = 18,
+	Shale = 19,
+	Iridium = 20,
+	NumTypes = 21
+}

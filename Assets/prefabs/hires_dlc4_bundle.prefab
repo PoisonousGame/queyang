@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  m_Layer: 0
+  m_Name: hires_dlc4_bundle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd68e5e7bf70960e3e8682d7889f129f, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  HiResTextures:
+  - {fileID: 2800000, guid: 67c24a165a729a84191ce9986f790ec0, type: 3}
+  - {fileID: 2800000, guid: a0e0e5f051bdd0e46a75378619b31334, type: 3}
+  - {fileID: 2800000, guid: 430af577f92b08545af29ef3732dc7a2, type: 3}
+  - {fileID: 2800000, guid: 5311f959cbb975240934b05cd5501156, type: 3}
+  - {fileID: 2800000, guid: fdb80b354c6548549ab5073a984ad39c, type: 3}
+  - {fileID: 2800000, guid: 307e8f5b0ee7b2449aefc85edc0f9816, type: 3}
+  - {fileID: 2800000, guid: 827543af66524c74ebb6fe40d386b333, type: 3}
+  - {fileID: 2800000, guid: 65f306f0397576043ba7a22141409863, type: 3}
+  - {fileID: 2800000, guid: 9a3ca0e7dfc6a31408df062598b9355b, type: 3}
+  - {fileID: 2800000, guid: 475d08290e73cf648965930c4ede7f11, type: 3}
+  - {fileID: 2800000, guid: c986e2f8b137cc643b1acd8d4ff980d2, type: 3}
+  - {fileID: 2800000, guid: 924772985c178aa4f916f2c61de7e591, type: 3}
+  - {fileID: 2800000, guid: fe47a9ee34a07ac4a8ce826661c3338f, type: 3}
+  - {fileID: 2800000, guid: 93a426b920092f642a6e7d0c0d388366, type: 3}
+  - {fileID: 2800000, guid: ea32ca990c2c2904392a4f0101f101d3, type: 3}
+  - {fileID: 2800000, guid: 1ec7236e0b5d7764cba70c772082b44f, type: 3}
+  - {fileID: 2800000, guid: 507386f38c3f4f64b8bdc9dad3d6c10f, type: 3}
+  - {fileID: 2800000, guid: 092c43dc26e3efd4088c127608dfa9d2, type: 3}
+  - {fileID: 2800000, guid: d824c3623978eaf458acf110a170d9d7, type: 3}
+  - {fileID: 2800000, guid: 72c2ae92007a73d44b859b7936a1522f, type: 3}
+  - {fileID: 2800000, guid: d35cf12fecab10248abd2c2a48e9ade7, type: 3}
+  - {fileID: 2800000, guid: 90b0c1f5bd01c7643a769577a2c06637, type: 3}
+  - {fileID: 2800000, guid: 5e1b6f680bb0a2543afe91fdb792f157, type: 3}
+  - {fileID: 2800000, guid: 85bae1783f329664aa25bcef47f5a4e7, type: 3}
+  - {fileID: 2800000, guid: f20676d555775174081960a86ff07ba5, type: 3}
+  - {fileID: 2800000, guid: 0615bba340c21b74c862ac0b369076e8, type: 3}
+  - {fileID: 2800000, guid: 3ce1d2a81264c4747b430615c008ef32, type: 3}
+  - {fileID: 2800000, guid: ceb6e2e5ac42e1a4e9574c82be71ff8f, type: 3}
+  - {fileID: 2800000, guid: 2f727ef86ddab464bacea2c6fc4309c4, type: 3}
+  - {fileID: 2800000, guid: 098a6d013702f1849bee0d7ea1a8b1fe, type: 3}
+  - {fileID: 2800000, guid: 316a515f0a59cb741b5fade6bce966bf, type: 3}
+  - {fileID: 2800000, guid: b14968ca24edb32439e7f024110e661f, type: 3}
+  - {fileID: 2800000, guid: 994ac6dd291da414688d4cbd49c783e8, type: 3}
+  - {fileID: 2800000, guid: f972030e09deefe4bb02ca1449c1fb01, type: 3}
+  - {fileID: 2800000, guid: 25b8f1bd45b759a4e80d408e0c50e49c, type: 3}
+  - {fileID: 2800000, guid: e183150714a7f464ea76edfc25bd95fe, type: 3}
+  - {fileID: 2800000, guid: 63640e342bfbd4942aa41c49a58c9033, type: 3}
+  - {fileID: 2800000, guid: f9bfad2937746ec43955e35c7707e78d, type: 3}

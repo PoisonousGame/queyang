@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: body_cook_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: d5247eaa774679346ace4676d5d5ce13, type: 3}
+  buildFile: {fileID: 4900000, guid: f70985f052126bc4b8da00ffb5e16d39, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 9365439c822b6f14a93cef2e1153d6b2, type: 3}
+  homedirectory: Assets/anim/base/builds/body_cook

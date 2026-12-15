@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: satellite2_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: de2a94c471681eb49bc586e197da3f06, type: 3}
+  buildFile: {fileID: 4900000, guid: e4175008d7e3adf4da65fdc9bc11c282, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 1481083e4f0d5a34798f99cf4087e33e, type: 3}
+  homedirectory: Assets/anim/base/buildings/satellite2

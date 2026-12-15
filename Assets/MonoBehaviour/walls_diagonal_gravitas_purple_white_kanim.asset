@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_diagonal_gravitas_purple_white_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 78dc80396b3b66040ae3a89aeb7492a7, type: 3}
+  buildFile: {fileID: 4900000, guid: 1035f9f351c0b6c418fd68a83d5fc480, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 548d98995bb6d5741a2648b2cc6b792c, type: 3}
+  homedirectory: Assets/anim/base/buildings/walls_diagonal_gravitas_purple_white

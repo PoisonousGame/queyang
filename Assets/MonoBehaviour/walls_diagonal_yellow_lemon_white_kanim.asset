@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_diagonal_yellow_lemon_white_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: ee60a62d7f1eb684781cf7892a3e0f7a, type: 3}
+  buildFile: {fileID: 4900000, guid: ab337f45ce7f006468ca564490b85349, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 1ed368ccae52a0d469de35528d8a91ba, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_diagonal_yellow_lemon_white

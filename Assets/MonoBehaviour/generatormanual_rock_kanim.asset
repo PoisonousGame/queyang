@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: generatormanual_rock_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 2ce860b872294e34f85eabb82440f7a3, type: 3}
+  buildFile: {fileID: 4900000, guid: c57e4284ee78e89448bc634ca1bb245a, type: 3}
+  textures:
+  - {fileID: 2800000, guid: fa950b7ee04911d4891ed523528b7bf6, type: 3}
+  homedirectory: Assets/anim/dlc4/skins/generatormanual_rock

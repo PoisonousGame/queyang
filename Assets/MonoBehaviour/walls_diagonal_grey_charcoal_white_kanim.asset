@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_diagonal_grey_charcoal_white_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 9a9e441b7c8307a4c8e24a4e23e40b24, type: 3}
+  buildFile: {fileID: 4900000, guid: 0c9ae675d12ef9c4092d4cc7d3d4330d, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 978110e777789124290f419018aa9aee, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_diagonal_grey_charcoal_white

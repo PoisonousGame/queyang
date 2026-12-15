@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: dig_rock_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 5a93e0a9c18823b4a8c92c82219a88c4, type: 3}
+  buildFile: {fileID: 4900000, guid: 3ffb2bf40a15dd8409815049d4e87e96, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 343b641b9f8e9a249bdf7ceff8444987, type: 3}
+  homedirectory: Assets/anim/base/FX/dig_rock

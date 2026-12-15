@@ -1,0 +1,26 @@
+id: "Reminder"
+title: STRINGS.LORE.BUILDINGS.SET_OBJECT.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: misc_reminder
+    content:
+      - !CodexText
+          stringKey: STRINGS.LORE.BUILDINGS.SET_OBJECT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.LORE.BUILDINGS.SET_OBJECT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: misc_reminder
+    content:
+      - !CodexText
+          stringKey: STRINGS.LORE.BUILDINGS.SET_OBJECT.BODY.CONTAINER1
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.LORE.BUILDINGS.SET_OBJECT.BODY.SIGNATURE1
+          style: Body

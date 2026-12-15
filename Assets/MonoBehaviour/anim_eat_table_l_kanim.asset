@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: anim_eat_table_l_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: ac7b2aa241d4fc343b040266995e32be, type: 3}
+  buildFile: {fileID: 4900000, guid: 396d16a1987d220418c72af919d83a0c, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 1ef658e581649eb4299d391ecf0ba589, type: 3}
+  homedirectory: Assets/anim/base/human/anim_eat_table_l

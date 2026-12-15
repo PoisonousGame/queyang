@@ -1,0 +1,22 @@
+id: "SeahorseSpecies"
+title: STRINGS.CODEX.SEAHORSE.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEAHORSE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEAHORSE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEAHORSE.BODY.CONTAINER1
+          style: Body

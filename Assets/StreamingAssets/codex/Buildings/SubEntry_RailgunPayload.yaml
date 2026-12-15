@@ -1,0 +1,31 @@
+id: "RAILGUNPAYLOAD"
+title: STRINGS.ITEMS.RAILGUNPAYLOAD.NAME
+parentEntryID: "Railgun"
+layoutPriority: 2
+disabled: false
+contentContainers:
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: 
+    content:
+      - !CodexSpacer
+          preferredWidth: -1
+          preferredHeight: 24
+      - !CodexText
+          stringKey: STRINGS.ITEMS.RAILGUNPAYLOAD.NAME
+          style: Title
+      - !CodexDividerLine
+          preferredWidth: -1          
+      - !CodexImage
+          spriteName: railgun_capsule
+          preferredHeight: 128
+          preferredWidth: 128          
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: 
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.RAILGUNPAYLOAD.DESC
+          style: Body
+

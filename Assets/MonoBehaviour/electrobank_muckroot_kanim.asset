@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: electrobank_muckroot_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 2e14bb7b4a4435f4492c0995e1b98bd0, type: 3}
+  buildFile: {fileID: 4900000, guid: d80ad26cd7efcf640b8748fb2f3cd97a, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 9e2e448600946804abaf6b42c49b9cbc, type: 3}
+  homedirectory: Assets/anim/dlc3/objects/electrobank_muckroot

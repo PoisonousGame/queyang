@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: bleach_stone_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 44b6a2376b5fee04098637e6542d8759, type: 3}
+  buildFile: {fileID: 4900000, guid: 8ffe40b32b9bd974f9653b96d25b8560, type: 3}
+  textures:
+  - {fileID: 2800000, guid: bdb63f6dd635b0b438b7e30d8525477f, type: 3}
+  homedirectory: Assets/anim/base/ore/bleach_stone

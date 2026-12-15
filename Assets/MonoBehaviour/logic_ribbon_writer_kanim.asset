@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: logic_ribbon_writer_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 78ed071709f38894b8d0f11ae808a9dc, type: 3}
+  buildFile: {fileID: 4900000, guid: 654bfd12e95b1de458db53401b7c07b6, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 0f88617a0eb5f9c4698ccd189c055667, type: 3}
+  homedirectory: Assets/anim/base/buildings/logic_ribbon_writer

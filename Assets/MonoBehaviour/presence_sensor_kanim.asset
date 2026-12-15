@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: presence_sensor_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: f651ac7efb7232d4790786b7b173baa6, type: 3}
+  buildFile: {fileID: 4900000, guid: 0b7c333257f21804a91a937f7d15446b, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 69ffa87f2866c3d428a7fc8adca2f945, type: 3}
+  homedirectory: Assets/anim/base/buildings/presence_sensor

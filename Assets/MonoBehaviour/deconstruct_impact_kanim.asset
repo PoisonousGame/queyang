@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: deconstruct_impact_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 398eb1a30294744459ecab1eb48674ac, type: 3}
+  buildFile: {fileID: 4900000, guid: 94f1d8261909cd0478ad35c0fa4c1330, type: 3}
+  textures:
+  - {fileID: 2800000, guid: af191365423e77f4483d3d504fde5e76, type: 3}
+  homedirectory: Assets/anim/base/FX/deconstruct_impact

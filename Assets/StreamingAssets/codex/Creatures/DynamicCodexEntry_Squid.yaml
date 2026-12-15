@@ -1,0 +1,22 @@
+id: "SquidSpecies"
+title: STRINGS.CODEX.SQUID.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SQUID.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.SQUID.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SQUID.BODY.CONTAINER1
+          style: Body

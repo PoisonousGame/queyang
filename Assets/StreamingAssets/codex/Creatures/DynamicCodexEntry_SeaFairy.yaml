@@ -1,0 +1,22 @@
+id: "SeaFairySpecies"
+title: STRINGS.CODEX.SEATURTLE.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEAFAIRY.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEAFAIRY.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEAFAIRY.BODY.CONTAINER1
+          style: Body

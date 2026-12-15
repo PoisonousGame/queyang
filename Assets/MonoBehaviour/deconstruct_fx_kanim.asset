@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: deconstruct_fx_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 8e51c8727ec78354fa2b2d1c40fcab66, type: 3}
+  buildFile: {fileID: 4900000, guid: df6a4818d13a27b4eac4ab0cd63f6eec, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 0e5782f932a042f43ae573e040ad4cdb, type: 3}
+  homedirectory: Assets/anim/base/FX/deconstruct_fx

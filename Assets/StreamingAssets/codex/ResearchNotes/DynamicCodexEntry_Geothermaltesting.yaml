@@ -1,0 +1,25 @@
+id: "GeothermalInputs"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC2_GEOTHERMALTESTING.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_geoinputs 
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_GEOTHERMALTESTING.TITLE 
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_GEOTHERMALTESTING.SUBTITLE 
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_geoinputs
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_GEOTHERMALTESTING.BODY.CONTAINER1
+          style: Body

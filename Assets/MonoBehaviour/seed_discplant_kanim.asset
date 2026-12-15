@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: seed_discplant_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 3dc998b74b3aa0048879f2b80722a3d9, type: 3}
+  buildFile: {fileID: 4900000, guid: c3c9369f806779b48961c407af4dba0e, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c0d8557a504bf61459f6a06403c151c3, type: 3}
+  homedirectory: Assets/anim/dlc4/seeds/seed_discplant

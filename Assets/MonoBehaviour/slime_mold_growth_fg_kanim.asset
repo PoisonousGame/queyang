@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: slime_mold_growth_fg_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 47f88db71c515e0418d3ad502c38ae31, type: 3}
+  buildFile: {fileID: 4900000, guid: 9dc5a2a5435899044910c665f64830dd, type: 3}
+  textures:
+  - {fileID: 2800000, guid: d22e5f440c405fd478f8e60cd5e5c1c5, type: 3}
+  homedirectory: Assets/anim/base/FX/slime_mold_growth_fg

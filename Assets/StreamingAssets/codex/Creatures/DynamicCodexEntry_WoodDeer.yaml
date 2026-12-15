@@ -1,0 +1,22 @@
+id: "DeerSpecies"
+title: STRINGS.CODEX.DEERSPECIES.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEERSPECIES.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEERSPECIES.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DEERSPECIES.BODY.CONTAINER1
+          style: Body

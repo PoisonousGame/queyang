@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 881afc947c5649be52cc3dd496f9a4c6, type: 3}
+  m_Name: tiles_mesh_spec
+  m_EditorClassIdentifier:
+  sourceReference: []
+  texture: {fileID: 2800000, guid: 6b72f9d415740464f88783d509d363ce, type: 3}
+  scaleFactor: 1
+  mipPaddingPixels: 64
+  tileDimension: 256
+  onlyRebuildSelfNamedFolder: 1
+  items:
+  - name: tiles_mesh_spec/00000000_01011010.png
+    uvBox: {x: 0.0078125, y: 0.9921875, z: 0.1953125, w: 0.8046875}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/00000010_01011000.png
+    uvBox: {x: 0.2109375, y: 0.9921875, z: 0.3984375, w: 0.8046875}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/00001000_01010010.png
+    uvBox: {x: 0.4140625, y: 0.9921875, z: 0.6015625, w: 0.8046875}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/00001010_01010000.png
+    uvBox: {x: 0.6171875, y: 0.9921875, z: 0.8046875, w: 0.8046875}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/00010000_01001010.png
+    uvBox: {x: 0.0078125, y: 0.7890625, z: 0.1953125, w: 0.6015625}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/00010010_01001000.png
+    uvBox: {x: 0.2109375, y: 0.7890625, z: 0.3984375, w: 0.6015625}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/00011000_01000010.png
+    uvBox: {x: 0.4140625, y: 0.7890625, z: 0.6015625, w: 0.6015625}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/00011010_01000000.png
+    uvBox: {x: 0.6171875, y: 0.7890625, z: 0.8046875, w: 0.6015625}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/01000000_00011010.png
+    uvBox: {x: 0.0078125, y: 0.5859375, z: 0.1953125, w: 0.3984375}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/01000010_00011000.png
+    uvBox: {x: 0.2109375, y: 0.5859375, z: 0.3984375, w: 0.3984375}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/01001000_00010010.png
+    uvBox: {x: 0.4140625, y: 0.5859375, z: 0.6015625, w: 0.3984375}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/01001010_00010000.png
+    uvBox: {x: 0.6171875, y: 0.5859375, z: 0.8046875, w: 0.3984375}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/01010000_00001010.png
+    uvBox: {x: 0.0078125, y: 0.3828125, z: 0.1953125, w: 0.1953125}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/01010010_00001000.png
+    uvBox: {x: 0.2109375, y: 0.3828125, z: 0.3984375, w: 0.1953125}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/01011000_00000010.png
+    uvBox: {x: 0.4140625, y: 0.3828125, z: 0.6015625, w: 0.1953125}
+    vertices: []
+    uvs: []
+    indices:
+  - name: tiles_mesh_spec/01011010_00000000.png
+    uvBox: {x: 0.6171875, y: 0.3828125, z: 0.8046875, w: 0.1953125}
+    vertices: []
+    uvs: []
+    indices:

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: conveyorbelt_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: e0861b0b9445fd14c91a036144156675, type: 3}
+  buildFile: {fileID: 4900000, guid: 423ab3a0405e7a447a61fb5e87f75efc, type: 3}
+  textures:
+  - {fileID: 2800000, guid: b309d5322162f7c42b39dd51dd5269a4, type: 3}
+  homedirectory: Assets/anim/base/buildings/conveyorbelt

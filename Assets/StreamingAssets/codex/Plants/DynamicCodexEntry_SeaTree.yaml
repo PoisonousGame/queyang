@@ -1,0 +1,29 @@
+id: "SeaTree"
+title: STRINGS.CODEX.SEATREE.TITLE
+
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEATREE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEATREE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEATREE.BODY.CONTAINER1
+          style: Body
+          

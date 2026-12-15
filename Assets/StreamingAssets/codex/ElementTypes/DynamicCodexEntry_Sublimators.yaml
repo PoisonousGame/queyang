@@ -1,0 +1,36 @@
+id: "Sublimating"
+title: STRINGS.MISC.TAGS.SUBLIMATING
+category: "ELEMENTTYPES"
+parentId: "ELEMENTTYPES"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.SUBLIMATING
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.SUBLIMATING_SUBHEADER
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          spriteName: ui_sublimators
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.SUBLIMATING_DESC
+          style: Body
+      - !CodexElementCategoryList
+          categoryTag: Sublimating
+
+contentMadeAndUsed:
+   - tag: Sublimating

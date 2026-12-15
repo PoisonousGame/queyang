@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: research_unlock_dino_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 3be1a311193184f46a7a05da8d50b9dd, type: 3}
+  buildFile: {fileID: 4900000, guid: 73ab6736e2a1ae44e9594ede3c2a0cf2, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 24e6b92fc20709041b1f8d41e57f0fd3, type: 3}
+  homedirectory: Assets/anim/dlc4/buildings/research_unlock_dino

@@ -1,0 +1,37 @@
+id: "LubricatingOil"
+title: STRINGS.MISC.TAGS.LUBRICATINGOIL
+category: "ELEMENTTYPES"
+parentId: "ELEMENTTYPES"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.LUBRICATINGOIL
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.ITEMS.LUBRICATIONSTICK.SUBHEADER
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          spriteName: ui_gear_oil
+          preferredWidth: 128
+          preferredHeight: 128
+ #-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.MISC.TAGS.LUBRICATINGOIL_DESC
+          style: Body
+      - !CodexElementCategoryList
+          categoryTag: LUBRICATINGOIL
+
+
+contentMadeAndUsed:
+   - tag: LubricatingOil

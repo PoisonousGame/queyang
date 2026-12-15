@@ -1,0 +1,25 @@
+id: "SnailSpecies"
+title: STRINGS.CODEX.SNAIL.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SNAIL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.SNAIL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SNAIL.BODY.CONTAINER1
+          style: Body
+      - !CodexText
+          stringKey: STRINGS.CODEX.SNAIL.BODY.CONTAINER2
+          style: Body

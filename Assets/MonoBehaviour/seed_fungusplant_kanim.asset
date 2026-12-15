@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: seed_fungusplant_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: b798ba186cf47d04794585b8cda7eca3, type: 3}
+  buildFile: {fileID: 4900000, guid: 69a48b1b9de736e439cae7117f4ffaa2, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 4c13cd75af1f5a04fb0ca7f2a0cd19ea, type: 3}
+  homedirectory: Assets/anim/base/seeds/seed_fungusplant

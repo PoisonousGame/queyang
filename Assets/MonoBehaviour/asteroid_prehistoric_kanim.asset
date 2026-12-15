@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: asteroid_prehistoric_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: f8c204e78944f9d4ea04385aa5170f95, type: 3}
+  buildFile: {fileID: 4900000, guid: 440d1a00683216c46aed36777df9a1c8, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 240775e3519340e4da1c3c6d8bc24d6f, type: 3}
+  homedirectory: Assets/anim/dlc4/clustermap/asteroid_prehistoric

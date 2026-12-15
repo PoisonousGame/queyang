@@ -1,0 +1,41 @@
+id: "PowerStationTools"
+title: STRINGS.CODEX.POWER_STATION_TOOLS.TITLE
+requiredDlcIds:
+  - "DLC3_ID"
+  
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.POWER_STATION_TOOLS.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.POWER_STATION_TOOLS.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexImage
+          batchedAnimPrefabSourceID: PowerStationTools
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.POWER_STATION_TOOLS.BODY.CONTAINER1
+          style: Body
+
+      #- ImageExample:
+      #  type: Image
+      #  properties:
+      #    spriteName: ONI_logo
+      #
+      #    preferredHeight: 128
+
+contentMadeAndUsed:
+  - tag: PowerStationTools

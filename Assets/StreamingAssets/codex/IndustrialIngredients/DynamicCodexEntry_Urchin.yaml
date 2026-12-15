@@ -1,0 +1,32 @@
+id: "Urchin"
+title: STRINGS.CODEX.URCHIN.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+  
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.URCHIN.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.URCHIN.SUBTITLE
+          style: Subtitle
+
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexText
+          stringKey: STRINGS.CODEX.URCHIN.BODY.CONTAINER1
+          style: Body
+
+      - !CodexImage
+          batchedAnimPrefabSourceID: URCHIN
+          preferredWidth: 128
+          preferredHeight: 128
+#-----------------------------
+
+contentMadeAndUsed:
+  - tag: Urchin

@@ -1,0 +1,22 @@
+id: "SeaTurtleSpecies"
+title: STRINGS.CODEX.SEATURTLE.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEATURTLE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEATURTLE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SEATURTLE.BODY.CONTAINER1
+          style: Body

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: rocket_solid_booster_bg_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 9fb0b7c84eed7eb4a9d11926c8fffbcf, type: 3}
+  buildFile: {fileID: 4900000, guid: 0864a41a2b6259e4baceb40d651bf2e7, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 9f9ccc79976f260449118784b62a4a87, type: 3}
+  homedirectory: Assets/anim/base/buildings/rocket_solid_booster_bg

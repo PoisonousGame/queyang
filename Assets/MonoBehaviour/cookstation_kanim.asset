@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: cookstation_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: bea7b74a2726ae0449222a7d80a642bd, type: 3}
+  buildFile: {fileID: 4900000, guid: 8e47308302b5d134288dba9f86150668, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 3dbe30f5d28a02042976b8acbee74b61, type: 3}
+  homedirectory: Assets/anim/base/buildings/cookstation

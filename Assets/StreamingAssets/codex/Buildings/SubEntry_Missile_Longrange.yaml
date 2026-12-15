@@ -1,0 +1,29 @@
+id: "MissileLongrange"
+title: STRINGS.ITEMS.MISSILE_LONGRANGE.NAME
+parentEntryID: "MissileLauncher"
+layoutPriority: 2
+disabled: false
+contentContainers:
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: 
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.MISSILE_LONGRANGE.NAME
+          style: Title
+      - !CodexDividerLine
+          preferredWidth: -1          
+      - !CodexImage
+          batchedAnimPrefabSourceID: MissileLongRange
+
+          preferredHeight: 128
+          preferredWidth: 128
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: 
+    content:
+      - !CodexText
+          stringKey: STRINGS.ITEMS.MISSILE_LONGRANGE.DESC
+          style: Body
+

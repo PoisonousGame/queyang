@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: relocator_pickup_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 447f517f6aea384409432c793ede9770, type: 3}
+  buildFile: {fileID: 4900000, guid: abceb3171060a6d4da827e55a9634dbc, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 3fb0e2f9c10d588498b5e7b9977ef88d, type: 3}
+  homedirectory: Assets/anim/base/buildings/relocator_pickup

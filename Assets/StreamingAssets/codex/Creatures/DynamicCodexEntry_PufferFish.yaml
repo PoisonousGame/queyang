@@ -1,0 +1,22 @@
+id: "PufferFishSpecies"
+title: STRINGS.CODEX.PUFFERFISH.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.PUFFERFISH.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.PUFFERFISH.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.PUFFERFISH.BODY.CONTAINER1
+          style: Body

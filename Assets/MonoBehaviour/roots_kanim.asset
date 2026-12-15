@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: roots_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 3871f5657df90234c8e911c5b3e6d911, type: 3}
+  buildFile: {fileID: 4900000, guid: f5bca6b76a3e2e34da82db49ac1c7bd2, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 87842efb4f5d36747bc4f2f7a90680aa, type: 3}
+  homedirectory: Assets/anim/base/ore/roots

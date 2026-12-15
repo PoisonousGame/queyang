@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: rocket_interior_port_gas_in_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 7a83c56b05f52ad428ad3c1a1c2c9e4e, type: 3}
+  buildFile: {fileID: 4900000, guid: 5cc7f8710a8aba04f951359b7239637f, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 002d297197a4fcc4ea2ea60c267aac9c, type: 3}
+  homedirectory: Assets/anim/expansion1/buildings/rocket_interior_port_gas_in

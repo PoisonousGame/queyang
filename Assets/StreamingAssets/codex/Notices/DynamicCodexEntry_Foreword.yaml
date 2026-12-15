@@ -1,0 +1,39 @@
+id: "Foreword"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC4_FOREWORD.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notices_foreword
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_FOREWORD.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_FOREWORD.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notices_foreword
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_FOREWORD.BODY.CONTAINER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notices_foreword
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_FOREWORD.BODY.CONTAINER2
+          style: Subtitle
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notices_foreword
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_FOREWORD.BODY.CONTAINER3
+          style: Body

@@ -1,0 +1,17 @@
+TerrainBiomeLookupTable:
+  # keys to remove from in-memory structure when this file is loaded
+  remove: [] 
+  # elements to add from in-memory structure when this file is loaded
+  add:
+    MagmaThinVacuum:
+    - content: Vacuum
+      bandSize: 0.4008334
+    - content: Obsidian
+      bandSize: 0.5591666
+    - content: Magma
+      bandSize: 0.04
+    MagmaThinSolid:
+    - content: Obsidian
+      bandSize: 0.96
+    - content: Magma
+      bandSize: 0.04

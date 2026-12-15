@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: bed_ada_science_lab_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 8915f46270c108841b64416873a4d650, type: 3}
+  buildFile: {fileID: 4900000, guid: 0af3632d0396bb942b5a9cf96d6d97b8, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 46310be8dd0c5d941a1febb974976681, type: 3}
+  homedirectory: Assets/anim/base/skins/bed_ada_science_lab

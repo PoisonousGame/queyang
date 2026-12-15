@@ -1,0 +1,23 @@
+id: "Incoming"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC4_INCOMINGASTEROID.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: journal_incoming
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_INCOMINGASTEROID.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_INCOMINGASTEROID.SUBTITLE
+          style: Subtitle
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: journal_incoming
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_INCOMINGASTEROID.BODY.CONTAINER1
+          style: Body

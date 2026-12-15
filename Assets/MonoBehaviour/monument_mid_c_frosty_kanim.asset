@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: monument_mid_c_frosty_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: ed2e0611b4baca445b93e1c1f0fcfbd1, type: 3}
+  buildFile: {fileID: 4900000, guid: e8a77aa096cbe20418f0517734e8a41a, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 5a0731edece569f469b8cc3b731e6f14, type: 3}
+  homedirectory: Assets/anim/dlc2/skins/monument_mid_c_frosty

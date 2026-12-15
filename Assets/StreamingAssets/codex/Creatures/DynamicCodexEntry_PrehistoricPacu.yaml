@@ -1,0 +1,22 @@
+id: "PrehistoricPacuSpecies"
+title: STRINGS.CODEX.PREHISTORICPACU.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.PREHISTORICPACU.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.PREHISTORICPACU.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.PREHISTORICPACU.BODY.CONTAINER1
+          style: Body

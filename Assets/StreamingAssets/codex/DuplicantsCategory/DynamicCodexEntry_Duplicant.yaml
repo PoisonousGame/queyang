@@ -1,0 +1,18 @@
+id: "Duplicants"
+title: STRINGS.CODEX.DUPLICANT.CODEXCATEGORYNAME
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DUPLICANT.CODEXCATEGORYNAME
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.DUPLICANT.SPECIES_SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+      - !CodexText
+          stringKey: STRINGS.CODEX.DUPLICANT.BODY.CONTAINER1
+          style: Body

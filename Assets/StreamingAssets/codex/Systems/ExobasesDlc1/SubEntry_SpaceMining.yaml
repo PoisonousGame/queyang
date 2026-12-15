@@ -1,0 +1,20 @@
+id: "SpaceMining"
+title: STRINGS.CODEX.EXOBASESDLC1.HEADER_5
+parentEntryID: "ExobasesDlc1"
+requiredDlcIds:
+  - "EXPANSION1_ID"
+
+layoutPriority: 6
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+    content:    
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASESDLC1.HEADER_5
+          style: Subtitle
+      - !CodexText
+          stringKey: STRINGS.CODEX.EXOBASESDLC1.PARAGRAPH_5
+          style: Body
+      - !CodexDividerLine
+          preferredWidth: -1

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: gravitas_flip_phone_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 31d1ae6edb7d70043b4b34008db9d705, type: 3}
+  buildFile: {fileID: 4900000, guid: 2134849d26f445e4f960f7dbaffc3940, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 618029364e3eb75468dc71d5d02aa990, type: 3}
+  homedirectory: Assets/anim/base/buildings/gravitas_flip_phone

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: oxyrock_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: c464cef1fd4d24642b03ed8916ec00c2, type: 3}
+  buildFile: {fileID: 4900000, guid: 143b787a81c28e4418ed8452b7023528, type: 3}
+  textures:
+  - {fileID: 2800000, guid: dde790c8cccb4064d8f38504164d95c5, type: 3}
+  homedirectory: Assets/anim/base/ore/oxyrock

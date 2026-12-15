@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: asteroid_vanilla_sandstone_warp_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 21f495b0f73569949a250da9211fdabd, type: 3}
+  buildFile: {fileID: 4900000, guid: f2e2ca96d92e191489786bb6ca164022, type: 3}
+  textures:
+  - {fileID: 2800000, guid: fcd6e8883ec29614bab547bc1e1b4c19, type: 3}
+  homedirectory: Assets/anim/expansion1/clustermap/asteroid_vanilla_sandstone_warp

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_circle_red_deep_white_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 6c578a6060260904c9e6b3f28a7045c5, type: 3}
+  buildFile: {fileID: 4900000, guid: e8dd8ba7743e3fe48b90f06fcd1b434a, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 240b982a7c214474eb6ae342e24cd9d5, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_circle_red_deep_white

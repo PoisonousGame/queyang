@@ -1,0 +1,17 @@
+id: "Snail"
+title: STRINGS.CODEX.SNAIL.TITLE
+parentEntryID: "SnailSpecies"
+layoutPriority: 1
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    showBeforeGeneratedContent: true
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.SNAIL.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.SNAIL.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1

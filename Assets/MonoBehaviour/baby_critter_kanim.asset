@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: baby_critter_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: b077bd052ea9cee49a9261ab578d4a1b, type: 3}
+  buildFile: {fileID: 4900000, guid: eb36f79a57d69774d9dc5e16bc5192b3, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 3e54673bef9cf5c40a0925156c937670, type: 3}
+  homedirectory: Assets/anim/expansion1/creatures/baby_critter

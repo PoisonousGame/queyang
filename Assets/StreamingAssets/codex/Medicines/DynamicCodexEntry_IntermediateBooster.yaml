@@ -1,0 +1,28 @@
+id: "IntermediateBooster"
+title: STRINGS.CODEX.INTERMEDIATEBOOSTER.TITLE
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INTERMEDIATEBOOSTER.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INTERMEDIATEBOOSTER.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INTERMEDIATEBOOSTER.BODY.CONTAINER1
+          style: Body
+
+contentMadeAndUsed:
+  - tag: IntermediateBooster

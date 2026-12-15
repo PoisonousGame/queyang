@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: whiteboard_poi_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 15213c330edbd6844a5f797ab07dd17a, type: 3}
+  buildFile: {fileID: 4900000, guid: ada2ff90df8efb648bb15ab6e496cb7b, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 5aec8bbd28706ad4b9c0fa8404fa63a8, type: 3}
+  homedirectory: Assets/anim/base/buildings/whiteboard_poi

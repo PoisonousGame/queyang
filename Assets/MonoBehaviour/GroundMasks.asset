@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41bfe9d6bb1d5542e4bd5efea03c8f20, type: 3}
+  m_Name: GroundMasks
+  m_EditorClassIdentifier:
+  maskAtlas: {fileID: 11400000, guid: c93978a5c5dee41479f34f13f9326856, type: 2}

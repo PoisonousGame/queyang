@@ -1,0 +1,29 @@
+id: "SurfacePOI"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC4_SURFACEPOI.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notice_surfacepoi
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_SURFACEPOI.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_SURFACEPOI.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_SURFACEPOI.BODY.TITLE2
+          style: Body
+
+  - contentLayout: Vertical
+    lockID: notice_surfacepoi
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC4_SURFACEPOI.BODY.CONTAINER1
+          style: Body

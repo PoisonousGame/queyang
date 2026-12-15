@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: geyser_side_oil_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 7d219c62d2437a94a8d5c58e4848543b, type: 3}
+  buildFile: {fileID: 4900000, guid: da62da85686a1f94cb9daffa82d53fc4, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 68b420f913eccc04e8e6b2af82c1c2d5, type: 3}
+  homedirectory: Assets/anim/base/buildings/geyser_side_oil

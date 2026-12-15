@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: painting_wide_art_ceres_a_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: a5acabfcd6a009b44bc3f0347d3656c0, type: 3}
+  buildFile: {fileID: 4900000, guid: 7e589098d51ffbb45a90732b798b719e, type: 3}
+  textures:
+  - {fileID: 2800000, guid: bd54811c06247a144b5b2d6158bd2297, type: 3}
+  homedirectory: Assets/anim/dlc2/skins/painting_wide_art_ceres_a

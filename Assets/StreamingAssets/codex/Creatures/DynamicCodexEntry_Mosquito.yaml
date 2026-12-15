@@ -1,0 +1,22 @@
+id: "MosquitoSpecies"
+title: STRINGS.CODEX.MOSQUITO.TITLE
+requiredDlcIds:
+  - "DLC4_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.MOSQUITO.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.MOSQUITO.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.MOSQUITO.BODY.CONTAINER1
+          style: Body

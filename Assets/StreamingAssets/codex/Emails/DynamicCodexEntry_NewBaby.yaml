@@ -1,0 +1,39 @@
+id: "newbaby"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC2_NEWBABY.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: journal_newbaby
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_NEWBABY.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_NEWBABY.SUBTITLE
+          style: Subtitle
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_newbaby
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_NEWBABY.BODY.LETTERHEADER1
+          style: Body
+#-----------------------------
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_newbaby
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_NEWBABY.BODY.CONTAINER1
+          style: Body
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: email_newbaby
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_NEWBABY.BODY.SIGNATURE
+          style: Body
+#-----------------------------

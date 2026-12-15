@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: utilities_conveyor_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: cee37757a2e7f17429c205493e28e4bc, type: 3}
+  buildFile: {fileID: 4900000, guid: 204ae090e3340d24f9c1b5f16c24a72c, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 08f1b3f8539a18c409027933c8d09152, type: 3}
+  homedirectory: Assets/anim/base/buildings/utilities_conveyor

@@ -1,0 +1,243 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c80fe1e574739629d6763a3a77b13954, type: 3}
+  m_Name: ColorSetProtanopia
+  m_EditorClassIdentifier:
+  settingName: STRINGS.UI.FRONTEND.GRAPHICS_OPTIONS_SCREEN.COLOR_MODE_PROTANOPIA
+  logicOn:
+    serializedVersion: 2
+    rgba: 2545366
+  logicOff:
+    serializedVersion: 2
+    rgba: 9846931
+  logicDisconnected:
+    serializedVersion: 2
+    rgba: 4294967295
+  logicOnText:
+    serializedVersion: 2
+    rgba: 4280735446
+  logicOffText:
+    serializedVersion: 2
+    rgba: 4288037011
+  logicOnSidescreen:
+    serializedVersion: 2
+    rgba: 4280735446
+  logicOffSidescreen:
+    serializedVersion: 2
+    rgba: 4288037011
+  decorPositive:
+    serializedVersion: 2
+    rgba: 3423791850
+  decorNegative:
+    serializedVersion: 2
+    rgba: 4294916856
+  decorBaseline:
+    serializedVersion: 2
+    rgba: 4280682533
+  decorHighlightPositive:
+    serializedVersion: 2
+    rgba: 3425355719
+  decorHighlightNegative:
+    serializedVersion: 2
+    rgba: 3436457166
+  cropHalted:
+    serializedVersion: 2
+    rgba: 3215927466
+  cropGrowing:
+    serializedVersion: 2
+    rgba: 3204462720
+  cropGrown:
+    serializedVersion: 2
+    rgba: 3205688042
+  harvestEnabled:
+    serializedVersion: 2
+    rgba: 4280735446
+  harvestDisabled:
+    serializedVersion: 2
+    rgba: 4288037011
+  eventPositive:
+    serializedVersion: 2
+    rgba: 4278214357
+  eventNegative:
+    serializedVersion: 2
+    rgba: 4289669290
+  eventNeutral:
+    serializedVersion: 2
+    rgba: 13421772
+  NotificationNormal:
+    serializedVersion: 2
+    rgba: 4294967295
+  NotificationNormalBG:
+    serializedVersion: 2
+    rgba: 2723690801
+  NotificationBad:
+    serializedVersion: 2
+    rgba: 4294967295
+  NotificationBadBG:
+    serializedVersion: 2
+    rgba: 2470133466
+  NotificationEvent:
+    serializedVersion: 2
+    rgba: 4294967295
+  NotificationEventBG:
+    serializedVersion: 2
+    rgba: 2723325554
+  NotificationMessage:
+    serializedVersion: 2
+    rgba: 4294967295
+  NotificationMessageBG:
+    serializedVersion: 2
+    rgba: 2723690801
+  NotificationMessageImportant:
+    serializedVersion: 2
+    rgba: 4294967295
+  NotificationMessageImportantBG:
+    serializedVersion: 2
+    rgba: 2730519693
+  NotificationTutorial:
+    serializedVersion: 2
+    rgba: 4282102011
+  NotificationTutorialBG:
+    serializedVersion: 2
+    rgba: 0
+  PrioritiesNeutralColor:
+    serializedVersion: 2
+    rgba: 2164260863
+  PrioritiesLowColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  PrioritiesHighColor:
+    serializedVersion: 2
+    rgba: 4288037011
+  statusItemBad:
+    serializedVersion: 2
+    rgba: 4294916856
+  statusItemEvent:
+    serializedVersion: 2
+    rgba: 4278214357
+  statusItemMessageImportant:
+    serializedVersion: 2
+    rgba: 4278190080
+  germFoodPoisoning:
+    serializedVersion: 2
+    rgba: 4284607999
+  germPollenGerms:
+    serializedVersion: 2
+    rgba: 4293942904
+  germSlimeLung:
+    serializedVersion: 2
+    rgba: 4278215166
+  germZombieSpores:
+    serializedVersion: 2
+    rgba: 4294957511
+  germRadiationSickness:
+    serializedVersion: 2
+    rgba: 4283884166
+  roomNone:
+    serializedVersion: 2
+    rgba: 4286611584
+  roomFood:
+    serializedVersion: 2
+    rgba: 4284142591
+  roomSleep:
+    serializedVersion: 2
+    rgba: 4282418973
+  roomRecreation:
+    serializedVersion: 2
+    rgba: 4280208445
+  roomBathroom:
+    serializedVersion: 2
+    rgba: 4292312573
+  roomHospital:
+    serializedVersion: 2
+    rgba: 4294960539
+  roomIndustrial:
+    serializedVersion: 2
+    rgba: 4286898943
+  roomAgricultural:
+    serializedVersion: 2
+    rgba: 4282981689
+  roomScience:
+    serializedVersion: 2
+    rgba: 4292092334
+  roomBionic:
+    serializedVersion: 2
+    rgba: 4279592380
+  roomPark:
+    serializedVersion: 2
+    rgba: 4285026265
+  powerConsumer:
+    serializedVersion: 2
+    rgba: 4294967295
+  powerGenerator:
+    serializedVersion: 2
+    rgba: 4278255602
+  powerBuildingDisabled:
+    serializedVersion: 2
+    rgba: 4286611584
+  powerCircuitUnpowered:
+    serializedVersion: 2
+    rgba: 14503758
+  powerCircuitSafe:
+    serializedVersion: 2
+    rgba: 16777215
+  powerCircuitStraining:
+    serializedVersion: 2
+    rgba: 4383984
+  powerCircuitOverloading:
+    serializedVersion: 2
+    rgba: 187
+  lightOverlay:
+    serializedVersion: 2
+    rgba: 62207
+  conduitNormal:
+    serializedVersion: 2
+    rgba: 13224393
+  conduitInsulated:
+    serializedVersion: 2
+    rgba: 14054655
+  conduitRadiant:
+    serializedVersion: 2
+    rgba: 4506087
+  temperatureThreshold0:
+    serializedVersion: 2
+    rgba: 3875524605
+  temperatureThreshold1:
+    serializedVersion: 2
+    rgba: 3439289593
+  temperatureThreshold2:
+    serializedVersion: 2
+    rgba: 2996191379
+  temperatureThreshold3:
+    serializedVersion: 2
+    rgba: 2785017856
+  temperatureThreshold4:
+    serializedVersion: 2
+    rgba: 2986358912
+  temperatureThreshold5:
+    serializedVersion: 2
+    rgba: 2986370276
+  temperatureThreshold6:
+    serializedVersion: 2
+    rgba: 3425097430
+  temperatureThreshold7:
+    serializedVersion: 2
+    rgba: 4284607999
+  heatflowThreshold0:
+    serializedVersion: 2
+    rgba: 4294927609
+  heatflowThreshold1:
+    serializedVersion: 2
+    rgba: 3204448256
+  heatflowThreshold2:
+    serializedVersion: 2
+    rgba: 4284607999

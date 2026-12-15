@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3c866568d72be0bff2527a8a59c5bb1, type: 3}
+  m_Name: ProgressBarsConfig
+  m_EditorClassIdentifier:
+  progressBarPrefab: {fileID: 1709254077376921, guid: afe7c9c4663353843b05a8a6972046b9, type: 2}
+  progressBarUIPrefab: {fileID: 1709254077376921, guid: 275b97a881b79684987c636386f63fb2, type: 2}
+  healthBarPrefab: {fileID: 1709254077376921, guid: 2b174b1037db7984db2007ca3540d2da, type: 2}
+  barColorDataList:
+  - barName: ProgressBar
+    barColor: {r: 0.9843138, g: 0.6901961, b: 0.23137255, a: 1}
+    barDescriptionKey:
+  - barName: HealthBar
+    barColor: {r: 0.8, g: 0.2, b: 0.2, a: 1}
+    barDescriptionKey:
+  - barName: DeconstructBar
+    barColor: {r: 0.8, g: 0.2, b: 0.2, a: 1}
+    barDescriptionKey:
+  - barName: BreathBar
+    barColor: {r: 0.65882355, g: 0.2901961, b: 0.47450984, a: 1}
+    barDescriptionKey:
+  - barName: OxygenTankBar
+    barColor: {r: 0.2901961, g: 0.5176471, b: 0.6313726, a: 1}
+    barDescriptionKey:
+  - barName: FuelTankBar
+    barColor: {r: 0.9843137, g: 0.36224034, b: 0.23137252, a: 1}
+    barDescriptionKey:
+  - barName: BatteryBar
+    barColor: {r: 0.9245283, g: 0.874345, b: 0.09158063, a: 1}
+    barDescriptionKey:

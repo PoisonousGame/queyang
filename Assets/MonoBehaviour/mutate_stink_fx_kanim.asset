@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: mutate_stink_fx_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 00fad7299c65c624b8b337da6ffad9bc, type: 3}
+  buildFile: {fileID: 4900000, guid: 9d468c52424426d45bf55eb73141aebc, type: 3}
+  textures:
+  - {fileID: 2800000, guid: c0f70de651ad10f41945ddae4ace26c6, type: 3}
+  homedirectory: Assets/anim/expansion1/fx/mutate_stink_fx

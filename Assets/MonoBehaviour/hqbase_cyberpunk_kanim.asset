@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: hqbase_cyberpunk_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 34fc0946daab38e4d94625d40e2e1b91, type: 3}
+  buildFile: {fileID: 4900000, guid: 3da60329c00ef6f43a803648fb536c12, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 53e5c0e09e1792244aecaa20b30ee539, type: 3}
+  homedirectory: Assets/anim/dlc3/skins/hqbase_cyberpunk

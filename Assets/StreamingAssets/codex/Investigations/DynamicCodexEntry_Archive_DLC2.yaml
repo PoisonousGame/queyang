@@ -1,0 +1,24 @@
+id: "WelcomeToCeres"
+title: STRINGS.CODEX.INVESTIGATIONS.DLC2_THEARCHIVE.TITLE
+requiredDlcIds:
+  - "DLC2_ID"
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_welcometoceres
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_THEARCHIVE.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_THEARCHIVE.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID: notes_welcometoceres
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.INVESTIGATIONS.DLC2_THEARCHIVE.BODY.CONTAINER1
+          style: Body

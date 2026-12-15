@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: top_gotch_canker_satsuma_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 0}
+  buildFile: {fileID: 4900000, guid: b94a622894d2f9045b49eb837f7a8d2e, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 4334efc121b6df4419d003a9887ff1d0, type: 3}
+  homedirectory: Assets/anim/base/skins/top_gotch_canker_satsuma

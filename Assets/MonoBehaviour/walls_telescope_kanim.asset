@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: walls_telescope_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 42d0d3e998ccd5945bf4d52bb41a02eb, type: 3}
+  buildFile: {fileID: 4900000, guid: 0b065c513ab93b14dafb7885d37f823e, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 9e6ace0ca67cd714f82a8e131f1db4f4, type: 3}
+  homedirectory: Assets/anim/base/skins/walls_telescope

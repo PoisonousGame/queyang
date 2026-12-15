@@ -1,0 +1,29 @@
+id: "DinoFern"
+title: STRINGS.CODEX.DINOFERN.TITLE
+
+requiredDlcIds:
+  - "DLC4_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DINOFERN.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.DINOFERN.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.DINOFERN.BODY.CONTAINER1
+          style: Body
+          

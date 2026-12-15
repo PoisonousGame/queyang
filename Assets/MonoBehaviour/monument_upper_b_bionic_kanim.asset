@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: monument_upper_b_bionic_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 6187c9aebe97a0945bfe60802c635af8, type: 3}
+  buildFile: {fileID: 4900000, guid: b6fe9e99be56da049855232d7aae4d94, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 87f1d1bd6f43ce4479ae973d0f9e1abb, type: 3}
+  homedirectory: Assets/anim/dlc3/skins/monument_upper_b_bionic

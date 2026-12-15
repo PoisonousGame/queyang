@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: burner_flame_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 63b8b6e08c08d534495a7f7368a084e4, type: 3}
+  buildFile: {fileID: 4900000, guid: 03efa8139bdbfff4d9499dffcbf42411, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 2a7457556e6bac84fb7ef5427e5b30ae, type: 3}
+  homedirectory: Assets/anim/base/FX/burner_flame

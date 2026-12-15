@@ -1,0 +1,28 @@
+id: "UrchinPlant"
+title: STRINGS.CODEX.URCHINPLANT.TITLE
+requiredDlcIds:
+  - "DLC5_ID"
+
+contentContainers:
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.URCHINPLANT.TITLE
+          style: Title
+      - !CodexText
+          stringKey: STRINGS.CODEX.URCHINPLANT.SUBTITLE
+          style: Subtitle
+      - !CodexDividerLine
+          preferredWidth: -1
+
+#-----------------------------
+  - contentLayout: Vertical
+    lockID:
+
+    content:
+      - !CodexText
+          stringKey: STRINGS.CODEX.URCHINPLANT.BODY.CONTAINER1
+          style: Body

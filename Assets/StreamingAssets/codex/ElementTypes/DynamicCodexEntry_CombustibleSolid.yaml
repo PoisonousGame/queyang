@@ -1,0 +1,36 @@
+# id: "COMBUSTIBLESOLID"
+# title: STRINGS.MISC.TAGS.COMBUSTIBLESOLID
+# category: "ELEMENTTYPES"
+# parentId: "ELEMENTTYPES"
+# contentContainers:
+# #-----------------------------
+#   - contentLayout: Vertical
+#     lockID:
+
+#     content:
+#       - !CodexText
+#           stringKey: STRINGS.MISC.TAGS.COMBUSTIBLESOLID
+#           style: Title
+#       - !CodexText
+#           stringKey: STRINGS.MISC.TAGS.COMBUSTIBLESOLID
+#           style: Subtitle
+#       - !CodexDividerLine
+#           preferredWidth: -1
+#       - !CodexImage
+#           batchedAnimPrefabSourceID: WOODLOG
+#           preferredWidth: 128
+#           preferredHeight: 128
+# #-----------------------------
+#   - contentLayout: Vertical
+#     lockID:
+
+#     content:
+#       - !CodexText
+#           stringKey: STRINGS.MISC.TAGS.COMBUSTIBLESOLID_DESC
+#           style: Body
+#       - !CodexElementCategoryList
+#           categoryTag: COMBUSTIBLESOLID
+
+
+# contentMadeAndUsed:
+#   - tag: CombustibleGas

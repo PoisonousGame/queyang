@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: anim_healing_bed_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 334103ac8f6b9f0459eed40b8a3cfd0a, type: 3}
+  buildFile: {fileID: 4900000, guid: 0d9ead41b45f4b74bbe4cfa80cc3234a, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 6996ea995892a0b4d9a49bc8b8e11db8, type: 3}
+  homedirectory: Assets/anim/base/human/anim_healing_bed

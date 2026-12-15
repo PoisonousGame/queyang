@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: anim_bionic_interacts_outhouse_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 219628e26a68c2848b9a17dc91ad1a29, type: 3}
+  buildFile: {fileID: 4900000, guid: 875181ebb84419043956e8ee3734f06d, type: 3}
+  textures:
+  - {fileID: 2800000, guid: de6f09c146488f447a5d1d24fd262b44, type: 3}
+  homedirectory: Assets/anim/dlc3/characters/anim_bionic_interacts_outhouse

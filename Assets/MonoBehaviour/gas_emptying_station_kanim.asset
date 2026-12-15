@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: gas_emptying_station_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: fdf7b0e97d66e994298a3db1903af1f1, type: 3}
+  buildFile: {fileID: 4900000, guid: be8f6ebcf4781844a9d72d5feaca51d0, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 85e14c9ddc479b446a92b6e8c3deecab, type: 3}
+  homedirectory: Assets/anim/base/buildings/gas_emptying_station

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: painting_wide_art_c_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 6a731b513442e9d49949af2a7867fbda, type: 3}
+  buildFile: {fileID: 4900000, guid: d32919d8e09f65742b9072058569195f, type: 3}
+  textures:
+  - {fileID: 2800000, guid: 650c4ec05fdfcdc488d4d9801ed2ee07, type: 3}
+  homedirectory: Assets/anim/base/buildings/painting_wide_art_c

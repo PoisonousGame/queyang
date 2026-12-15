@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1702f897b4da450155c9a25de1583f4, type: 3}
+  m_Name: remote_work_terminal_kanim
+  m_EditorClassIdentifier:
+  animFile: {fileID: 4900000, guid: 8a1e82e6bfef8454aa93a3e0a6375c8d, type: 3}
+  buildFile: {fileID: 4900000, guid: fedb1a441333ec64d8ac7d28174aebc0, type: 3}
+  textures:
+  - {fileID: 2800000, guid: de00cdc0e86dc2443994aebac4ca54ae, type: 3}
+  homedirectory: Assets/anim/dlc3/buildings/remote_work_terminal
